@@ -25,45 +25,9 @@
     "county": "Forrest"
   },
   {
-    "detail_id": 47056,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "169-20261019110645 BSJC",
-      "Advertised Date": "11/13/2026 5:00 PM",
-      "RFx #": "3170036970",
-      "Submission Date": "11/30/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Sealed bids will be received by the Board of Supervisors of Jones County in Laurel, Mississippi until 10:00 A.M., on Monday November 30, 2026, and shortly thereafter publicly opened for the construction of 24.049 miles of MAINTENANCE (OTHER THAN BRIDGE)"
-    }
-  },
-  {
     "detail_id": 47091,
     "decision": "publish",
     "county": "Forrest"
-  },
-  {
-    "detail_id": 47102,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "333-20261109113319 JCBS",
-      "Advertised Date": "11/17/2026 5:00 PM",
-      "RFx #": "3170037023",
-      "Submission Date": "11/30/2026 9:30 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "The Jones County Board of Supervisors will receive sealed proposals at the Jones County Courthouse in Laurel, Mississippi, until 9:30 a.m. on Monday, November 30, 2026, to fumish all labor, materials, and equipment in connection with: CDBG ADA IMPROVEMENT"
-    }
   },
   {
     "detail_id": 47116,
@@ -97,8 +61,21 @@
   },
   {
     "detail_id": 47153,
-    "decision": "publish",
-    "county": "Pearl River"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "61-20261102105131 PSD",
+      "Advertised Date": "11/23/2026 5:00 PM",
+      "RFx #": "3170037066",
+      "Submission Date": "12/01/2026 10:00 AM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "CONSTRUCTION",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "Yourfirm is invited to submit an offer under seal to the Owner located at the above address for improvements at the Poplarville High School located at 302 S. Julia St. Poplarville, MS 39470 before 10:00 am local standard time on the 1st"
+    }
   },
   {
     "detail_id": 47154,
@@ -132,8 +109,21 @@
   },
   {
     "detail_id": 47188,
-    "decision": "publish",
-    "county": "Harrison"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "212-20261022133726 GSD",
+      "Advertised Date": "11/24/2026 5:00 PM",
+      "RFx #": "3170037100",
+      "Submission Date": "12/01/2026 2:00 PM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "CONSTRUCTION",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "You are hereby invited to submit a sealed bid (or at the Bidders option, electronically submitted Bids) for GSD District-wide Reroofing Phase 4. Bids will be received by the Board of Trustees of the Gulfport School District at the District Offices,"
+    }
   },
   {
     "detail_id": 47190,
@@ -144,95 +134,6 @@
     "detail_id": 47196,
     "decision": "publish",
     "county": "Lincoln"
-  },
-  {
-    "detail_id": 47197,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47198,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47199,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47200,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47201,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47202,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant"
-    ]
-  },
-  {
-    "detail_id": 47203,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47204,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47205,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47206,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47207,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47208,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
   },
   {
     "detail_id": 47209,
@@ -269,5 +170,73 @@
     "detail_id": 47213,
     "decision": "publish",
     "county": "Harrison"
+  },
+  {
+    "detail_id": 47214,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47215,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47216,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47217,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47218,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47219,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47220,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47221,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47222,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
   }
 ]
