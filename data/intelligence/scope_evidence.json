@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 130,
+  "projectCount": 128,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4548,45 +4548,6 @@
       ]
     },
     {
-      "projectId": "msproc-47153",
-      "projectName": "Pearl River / 61-20261102105131 PSD",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Pearl River / 61-20261102105131 PSD"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Yourfirm is invited to submit an offer under seal to the Owner located at the above address for improvements at the Poplarville High School located at 302 S. Julia St. Poplarville, MS 39470 before 10:00 am local standard time on the 1st"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Yourfirm is invited to submit an offer under seal to the Owner located at the above address for improvements at the Poplarville High School located at 302 S. Julia St. Poplarville, MS 39470 before 10:00 am local standard time on the 1st"
-        }
-      ]
-    },
-    {
       "projectId": "msproc-47154",
       "projectName": "Harrison / 93-20261103093316 HCBS",
       "evidenceCount": 3,
@@ -4761,45 +4722,6 @@
         {
           "source": "project.scope",
           "text": "NOTICE is hereby given that the Mayor and Council of the City of Hattiesburg, Mississippi will receive sealed bids until 10:00 A.M., Thursday, December 3, 2026, in the City Clerk's Office in the City Halt of said City for furnishing the City's requirement"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47188",
-      "projectName": "Harrison / 212-20261022133726 GSD",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Harrison / 212-20261022133726 GSD"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "You are hereby invited to submit a sealed bid (or at the Bidders option, electronically submitted Bids) for GSD District-wide Reroofing Phase 4. Bids will be received by the Board of Trustees of the Gulfport School District at the District Offices,"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "You are hereby invited to submit a sealed bid (or at the Bidders option, electronically submitted Bids) for GSD District-wide Reroofing Phase 4. Bids will be received by the Board of Trustees of the Gulfport School District at the District Offices,"
         }
       ]
     },
