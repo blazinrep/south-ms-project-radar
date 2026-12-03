@@ -1,27 +1,27 @@
 {
   "source": "ms_procurement",
-  "generated_at": "2026-12-02T09:25:49.033808+00:00",
+  "generated_at": "2026-12-03T13:51:06.706202+00:00",
   "summary": {
     "new": 0,
     "changed": 0,
-    "no_longer_open": 2,
+    "no_longer_open": 4,
     "stale_unverified": 0
   },
   "events": [
     {
       "kind": "source_project_no_longer_open",
-      "project_id": "msproc-47153",
+      "project_id": "msproc-47116",
       "before": {
-        "id": "msproc-47153",
-        "name": "Pearl River / 61-20261102105131 PSD",
-        "county": "Pearl River",
-        "city": "Pearl River County",
-        "lat": 30.8407,
-        "lon": -89.5342,
+        "id": "msproc-47116",
+        "name": "Greene / 45-20261020080350 GCBS",
+        "county": "Greene",
+        "city": "Greene County",
+        "lat": 31.1557,
+        "lon": -88.5578,
         "locationPrecision": "county_seat_approx",
         "status": "Accepting bids",
         "bucket": "act",
-        "deadline": "2026-12-01T10:00:00-06:00",
+        "deadline": "2026-12-02T10:00:00-06:00",
         "prebid": null,
         "value": null,
         "match": 55,
@@ -30,13 +30,13 @@
         "distance": null,
         "scope": [
           "CONSTRUCTION - SERVICES",
-          "Yourfirm is invited to submit an offer under seal to the Owner located at the above address for improvements at the Poplarville High School located at 302 S. Julia St. Poplarville, MS 39470 before 10:00 am local standard time on the 1st"
+          "The Greene County Board of Supervisors will receive sealed bids at the Greene County Courthouse, Supervisor's Oice, 413 Greene Avenue, Leakesville, Mississippi, until 10:00 A.M., Wednesday, December 2, 2026 furnishing all labor, materials, and equipmen"
         ],
         "why": "Official Mississippi procurement detail page with a future published deadline.",
         "owner": "MPTAP",
         "contact": "See official record and attachments",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47153?AppId=1",
-        "verified": "2026-11-30",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47116?AppId=1",
+        "verified": "2026-12-02",
         "sourceType": "Official Mississippi procurement",
         "capabilityTags": [],
         "lifecycleStage": "open_procurement",
@@ -46,25 +46,76 @@
         "freshnessStatus": "live_verified",
         "automation": {
           "sourceKey": "ms_procurement",
-          "lastSeen": "2026-11-30T18:21:41.799007-06:00",
+          "lastSeen": "2026-12-02T03:25:46.720958-06:00",
           "lastCheckStatus": "live_verified",
           "needsHumanReview": true
         },
-        "sourceDetailId": "47153",
-        "sourceSmartNumber": "61-20261102105131 PSD",
-        "sourceRFx": "3170037066",
+        "sourceDetailId": "47116",
+        "sourceSmartNumber": "45-20261020080350 GCBS",
+        "sourceRFx": "3170037041",
         "sourceRFxStatus": "Open",
         "majorProcurementCategory": "CONSTRUCTION",
         "subProcurementCategory": "CONSTRUCTION - SERVICES",
-        "submissionDateRaw": "12/01/2026 10:00 AM"
+        "submissionDateRaw": "12/02/2026 10:00 AM"
       }
     },
     {
       "kind": "source_project_no_longer_open",
-      "project_id": "msproc-47188",
+      "project_id": "msproc-47117",
       "before": {
-        "id": "msproc-47188",
-        "name": "Harrison / 212-20261022133726 GSD",
+        "id": "msproc-47117",
+        "name": "Greene / 45-20261020080833 GCBS",
+        "county": "Greene",
+        "city": "Greene County",
+        "lat": 31.1557,
+        "lon": -88.5578,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2026-12-02T11:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 55,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "HIGHWAY CONSTRUCTION",
+          "The Greene County Board of Supervisors will receive sealed bids at the Greene County Courthouse, Supervisor's Oice, 413 Greene Avenue, Leakesville, Mississippi, until 11:00 A.M., Wednesday, December 2, 2026 furnishing all labor, materials, and equipmen"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "MPTAP",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47117?AppId=1",
+        "verified": "2026-12-02",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-02T03:25:46.720958-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47117",
+        "sourceSmartNumber": "45-20261020080833 GCBS",
+        "sourceRFx": "3170037042",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "CONSTRUCTION",
+        "subProcurementCategory": "HIGHWAY CONSTRUCTION",
+        "submissionDateRaw": "12/02/2026 11:00 AM"
+      }
+    },
+    {
+      "kind": "source_project_no_longer_open",
+      "project_id": "msproc-47154",
+      "before": {
+        "id": "msproc-47154",
+        "name": "Harrison / 93-20261103093316 HCBS",
         "county": "Harrison",
         "city": "Harrison County",
         "lat": 30.3674,
@@ -72,7 +123,61 @@
         "locationPrecision": "county_seat_approx",
         "status": "Accepting bids",
         "bucket": "act",
-        "deadline": "2026-12-01T14:00:00-06:00",
+        "deadline": "2026-12-02T10:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 71,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "EQUIPMENT - NON-TECHNOLOGY",
+          "The Harrison County Board of Supervisors will receive Electronic or Sealed Bids for the following: ROAD EQUIPMENT: Three (3) New Hydraulic Excavators TRADE-IN: Asset #33147 2026 Wirtgen Compact Milling Machine, Model W120Fti, Condition: New Bids will"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "MPTAP",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47154?AppId=1",
+        "verified": "2026-12-02",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [
+          "excavation",
+          "paving_base"
+        ],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-02T03:25:46.720958-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47154",
+        "sourceSmartNumber": "93-20261103093316 HCBS",
+        "sourceRFx": "3170037067",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "COMMODITIES",
+        "subProcurementCategory": "EQUIPMENT - NON-TECHNOLOGY",
+        "submissionDateRaw": "12/02/2026 10:00 AM"
+      }
+    },
+    {
+      "kind": "source_project_no_longer_open",
+      "project_id": "msproc-47150",
+      "before": {
+        "id": "msproc-47150",
+        "name": "Harrison / 43-20261030105531 Gulfport",
+        "county": "Harrison",
+        "city": "Harrison County",
+        "lat": 30.3674,
+        "lon": -89.0928,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2026-12-02T10:00:00-06:00",
         "prebid": null,
         "value": null,
         "match": 55,
@@ -80,14 +185,14 @@
         "confidence": 96,
         "distance": null,
         "scope": [
-          "CONSTRUCTION - SERVICES",
-          "You are hereby invited to submit a sealed bid (or at the Bidders option, electronically submitted Bids) for GSD District-wide Reroofing Phase 4. Bids will be received by the Board of Trustees of the Gulfport School District at the District Offices,"
+          "PERSONNEL SERVICE - NON-TECHNOLOGY",
+          "The City of Gulfport is requesting sealed bids from qualified individuals and/or firms to perform Ground Maintenance. All bids must be received in the Office of Procurement, 1422 23rd Avenue, Gulfport, MS 39501, no later than 10:00 am local time on De"
         ],
         "why": "Official Mississippi procurement detail page with a future published deadline.",
         "owner": "MPTAP",
         "contact": "See official record and attachments",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47188?AppId=1",
-        "verified": "2026-11-30",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47150?AppId=1",
+        "verified": "2026-12-02",
         "sourceType": "Official Mississippi procurement",
         "capabilityTags": [],
         "lifecycleStage": "open_procurement",
@@ -97,17 +202,17 @@
         "freshnessStatus": "live_verified",
         "automation": {
           "sourceKey": "ms_procurement",
-          "lastSeen": "2026-11-30T18:21:41.799007-06:00",
+          "lastSeen": "2026-12-02T03:25:46.720958-06:00",
           "lastCheckStatus": "live_verified",
           "needsHumanReview": true
         },
-        "sourceDetailId": "47188",
-        "sourceSmartNumber": "212-20261022133726 GSD",
-        "sourceRFx": "3170037100",
+        "sourceDetailId": "47150",
+        "sourceSmartNumber": "43-20261030105531 Gulfport",
+        "sourceRFx": "3170037064",
         "sourceRFxStatus": "Open",
-        "majorProcurementCategory": "CONSTRUCTION",
-        "subProcurementCategory": "CONSTRUCTION - SERVICES",
-        "submissionDateRaw": "12/01/2026 2:00 PM"
+        "majorProcurementCategory": "PERSONNEL SERVICES NON-IT",
+        "subProcurementCategory": "PERSONNEL SERVICE - NON-TECHNOLOGY",
+        "submissionDateRaw": "12/02/2026 10:00 AM"
       }
     }
   ]

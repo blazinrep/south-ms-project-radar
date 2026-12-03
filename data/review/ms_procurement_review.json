@@ -31,13 +31,39 @@
   },
   {
     "detail_id": 47116,
-    "decision": "publish",
-    "county": "Greene"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "45-20261020080350 GCBS",
+      "Advertised Date": "11/18/2026 5:00 PM",
+      "RFx #": "3170037041",
+      "Submission Date": "12/02/2026 10:00 AM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "CONSTRUCTION",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "The Greene County Board of Supervisors will receive sealed bids at the Greene County Courthouse, Supervisor's Oice, 413 Greene Avenue, Leakesville, Mississippi, until 10:00 A.M., Wednesday, December 2, 2026 furnishing all labor, materials, and equipmen"
+    }
   },
   {
     "detail_id": 47117,
-    "decision": "publish",
-    "county": "Greene"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "45-20261020080833 GCBS",
+      "Advertised Date": "11/18/2026 5:00 PM",
+      "RFx #": "3170037042",
+      "Submission Date": "12/02/2026 11:00 AM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "CONSTRUCTION",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "HIGHWAY CONSTRUCTION",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "The Greene County Board of Supervisors will receive sealed bids at the Greene County Courthouse, Supervisor's Oice, 413 Greene Avenue, Leakesville, Mississippi, until 11:00 A.M., Wednesday, December 2, 2026 furnishing all labor, materials, and equipmen"
+    }
   },
   {
     "detail_id": 47126,
@@ -56,31 +82,39 @@
   },
   {
     "detail_id": 47150,
-    "decision": "publish",
-    "county": "Harrison"
-  },
-  {
-    "detail_id": 47153,
     "decision": "explicitly_remove",
     "reason": "source_status_closed",
     "fields": {
-      "Smart Number": "61-20261102105131 PSD",
+      "Smart Number": "43-20261030105531 Gulfport",
       "Advertised Date": "11/23/2026 5:00 PM",
-      "RFx #": "3170037066",
-      "Submission Date": "12/01/2026 10:00 AM",
+      "RFx #": "3170037064",
+      "Submission Date": "12/02/2026 10:00 AM",
       "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
+      "Major Procurement Category": "PERSONNEL SERVICES NON-IT",
       "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "Sub Procurement Category": "PERSONNEL SERVICE - NON-TECHNOLOGY",
       "RFx Type": "MDA - RFx",
       "Agency": "MPTAP",
-      "RFx Description": "Yourfirm is invited to submit an offer under seal to the Owner located at the above address for improvements at the Poplarville High School located at 302 S. Julia St. Poplarville, MS 39470 before 10:00 am local standard time on the 1st"
+      "RFx Description": "The City of Gulfport is requesting sealed bids from qualified individuals and/or firms to perform Ground Maintenance. All bids must be received in the Office of Procurement, 1422 23rd Avenue, Gulfport, MS 39501, no later than 10:00 am local time on De"
     }
   },
   {
     "detail_id": 47154,
-    "decision": "publish",
-    "county": "Harrison"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "93-20261103093316 HCBS",
+      "Advertised Date": "11/23/2026 5:00 PM",
+      "RFx #": "3170037067",
+      "Submission Date": "12/02/2026 10:00 AM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "COMMODITIES",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "EQUIPMENT - NON-TECHNOLOGY",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "The Harrison County Board of Supervisors will receive Electronic or Sealed Bids for the following: ROAD EQUIPMENT: Three (3) New Hydraulic Excavators TRADE-IN: Asset #33147 2026 Wirtgen Compact Milling Machine, Model W120Fti, Condition: New Bids will"
+    }
   },
   {
     "detail_id": 47158,
@@ -108,24 +142,6 @@
     "county": "Forrest"
   },
   {
-    "detail_id": 47188,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "212-20261022133726 GSD",
-      "Advertised Date": "11/24/2026 5:00 PM",
-      "RFx #": "3170037100",
-      "Submission Date": "12/01/2026 2:00 PM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "You are hereby invited to submit a sealed bid (or at the Bidders option, electronically submitted Bids) for GSD District-wide Reroofing Phase 4. Bids will be received by the Board of Trustees of the Gulfport School District at the District Offices,"
-    }
-  },
-  {
     "detail_id": 47190,
     "decision": "publish",
     "county": "Lincoln"
@@ -136,70 +152,9 @@
     "county": "Lincoln"
   },
   {
-    "detail_id": 47209,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47210,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47211,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47212,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
     "detail_id": 47213,
     "decision": "publish",
     "county": "Harrison"
-  },
-  {
-    "detail_id": 47214,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47215,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47216,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47217,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
   },
   {
     "detail_id": 47218,
@@ -236,6 +191,21 @@
     "decision": "skip_discovery_candidate",
     "reason": [
       "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47223,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47224,
+    "decision": "skip_discovery_candidate",
+    "reason": [
       "outside_or_unresolved_territory"
     ]
   }
