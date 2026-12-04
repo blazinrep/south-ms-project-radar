@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 124,
+  "projectCount": 116,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4140,6 +4140,147 @@
       ]
     },
     {
+      "projectId": "mdot-109352-301000",
+      "projectName": "MDOT Proposed: MS 528 \u2014 Jasper County Bridge Replacement",
+      "evidenceCount": 10,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "MDOT Proposed: MS 528 \u2014 Jasper County Bridge Replacement"
+        },
+        {
+          "source": "project.scope",
+          "text": "Bridge Replacement"
+        },
+        {
+          "source": "project.scope",
+          "text": "MS 528"
+        },
+        {
+          "source": "project.scope",
+          "text": "SR 528 over Tallahalla Creek (#11.0)"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official MDOT future-letting signal for bridge replacement. Early-stage watch item; not yet represented as an open bid."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Watch for the letting package and identify likely primes before bid release."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "Monitor MDOT proposed letting / Bid Express"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Bridge Replacement"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "MS 528"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "SR 528 over Tallahalla Creek (#11.0)"
+        }
+      ]
+    },
+    {
+      "projectId": "mdot-109995-301000",
+      "projectName": "MDOT Proposed: US 49 \u2014 Harrison County Mill & Overlay",
+      "evidenceCount": 10,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "MDOT Proposed: US 49 \u2014 Harrison County Mill & Overlay"
+        },
+        {
+          "source": "project.scope",
+          "text": "Mill & Overlay"
+        },
+        {
+          "source": "project.scope",
+          "text": "US 49"
+        },
+        {
+          "source": "project.scope",
+          "text": "US 49 from the North End of Little Biloxi River Bridge to Biloxi Cut-Off Road"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official MDOT future-letting signal for mill & overlay. Early-stage watch item; not yet represented as an open bid."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Watch for the letting package and identify likely primes before bid release."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "Monitor MDOT proposed letting / Bid Express"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Mill & Overlay"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "US 49"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "US 49 from the North End of Little Biloxi River Bridge to Biloxi Cut-Off Road"
+        }
+      ]
+    },
+    {
+      "projectId": "mdot-109996-301000",
+      "projectName": "MDOT Proposed: US 45 \u2014 Wayne County Scrub Seal & Overlay",
+      "evidenceCount": 10,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "MDOT Proposed: US 45 \u2014 Wayne County Scrub Seal & Overlay"
+        },
+        {
+          "source": "project.scope",
+          "text": "Scrub Seal & Overlay"
+        },
+        {
+          "source": "project.scope",
+          "text": "US 45"
+        },
+        {
+          "source": "project.scope",
+          "text": "US 45 from 0.35 mile south of Eret Road to MS 145"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official MDOT future-letting signal for scrub seal & overlay. Early-stage watch item; not yet represented as an open bid."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Watch for the letting package and identify likely primes before bid release."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "Monitor MDOT proposed letting / Bid Express"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Scrub Seal & Overlay"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "US 45"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "US 45 from 0.35 mile south of Eret Road to MS 145"
+        }
+      ]
+    },
+    {
       "projectId": "msproc-46856",
       "projectName": "Jones / 1130-27-R-IFBD-00026",
       "evidenceCount": 8,
@@ -4194,84 +4335,6 @@
         {
           "source": "project.scope",
           "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Tuesday, December 8, 2026, 2:"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-46992",
-      "projectName": "Forrest / 9280-27-R-IFBD-00020",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 9280-27-R-IFBD-00020"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00 p."
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "EQUIPMENT - TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00 p."
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-46993",
-      "projectName": "Forrest / 9280-27-R-IFBD-00021",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 9280-27-R-IFBD-00021"
-        },
-        {
-          "source": "project.scope",
-          "text": "SUPPLIES - TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "SUPPLIES - TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00"
         }
       ]
     },
@@ -4428,305 +4491,6 @@
         {
           "source": "opportunity.scope",
           "text": "NOTICE is hereby given that the Mayor and Council Of the City ofHattiesburg, Mississippi, Will receive sealed bids until December 10.2026 at 10:00 a.m. in the City Clerks Office, in the City Hall Of said City, for furnishing the City's requirements for th"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47131",
-      "projectName": "Forrest / 187-20261027113001 Hattiesburg",
-      "evidenceCount": 3,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 187-20261027113001 Hattiesburg"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE is hereby given that the Mayor and Council of the City of Hattiesburg, Mississippi, will receive sealed bids until December 3, 2026 at J 0:00 a.m. in the City Clerks Omee, in the City Hall of said City, for furnishing the City's requirements for th"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47158",
-      "projectName": "Jones / 1526-20261109140816 BSJC",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jones / 1526-20261109140816 BSJC"
-        },
-        {
-          "source": "project.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of BITUMINOUS MATERIALS IN PLACE. Bidder"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of BITUMINOUS MATERIALS IN PLACE. Bidder"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47159",
-      "projectName": "Jones / 1526-20261109141244 BSJC",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jones / 1526-20261109141244 BSJC"
-        },
-        {
-          "source": "project.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of SLURRY SEAL. Bidders are required to u"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of SLURRY SEAL. Bidders are required to u"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47160",
-      "projectName": "Jones / 1526-20261109141444 BSJC",
-      "evidenceCount": 9,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jones / 1526-20261109141444 BSJC"
-        },
-        {
-          "source": "project.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4th, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of various sizes of PLASTIC CULVERTS."
-        },
-        {
-          "source": "intelligence.fitEvidence",
-          "text": "culvert"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4th, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of various sizes of PLASTIC CULVERTS."
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47177",
-      "projectName": "Forrest / 187-20261109161025 Hattiesburg",
-      "evidenceCount": 3,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 187-20261109161025 Hattiesburg"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE is hereby given that the Mayor and Council ofthe City of Hattiesburg, Mississippi, will receive sealed bids until December 3.2026. at 10:00 in the City Clerks Office, in the City Hall ofsaid City, for furnishing the City's requirements for the foll"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47178",
-      "projectName": "Forrest / 187-20261109161317 Hattiesburg",
-      "evidenceCount": 3,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 187-20261109161317 Hattiesburg"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE is hereby given that the Mayor and Council of the City of Hattiesburg, Mississippi will receive sealed bids until 10:00 A.M., Thursday, December 3, 2026, in the City Clerk's Office in the City Halt of said City for furnishing the City's requirement"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47190",
-      "projectName": "Lincoln / 21-20261027090039 LCSD",
-      "evidenceCount": 9,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Lincoln / 21-20261027090039 LCSD"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Sealed bids for the construction of the BOGUE CHITTO ATTENDANCE CENTER, FOOTBALL FIELD GRADING AND IMPROVEMENTS PROJECT, for the Lincoln County School District in Lincoln County, Mississippi, will be received by David Martin, Superintendent of the Linco"
-        },
-        {
-          "source": "intelligence.fitEvidence",
-          "text": "grading"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Sealed bids for the construction of the BOGUE CHITTO ATTENDANCE CENTER, FOOTBALL FIELD GRADING AND IMPROVEMENTS PROJECT, for the Lincoln County School District in Lincoln County, Mississippi, will be received by David Martin, Superintendent of the Linco"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47196",
-      "projectName": "Lincoln / 21-20261027092525 Brookhaven",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Lincoln / 21-20261027092525 Brookhaven"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Sealed bids will be received until Thursday, December 3, 2026, 2:00 P.M. , and then publicly opened and read at the City Clerks office, City of Brookhaven, 101 West Chickasaw Street, Brookhaven, MS, 39601, for furnishing all labor, materials and equipm"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Sealed bids will be received until Thursday, December 3, 2026, 2:00 P.M. , and then publicly opened and read at the City Clerks office, City of Brookhaven, 101 West Chickasaw Street, Brookhaven, MS, 39601, for furnishing all labor, materials and equipm"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47213",
-      "projectName": "Harrison / 43-20261030105145 Gulfport",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Harrison / 43-20261030105145 Gulfport"
-        },
-        {
-          "source": "project.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "Notice is hereby given that the City of Gulfport will receive sealed bids until 10:00 am, local time, December 4, 2026 at the Office of Procurement, located at 1422 23rd Ave, Gulfport, MS 39501 after which time they opened and read aloud"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "SUPPLIES - NON-TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Notice is hereby given that the City of Gulfport will receive sealed bids until 10:00 am, local time, December 4, 2026 at the Office of Procurement, located at 1422 23rd Ave, Gulfport, MS 39501 after which time they opened and read aloud"
         }
       ]
     },

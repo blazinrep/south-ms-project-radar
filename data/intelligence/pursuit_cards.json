@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:51:21.912983+00:00",
+  "generatedAt": "2026-12-04T19:54:22.640184+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "profileReadiness": {
     "commercialLicense": {
@@ -20,7 +20,7 @@
       "status": "unknown"
     }
   },
-  "count": 103,
+  "count": 98,
   "topPursuitCards": [
     {
       "id": "gulfport_planroom-20714",
@@ -205,7 +205,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -259,7 +259,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -299,63 +299,6 @@
       ],
       "sourceRecordIds": [
         "mdot-110369-301000"
-      ]
-    },
-    {
-      "id": "msproc-47213",
-      "name": "Harrison / 43-20261030105145 Gulfport",
-      "owner": "MPTAP",
-      "county": "Harrison",
-      "city": "Harrison County",
-      "lat": 30.3674,
-      "lon": -89.0928,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-04T10:00:00-06:00",
-      "daysToDeadline": 1.1,
-      "distanceMiles": 75.3,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 32,
-      "fitScore": 20,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - NON-TECHNOLOGY",
-        "Notice is hereby given that the City of Gulfport will receive sealed bids until 10:00 am, local time, December 4, 2026 at the Office of Procurement, located at 1422 23rd Ave, Gulfport, MS 39501 after which time they opened and read aloud"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47213?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47213"
       ]
     },
     {
@@ -409,6 +352,59 @@
       ],
       "sourceRecordIds": [
         "mdot-109988-301000"
+      ]
+    },
+    {
+      "id": "mdot-109996-301000",
+      "name": "MDOT Proposed: US 45 \u2014 Wayne County Scrub Seal & Overlay",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Wayne",
+      "city": "Wayne County corridor",
+      "lat": 31.678,
+      "lon": -88.641,
+      "value": null,
+      "status": "Proposed 2027/11 letting",
+      "verified": "2026-12-04",
+      "freshnessStatus": null,
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 76.3,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 30,
+      "fitScore": 30,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official MDOT future-letting signal for scrub seal & overlay. Early-stage watch item; not yet represented as an open bid.",
+      "scope": [
+        "Scrub Seal & Overlay",
+        "US 45",
+        "US 45 from 0.35 mile south of Eret Road to MS 145"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Watch for the letting package and identify likely primes before bid release.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "Monitor MDOT proposed letting / Bid Express",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "mdot-109996-301000"
       ]
     },
     {
@@ -526,7 +522,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -754,7 +750,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -808,7 +804,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -848,63 +844,6 @@
       ],
       "sourceRecordIds": [
         "mdot-110369-301000"
-      ]
-    },
-    {
-      "id": "msproc-47213",
-      "name": "Harrison / 43-20261030105145 Gulfport",
-      "owner": "MPTAP",
-      "county": "Harrison",
-      "city": "Harrison County",
-      "lat": 30.3674,
-      "lon": -89.0928,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-04T10:00:00-06:00",
-      "daysToDeadline": 1.1,
-      "distanceMiles": 75.3,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 32,
-      "fitScore": 20,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - NON-TECHNOLOGY",
-        "Notice is hereby given that the City of Gulfport will receive sealed bids until 10:00 am, local time, December 4, 2026 at the Office of Procurement, located at 1422 23rd Ave, Gulfport, MS 39501 after which time they opened and read aloud"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47213?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47213"
       ]
     },
     {
@@ -958,6 +897,59 @@
       ],
       "sourceRecordIds": [
         "mdot-109988-301000"
+      ]
+    },
+    {
+      "id": "mdot-109996-301000",
+      "name": "MDOT Proposed: US 45 \u2014 Wayne County Scrub Seal & Overlay",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Wayne",
+      "city": "Wayne County corridor",
+      "lat": 31.678,
+      "lon": -88.641,
+      "value": null,
+      "status": "Proposed 2027/11 letting",
+      "verified": "2026-12-04",
+      "freshnessStatus": null,
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 76.3,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 30,
+      "fitScore": 30,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official MDOT future-letting signal for scrub seal & overlay. Early-stage watch item; not yet represented as an open bid.",
+      "scope": [
+        "Scrub Seal & Overlay",
+        "US 45",
+        "US 45 from 0.35 mile south of Eret Road to MS 145"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Watch for the letting package and identify likely primes before bid release.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "Monitor MDOT proposed letting / Bid Express",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "mdot-109996-301000"
       ]
     },
     {
@@ -1075,7 +1067,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1131,7 +1123,7 @@
       "verified": "2026-08-13",
       "freshnessStatus": null,
       "deadline": "2026-08-24T16:00:00",
-      "daysToDeadline": -100.9,
+      "daysToDeadline": -102.2,
       "distanceMiles": 34,
       "decision": "specialist_only",
       "recommendedLane": "specialist_only",
@@ -1249,7 +1241,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1760,7 +1752,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1812,7 +1804,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1863,7 +1855,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1914,7 +1906,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1964,7 +1956,7 @@
       "lon": -89.258,
       "value": null,
       "status": "Proposed 2027/05 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2015,7 +2007,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2117,7 +2109,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/02 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2159,38 +2151,39 @@
       ]
     },
     {
-      "id": "msproc-47008",
-      "name": "Forrest / 9280-27-R-IFBD-00023",
-      "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
-      "county": "Forrest",
-      "city": "Forrest County",
-      "lat": 31.3271,
-      "lon": -89.2903,
+      "id": "mdot-109352-301000",
+      "name": "MDOT Proposed: MS 528 \u2014 Jasper County Bridge Replacement",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Jasper",
+      "city": "Jasper County corridor",
+      "lat": 32.017,
+      "lon": -89.119,
       "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-08T14:00:00-06:00",
-      "daysToDeadline": 5.3,
-      "distanceMiles": 32.6,
+      "status": "Proposed 2027/11 letting",
+      "verified": "2026-12-04",
+      "freshnessStatus": null,
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 67.6,
       "decision": "low_priority",
-      "recommendedLane": "investigate",
+      "recommendedLane": "watch",
       "primeReadiness": "unknown",
       "actionPriority": 45,
-      "fitScore": 45,
-      "tradeFit": "none",
+      "fitScore": 46,
+      "tradeFit": "weak",
       "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "whyThisMatters": "Official MDOT future-letting signal for bridge replacement. Early-stage watch item; not yet represented as an open bid.",
       "scope": [
-        "CONSTRUCTION - SERVICES",
-        "Sealed bids will be received by the University of Southern Mississippi Physical Plant Division, located at West 4th Street, Hattiesburg, Mississippi 39401, until 2:00 p.m. local time, on Tuesday, December 8, 2026 for supplying all labor, equipment, and ma"
+        "Bridge Replacement",
+        "MS 528",
+        "SR 528 over Tallahalla Creek (#11.0)"
       ],
       "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "firstAction": "Watch for the letting package and identify likely primes before bid release.",
       "secondAction": null,
       "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47008?AppId=1",
+      "contact": "Monitor MDOT proposed letting / Bid Express",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "blockersAndChecks": [
         {
           "type": "commercial_license",
@@ -2201,71 +2194,11 @@
           "type": "bonding",
           "status": "unknown",
           "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
         }
       ],
       "riskFlags": [],
       "sourceRecordIds": [
-        "msproc-47008"
-      ]
-    },
-    {
-      "id": "msproc-47091",
-      "name": "Forrest / 9280-27-R-IFBD-00024",
-      "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
-      "county": "Forrest",
-      "city": "Forrest County",
-      "lat": 31.3271,
-      "lon": -89.2903,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-09T00:00:00-06:00",
-      "daysToDeadline": 5.7,
-      "distanceMiles": 32.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 45,
-      "fitScore": 45,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "EQUIPMENT - TECHNOLOGY",
-        "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Wednesday, December 9, 2026, 2"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47091?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47091"
+        "mdot-109352-301000"
       ]
     },
     {
@@ -2278,10 +2211,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-10T10:00:00-06:00",
-      "daysToDeadline": 7.1,
+      "daysToDeadline": 5.8,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2333,10 +2266,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-10T10:00:00-06:00",
-      "daysToDeadline": 7.1,
+      "daysToDeadline": 5.8,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2388,7 +2321,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2438,7 +2371,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2533,63 +2466,6 @@
       ]
     },
     {
-      "id": "msproc-47160",
-      "name": "Jones / 1526-20261109141444 BSJC",
-      "owner": "MPTAP",
-      "county": "Jones",
-      "city": "Jones County",
-      "lat": 31.6941,
-      "lon": -89.1306,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-04T10:00:00-06:00",
-      "daysToDeadline": 1.1,
-      "distanceMiles": 51.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 45,
-      "fitScore": 44,
-      "tradeFit": "weak",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - NON-TECHNOLOGY",
-        "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4th, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of various sizes of PLASTIC CULVERTS."
-      ],
-      "fitEvidence": [
-        "culvert"
-      ],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47160?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47160"
-      ]
-    },
-    {
       "id": "msproc-46856",
       "name": "Jones / 1130-27-R-IFBD-00026",
       "owner": "MS DEPT FINANCE AND ADMINISTRATION",
@@ -2599,10 +2475,10 @@
       "lon": -89.1306,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-10T14:00:00-06:00",
-      "daysToDeadline": 7.3,
+      "daysToDeadline": 6.0,
       "distanceMiles": 51.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2645,40 +2521,38 @@
       ]
     },
     {
-      "id": "msproc-47190",
-      "name": "Lincoln / 21-20261027090039 LCSD",
-      "owner": "MPTAP",
-      "county": "Lincoln",
-      "city": "Lincoln County",
-      "lat": 31.5791,
-      "lon": -90.4407,
+      "id": "msproc-47008",
+      "name": "Forrest / 9280-27-R-IFBD-00023",
+      "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
+      "county": "Forrest",
+      "city": "Forrest County",
+      "lat": 31.3271,
+      "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": "live_verified",
-      "deadline": "2026-12-03T10:00:00-06:00",
-      "daysToDeadline": 0.1,
-      "distanceMiles": 42.3,
+      "deadline": "2026-12-08T14:00:00-06:00",
+      "daysToDeadline": 4.0,
+      "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
       "primeReadiness": "unknown",
       "actionPriority": 45,
-      "fitScore": 41,
-      "tradeFit": "weak",
+      "fitScore": 36,
+      "tradeFit": "none",
       "evidenceLevel": "source_record",
       "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
       "scope": [
         "CONSTRUCTION - SERVICES",
-        "Sealed bids for the construction of the BOGUE CHITTO ATTENDANCE CENTER, FOOTBALL FIELD GRADING AND IMPROVEMENTS PROJECT, for the Lincoln County School District in Lincoln County, Mississippi, will be received by David Martin, Superintendent of the Linco"
+        "Sealed bids will be received by the University of Southern Mississippi Physical Plant Division, located at West 4th Street, Hattiesburg, Mississippi 39401, until 2:00 p.m. local time, on Tuesday, December 8, 2026 for supplying all labor, equipment, and ma"
       ],
-      "fitEvidence": [
-        "grading"
-      ],
+      "fitEvidence": [],
       "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
       "secondAction": null,
       "stopIf": null,
       "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47190?AppId=1",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47008?AppId=1",
       "blockersAndChecks": [
         {
           "type": "commercial_license",
@@ -2698,12 +2572,12 @@
       ],
       "riskFlags": [],
       "sourceRecordIds": [
-        "msproc-47190"
+        "msproc-47008"
       ]
     },
     {
-      "id": "msproc-46992",
-      "name": "Forrest / 9280-27-R-IFBD-00020",
+      "id": "msproc-47091",
+      "name": "Forrest / 9280-27-R-IFBD-00024",
       "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
       "county": "Forrest",
       "city": "Forrest County",
@@ -2711,29 +2585,29 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": "live_verified",
-      "deadline": "2026-12-03T14:00:00-06:00",
-      "daysToDeadline": 0.3,
+      "deadline": "2026-12-09T00:00:00-06:00",
+      "daysToDeadline": 4.4,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
       "primeReadiness": "unknown",
-      "actionPriority": 44,
-      "fitScore": 32,
+      "actionPriority": 45,
+      "fitScore": 36,
       "tradeFit": "none",
       "evidenceLevel": "source_record",
       "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
       "scope": [
         "EQUIPMENT - TECHNOLOGY",
-        "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00 p."
+        "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Wednesday, December 9, 2026, 2"
       ],
       "fitEvidence": [],
       "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
       "secondAction": null,
       "stopIf": null,
       "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/46992?AppId=1",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47091?AppId=1",
       "blockersAndChecks": [
         {
           "type": "commercial_license",
@@ -2753,62 +2627,7 @@
       ],
       "riskFlags": [],
       "sourceRecordIds": [
-        "msproc-46992"
-      ]
-    },
-    {
-      "id": "msproc-46993",
-      "name": "Forrest / 9280-27-R-IFBD-00021",
-      "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
-      "county": "Forrest",
-      "city": "Forrest County",
-      "lat": 31.3271,
-      "lon": -89.2903,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-03T14:00:00-06:00",
-      "daysToDeadline": 0.3,
-      "distanceMiles": 32.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 44,
-      "fitScore": 32,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - TECHNOLOGY",
-        "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/46993?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-46993"
+        "msproc-47091"
       ]
     },
     {
@@ -2821,7 +2640,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2872,7 +2691,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2975,7 +2794,7 @@
       "lon": -89.826,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3026,7 +2845,7 @@
       "lon": -89.807,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3128,7 +2947,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3179,7 +2998,7 @@
       "lon": -90.107,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3230,7 +3049,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3281,7 +3100,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3332,7 +3151,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3422,171 +3241,6 @@
       "riskFlags": [],
       "sourceRecordIds": [
         "mdot-110300-302000"
-      ]
-    },
-    {
-      "id": "msproc-47196",
-      "name": "Lincoln / 21-20261027092525 Brookhaven",
-      "owner": "MPTAP",
-      "county": "Lincoln",
-      "city": "Lincoln County",
-      "lat": 31.5791,
-      "lon": -90.4407,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-03T14:00:00-06:00",
-      "daysToDeadline": 0.3,
-      "distanceMiles": 42.3,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 42,
-      "fitScore": 30,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "Sealed bids will be received until Thursday, December 3, 2026, 2:00 P.M. , and then publicly opened and read at the City Clerks office, City of Brookhaven, 101 West Chickasaw Street, Brookhaven, MS, 39601, for furnishing all labor, materials and equipm"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47196?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47196"
-      ]
-    },
-    {
-      "id": "msproc-47158",
-      "name": "Jones / 1526-20261109140816 BSJC",
-      "owner": "MPTAP",
-      "county": "Jones",
-      "city": "Jones County",
-      "lat": 31.6941,
-      "lon": -89.1306,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-04T10:00:00-06:00",
-      "daysToDeadline": 1.1,
-      "distanceMiles": 51.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 42,
-      "fitScore": 30,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - NON-TECHNOLOGY",
-        "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of BITUMINOUS MATERIALS IN PLACE. Bidder"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47158?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47158"
-      ]
-    },
-    {
-      "id": "msproc-47159",
-      "name": "Jones / 1526-20261109141244 BSJC",
-      "owner": "MPTAP",
-      "county": "Jones",
-      "city": "Jones County",
-      "lat": 31.6941,
-      "lon": -89.1306,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-03",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-04T10:00:00-06:00",
-      "daysToDeadline": 1.1,
-      "distanceMiles": 51.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 42,
-      "fitScore": 30,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - NON-TECHNOLOGY",
-        "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of SLURRY SEAL. Bidders are required to u"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47159?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47159"
       ]
     },
     {
@@ -4008,7 +3662,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/02 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4060,7 +3714,7 @@
       "lon": -89.919,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4111,7 +3765,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4162,7 +3816,7 @@
       "lon": -89.919,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4213,7 +3867,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4264,7 +3918,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4315,7 +3969,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4366,7 +4020,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4417,7 +4071,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4674,7 +4328,7 @@
       "lon": -89.119,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4725,7 +4379,7 @@
       "lon": -88.647,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4776,7 +4430,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4814,6 +4468,57 @@
       "riskFlags": [],
       "sourceRecordIds": [
         "mdot-110116-302000"
+      ]
+    },
+    {
+      "id": "mdot-109995-301000",
+      "name": "MDOT Proposed: US 49 \u2014 Harrison County Mill & Overlay",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Harrison",
+      "city": "Harrison County corridor",
+      "lat": 30.416,
+      "lon": -89.083,
+      "value": null,
+      "status": "Proposed 2027/11 letting",
+      "verified": "2026-12-04",
+      "freshnessStatus": null,
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 73.0,
+      "decision": "low_priority",
+      "recommendedLane": "watch",
+      "primeReadiness": "unknown",
+      "actionPriority": 37,
+      "fitScore": 37,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official MDOT future-letting signal for mill & overlay. Early-stage watch item; not yet represented as an open bid.",
+      "scope": [
+        "Mill & Overlay",
+        "US 49",
+        "US 49 from the North End of Little Biloxi River Bridge to Biloxi Cut-Off Road"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Watch for the letting package and identify likely primes before bid release.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "Monitor MDOT proposed letting / Bid Express",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "mdot-109995-301000"
       ]
     },
     {
@@ -5328,7 +5033,7 @@
       "lon": null,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-03",
+      "verified": "2026-12-04",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
