@@ -1,552 +1,5 @@
 [
   {
-    "id": "mdot-108949-301000",
-    "name": "MDOT Proposed: MS 57 \u2014 Greene County Overlay",
-    "county": "Greene",
-    "city": "Greene County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "MS 57",
-      "SR 57 from Strange Street to Wayne County Line"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890291+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "108949/301000",
-    "sourceFedProjectNo": "STBG-0002-02(076)",
-    "sourceParallelProjectNo": "",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-108949-302000",
-    "name": "MDOT Proposed: MS 57 \u2014 Wayne County Overlay",
-    "county": "Wayne",
-    "city": "Wayne County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "MS 57",
-      "SR 57 from Greene County Line to US 45"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890304+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "108949/302000",
-    "sourceFedProjectNo": "STBG-0002-02(076)",
-    "sourceParallelProjectNo": "108949/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-108949-303000",
-    "name": "MDOT Proposed: US 45 \u2014 Greene County Overlay",
-    "county": "Greene",
-    "city": "Greene County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "US 45",
-      "US 45 from Alabama State Line to the Wayne County Line"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890314+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "108949/303000",
-    "sourceFedProjectNo": "STBG-0025-02(017)",
-    "sourceParallelProjectNo": "108949/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-108949-304000",
-    "name": "MDOT Proposed: US 45 \u2014 Wayne County Overlay",
-    "county": "Wayne",
-    "city": "Wayne County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "US 45",
-      "US 45 from Greene County Line to 0.35 mile South of Eret Road"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890319+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "108949/304000",
-    "sourceFedProjectNo": "STBG-0025-02(017)",
-    "sourceParallelProjectNo": "108949/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-109987-301000",
-    "name": "MDOT Proposed: MS 42 \u2014 Greene County Overlay",
-    "county": "Greene",
-    "city": "Greene County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "MS 42",
-      "MS 42 from the intersection of Old MS 57 (Main Street) in State Line to the Wayne County Line"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890323+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "109987/301000",
-    "sourceFedProjectNo": "STBG-0063-04(012)",
-    "sourceParallelProjectNo": "108949/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-109988-301000",
-    "name": "MDOT Proposed: MS 42 \u2014 Wayne County Overlay",
-    "county": "Wayne",
-    "city": "Wayne County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "MS 42",
-      "MS 42 from the Greene County Line to the intersection of US 45 and MS 42 from US 45 to the Alabama State Line"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890326+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "109988/301000",
-    "sourceFedProjectNo": "STBG-0063-04(013)",
-    "sourceParallelProjectNo": "108949/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-109986-301000",
-    "name": "MDOT Proposed: US 11 \u2014 Forrest County Overlay",
-    "county": "Forrest",
-    "city": "Forrest County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 66,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Overlay",
-      "US 11",
-      "US 11 from the north Abutment of the Leaf River Bridge to the Jones County Line"
-    ],
-    "why": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "paving_base",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890330+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "109986/301000",
-    "sourceFedProjectNo": "STBG-2170-00(028)",
-    "sourceParallelProjectNo": "",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-110044-301000",
-    "name": "MDOT Proposed: I 55 \u2014 Lincoln County Bridge Repair",
-    "county": "Lincoln",
-    "city": "Lincoln County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 82,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Bridge Repair",
-      "I 55",
-      "I-55 over CNIC Railroad (Br #s 40.3 A & B)"
-    ],
-    "why": "Official MDOT future-letting signal for bridge repair. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "excavation",
-      "grading",
-      "drainage",
-      "erosion_control",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890334+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "110044/301000",
-    "sourceFedProjectNo": "NHPP-0055-01(153)",
-    "sourceParallelProjectNo": "",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-110299-301000",
-    "name": "MDOT Proposed: MS 589 \u2014 Covington County Storm Damage",
-    "county": "Covington",
-    "city": "Covington County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 60,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Storm Damage",
-      "MS 589",
-      "SR 589 over Beaver Creek - Box Culvert"
-    ],
-    "why": "Official MDOT future-letting signal for storm damage. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890338+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "110299/301000",
-    "sourceFedProjectNo": "ER-0240-00(021)",
-    "sourceParallelProjectNo": "",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-110300-302000",
-    "name": "MDOT Proposed: US 49 \u2014 Covington County Storm Damage",
-    "county": "Covington",
-    "city": "Covington County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 60,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Storm Damage",
-      "US 49",
-      "US 49 Retaining Wall and Median Inlet - PR"
-    ],
-    "why": "Official MDOT future-letting signal for storm damage. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890382+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "110300/302000",
-    "sourceFedProjectNo": "ER-0008-02(137)",
-    "sourceParallelProjectNo": "110299/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-110377-301000",
-    "name": "MDOT Proposed: US 49 \u2014 Covington County Bridge Repair",
-    "county": "Covington",
-    "city": "Covington County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 82,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Bridge Repair",
-      "US 49",
-      "US 49 over Big Swamp Creek Bridge #s 90.1A & 90.1B)"
-    ],
-    "why": "Official MDOT future-letting signal for bridge repair. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "excavation",
-      "grading",
-      "drainage",
-      "erosion_control",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890386+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "110377/301000",
-    "sourceFedProjectNo": "ER-0008-02(139)",
-    "sourceParallelProjectNo": "110299/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
-    "id": "mdot-110378-301000",
-    "name": "MDOT Proposed: US 49 \u2014 Covington County Bridge Repair",
-    "county": "Covington",
-    "city": "Covington County corridor",
-    "lat": null,
-    "lon": null,
-    "status": "Proposed 2026/11 letting",
-    "bucket": "ahead",
-    "deadline": null,
-    "prebid": null,
-    "value": null,
-    "match": 82,
-    "timing": 72,
-    "confidence": 99,
-    "distance": null,
-    "scope": [
-      "Bridge Repair",
-      "US 49",
-      "US 49 over Double Branch Creek (Bridge # 89.1B)"
-    ],
-    "why": "Official MDOT future-letting signal for bridge repair. Early-stage watch item; not yet represented as an open bid.",
-    "owner": "Mississippi Department of Transportation",
-    "contact": "Monitor MDOT proposed letting / Bid Express",
-    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
-    "sourceType": "Official MDOT proposed letting",
-    "capabilityTags": [
-      "excavation",
-      "grading",
-      "drainage",
-      "erosion_control",
-      "hauling"
-    ],
-    "lifecycleStage": "pre_bid_or_preconstruction",
-    "signalType": "future_letting",
-    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
-    "changeStatus": "watch",
-    "automation": {
-      "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890390+00:00",
-      "needsHumanReview": false
-    },
-    "sourceProjectNo": "110378/301000",
-    "sourceFedProjectNo": "ER-0008-02(138)",
-    "sourceParallelProjectNo": "110299/301000",
-    "proposedMonth": "2026-11-01"
-  },
-  {
     "id": "mdot-108781-306000",
     "name": "MDOT Proposed: MS 15 \u2014 Harrison County Bridge Preventive Maintenance",
     "county": "Harrison",
@@ -571,7 +24,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -583,7 +36,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890397+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016851+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108781/306000",
@@ -615,7 +68,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -627,7 +80,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890401+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016885+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108781/306100",
@@ -660,7 +113,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -672,7 +125,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890404+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016900+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110393/301000",
@@ -705,7 +158,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -717,7 +170,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890408+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016908+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109953/301000",
@@ -750,7 +203,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "hauling"
@@ -761,7 +214,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890413+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016914+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110244/301000",
@@ -794,7 +247,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -809,7 +262,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890417+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016921+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108393/301000",
@@ -842,7 +295,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -854,7 +307,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890422+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016930+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109798/301000",
@@ -887,7 +340,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -899,7 +352,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890425+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016935+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109798/303000",
@@ -932,7 +385,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -947,7 +400,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890428+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016941+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109087/301000",
@@ -979,7 +432,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -994,7 +447,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890433+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016947+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109087/302000",
@@ -1027,7 +480,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -1039,7 +492,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890437+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016955+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109799/301000",
@@ -1072,7 +525,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -1084,7 +537,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890441+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016960+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110242/301000",
@@ -1116,7 +569,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1131,7 +584,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890445+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016966+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110373/301000",
@@ -1164,7 +617,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1179,7 +632,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890448+00:00",
+      "lastSeen": "2026-12-04T19:41:44.016971+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108394/301000",
@@ -1212,7 +665,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1227,7 +680,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890452+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017030+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109083/301000",
@@ -1260,7 +713,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1275,7 +728,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890455+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017035+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109083/302000",
@@ -1307,7 +760,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1322,7 +775,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890458+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017042+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110369/301000",
@@ -1355,7 +808,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "hauling"
@@ -1366,7 +819,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890463+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017048+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "307909/301000",
@@ -1399,7 +852,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1414,7 +867,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890467+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017053+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110370/301000",
@@ -1447,7 +900,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1462,7 +915,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890470+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017060+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108395/301000",
@@ -1495,7 +948,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -1510,7 +963,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890473+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017067+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110368/301000",
@@ -1543,7 +996,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -1555,7 +1008,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890476+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017072+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "310375/301000",
@@ -1588,7 +1041,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -1600,7 +1053,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890480+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017077+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110248/301000",
@@ -1633,7 +1086,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "hauling"
@@ -1644,7 +1097,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890483+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017084+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "309951/301000",
@@ -1677,7 +1130,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -1689,7 +1142,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890487+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017090+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108782/307000",
@@ -1722,7 +1175,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -1734,7 +1187,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890491+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017095+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108782/307100",
@@ -1767,7 +1220,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -1779,7 +1232,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890495+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017100+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108782/307200",
@@ -1812,7 +1265,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -1824,7 +1277,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890498+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017108+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109471/301000",
@@ -1857,7 +1310,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -1869,7 +1322,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890502+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017113+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "310366/301000",
@@ -1902,7 +1355,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -1914,7 +1367,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890507+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017118+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108782/306000",
@@ -1947,7 +1400,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -1959,7 +1412,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890513+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017123+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108782/306100",
@@ -1992,7 +1445,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2004,7 +1457,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890516+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017128+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110074/301000",
@@ -2037,7 +1490,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2049,7 +1502,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890521+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017133+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110087/301000",
@@ -2082,7 +1535,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2094,7 +1547,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890526+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017138+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110088/301000",
@@ -2127,7 +1580,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2139,7 +1592,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890529+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017143+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110089/301000",
@@ -2172,7 +1625,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2184,7 +1637,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890533+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017150+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110335/301000",
@@ -2216,7 +1669,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "drainage",
@@ -2228,7 +1681,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890536+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017155+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "108781/307000",
@@ -2261,7 +1714,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2273,7 +1726,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890541+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017160+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109808/301000",
@@ -2305,7 +1758,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "excavation",
@@ -2320,7 +1773,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890544+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017165+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110374/301000",
@@ -2353,7 +1806,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "hauling"
@@ -2364,7 +1817,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890548+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017171+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109980/301000",
@@ -2397,7 +1850,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "paving_base",
@@ -2409,7 +1862,7 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890551+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017178+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "109994/301000",
@@ -2441,7 +1894,7 @@
     "owner": "Mississippi Department of Transportation",
     "contact": "Monitor MDOT proposed letting / Bid Express",
     "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-    "verified": "2026-12-03",
+    "verified": "2026-12-04",
     "sourceType": "Official MDOT proposed letting",
     "capabilityTags": [
       "hauling"
@@ -2452,12 +1905,149 @@
     "changeStatus": "watch",
     "automation": {
       "sourceKey": "mdot_proposed",
-      "lastSeen": "2026-12-03T13:18:22.890555+00:00",
+      "lastSeen": "2026-12-04T19:41:44.017185+00:00",
       "needsHumanReview": false
     },
     "sourceProjectNo": "110116/302000",
     "sourceFedProjectNo": "STBG-9999-06(410)",
     "sourceParallelProjectNo": "",
     "proposedMonth": "2027-10-01"
+  },
+  {
+    "id": "mdot-109352-301000",
+    "name": "MDOT Proposed: MS 528 \u2014 Jasper County Bridge Replacement",
+    "county": "Jasper",
+    "city": "Jasper County corridor",
+    "lat": null,
+    "lon": null,
+    "status": "Proposed 2027/11 letting",
+    "bucket": "ahead",
+    "deadline": null,
+    "prebid": null,
+    "value": null,
+    "match": 90,
+    "timing": 72,
+    "confidence": 99,
+    "distance": null,
+    "scope": [
+      "Bridge Replacement",
+      "MS 528",
+      "SR 528 over Tallahalla Creek (#11.0)"
+    ],
+    "why": "Official MDOT future-letting signal for bridge replacement. Early-stage watch item; not yet represented as an open bid.",
+    "owner": "Mississippi Department of Transportation",
+    "contact": "Monitor MDOT proposed letting / Bid Express",
+    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+    "verified": "2026-12-04",
+    "sourceType": "Official MDOT proposed letting",
+    "capabilityTags": [
+      "excavation",
+      "grading",
+      "drainage",
+      "erosion_control",
+      "hauling"
+    ],
+    "lifecycleStage": "pre_bid_or_preconstruction",
+    "signalType": "future_letting",
+    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
+    "changeStatus": "watch",
+    "automation": {
+      "sourceKey": "mdot_proposed",
+      "lastSeen": "2026-12-04T19:41:44.017193+00:00",
+      "needsHumanReview": false
+    },
+    "sourceProjectNo": "109352/301000",
+    "sourceFedProjectNo": "STBG-0336-00(012)",
+    "sourceParallelProjectNo": "",
+    "proposedMonth": "2027-11-01"
+  },
+  {
+    "id": "mdot-109995-301000",
+    "name": "MDOT Proposed: US 49 \u2014 Harrison County Mill & Overlay",
+    "county": "Harrison",
+    "city": "Harrison County corridor",
+    "lat": null,
+    "lon": null,
+    "status": "Proposed 2027/11 letting",
+    "bucket": "ahead",
+    "deadline": null,
+    "prebid": null,
+    "value": null,
+    "match": 68,
+    "timing": 72,
+    "confidence": 99,
+    "distance": null,
+    "scope": [
+      "Mill & Overlay",
+      "US 49",
+      "US 49 from the North End of Little Biloxi River Bridge to Biloxi Cut-Off Road"
+    ],
+    "why": "Official MDOT future-letting signal for mill & overlay. Early-stage watch item; not yet represented as an open bid.",
+    "owner": "Mississippi Department of Transportation",
+    "contact": "Monitor MDOT proposed letting / Bid Express",
+    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+    "verified": "2026-12-04",
+    "sourceType": "Official MDOT proposed letting",
+    "capabilityTags": [
+      "paving_base",
+      "hauling"
+    ],
+    "lifecycleStage": "pre_bid_or_preconstruction",
+    "signalType": "future_letting",
+    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
+    "changeStatus": "watch",
+    "automation": {
+      "sourceKey": "mdot_proposed",
+      "lastSeen": "2026-12-04T19:41:44.017198+00:00",
+      "needsHumanReview": false
+    },
+    "sourceProjectNo": "109995/301000",
+    "sourceFedProjectNo": "NHPP-0008-01(159)",
+    "sourceParallelProjectNo": "",
+    "proposedMonth": "2027-11-01"
+  },
+  {
+    "id": "mdot-109996-301000",
+    "name": "MDOT Proposed: US 45 \u2014 Wayne County Scrub Seal & Overlay",
+    "county": "Wayne",
+    "city": "Wayne County corridor",
+    "lat": null,
+    "lon": null,
+    "status": "Proposed 2027/11 letting",
+    "bucket": "ahead",
+    "deadline": null,
+    "prebid": null,
+    "value": null,
+    "match": 60,
+    "timing": 72,
+    "confidence": 99,
+    "distance": null,
+    "scope": [
+      "Scrub Seal & Overlay",
+      "US 45",
+      "US 45 from 0.35 mile south of Eret Road to MS 145"
+    ],
+    "why": "Official MDOT future-letting signal for scrub seal & overlay. Early-stage watch item; not yet represented as an open bid.",
+    "owner": "Mississippi Department of Transportation",
+    "contact": "Monitor MDOT proposed letting / Bid Express",
+    "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+    "verified": "2026-12-04",
+    "sourceType": "Official MDOT proposed letting",
+    "capabilityTags": [
+      "hauling"
+    ],
+    "lifecycleStage": "pre_bid_or_preconstruction",
+    "signalType": "future_letting",
+    "nextMove": "Watch for the letting package and identify likely primes before bid release.",
+    "changeStatus": "watch",
+    "automation": {
+      "sourceKey": "mdot_proposed",
+      "lastSeen": "2026-12-04T19:41:44.017205+00:00",
+      "needsHumanReview": false
+    },
+    "sourceProjectNo": "109996/301000",
+    "sourceFedProjectNo": "NHPP-0202-00(039)",
+    "sourceParallelProjectNo": "",
+    "proposedMonth": "2027-11-01"
   }
 ]
