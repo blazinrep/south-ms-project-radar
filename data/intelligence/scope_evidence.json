@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 116,
+  "projectCount": 117,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4491,6 +4491,45 @@
         {
           "source": "opportunity.scope",
           "text": "NOTICE is hereby given that the Mayor and Council Of the City ofHattiesburg, Mississippi, Will receive sealed bids until December 10.2026 at 10:00 a.m. in the City Clerks Office, in the City Hall Of said City, for furnishing the City's requirements for th"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47236",
+      "projectName": "Jackson / 242-20261027144308 JCSD",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jackson / 242-20261027144308 JCSD"
+        },
+        {
+          "source": "project.scope",
+          "text": "EQUIPMENT - TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "EQUIPMENT - TECHNOLOGY"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
         }
       ]
     },
