@@ -10,42 +10,6 @@
     "county": "Forrest"
   },
   {
-    "detail_id": 46992,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "9280-27-R-IFBD-00020",
-      "Advertised Date": "11/12/2026 8:00 AM",
-      "RFx #": "3160008390",
-      "Submission Date": "12/03/2026 2:00 PM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "COMMODITIES",
-      "RFx Opening Date": "12/03/2026 2:00 PM",
-      "Sub Procurement Category": "EQUIPMENT - TECHNOLOGY",
-      "RFx Type": "Invitation for Bid",
-      "Agency": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
-      "RFx Description": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00 p."
-    }
-  },
-  {
-    "detail_id": 46993,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "9280-27-R-IFBD-00021",
-      "Advertised Date": "11/12/2026 8:00 AM",
-      "RFx #": "3160008391",
-      "Submission Date": "12/03/2026 2:00 PM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "COMMODITIES",
-      "RFx Opening Date": "12/03/2026 2:00 PM",
-      "Sub Procurement Category": "SUPPLIES - TECHNOLOGY",
-      "RFx Type": "Invitation for Bid",
-      "Agency": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
-      "RFx Description": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Thursday, December 3, 2026, 2:00"
-    }
-  },
-  {
     "detail_id": 47008,
     "decision": "publish",
     "county": "Forrest"
@@ -64,228 +28,6 @@
     "detail_id": 47130,
     "decision": "publish",
     "county": "Forrest"
-  },
-  {
-    "detail_id": 47131,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "187-20261027113001 Hattiesburg",
-      "Advertised Date": "11/18/2026 5:00 PM",
-      "RFx #": "3170037027",
-      "Submission Date": "12/03/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "EQUIPMENT - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "NOTICE is hereby given that the Mayor and Council of the City of Hattiesburg, Mississippi, will receive sealed bids until December 3, 2026 at J 0:00 a.m. in the City Clerks Omee, in the City Hall of said City, for furnishing the City's requirements for th"
-    }
-  },
-  {
-    "detail_id": 47158,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "1526-20261109140816 BSJC",
-      "Advertised Date": "11/23/2026 5:00 PM",
-      "RFx #": "3170037071",
-      "Submission Date": "12/04/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "SUPPLIES - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of BITUMINOUS MATERIALS IN PLACE. Bidder"
-    }
-  },
-  {
-    "detail_id": 47159,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "1526-20261109141244 BSJC",
-      "Advertised Date": "11/23/2026 5:00 PM",
-      "RFx #": "3170037072",
-      "Submission Date": "12/04/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "SUPPLIES - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of SLURRY SEAL. Bidders are required to u"
-    }
-  },
-  {
-    "detail_id": 47160,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "1526-20261109141444 BSJC",
-      "Advertised Date": "11/23/2026 5:00 PM",
-      "RFx #": "3170037073",
-      "Submission Date": "12/04/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "SUPPLIES - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Notice is hereby given that the Board of Supervisors of Jones County, Mississippi will receive sealed bids until Friday, December 4th, 2026, at 10:00 a.m. at the Courthouse in Laurel, Mississippi for the purchase of various sizes of PLASTIC CULVERTS."
-    }
-  },
-  {
-    "detail_id": 47177,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "187-20261109161025 Hattiesburg",
-      "Advertised Date": "11/23/2026 5:00 PM",
-      "RFx #": "3170037086",
-      "Submission Date": "12/03/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "PERSONNEL SERVICES NON-IT",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "EQUIPMENT - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "NOTICE is hereby given that the Mayor and Council ofthe City of Hattiesburg, Mississippi, will receive sealed bids until December 3.2026. at 10:00 in the City Clerks Office, in the City Hall ofsaid City, for furnishing the City's requirements for the foll"
-    }
-  },
-  {
-    "detail_id": 47178,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "187-20261109161317 Hattiesburg",
-      "Advertised Date": "11/23/2026 5:00 PM",
-      "RFx #": "3170037087",
-      "Submission Date": "12/03/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "EQUIPMENT - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "NOTICE is hereby given that the Mayor and Council of the City of Hattiesburg, Mississippi will receive sealed bids until 10:00 A.M., Thursday, December 3, 2026, in the City Clerk's Office in the City Halt of said City for furnishing the City's requirement"
-    }
-  },
-  {
-    "detail_id": 47190,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "21-20261027090039 LCSD",
-      "Advertised Date": "11/24/2026 5:00 PM",
-      "RFx #": "3170037102",
-      "Submission Date": "12/03/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Sealed bids for the construction of the BOGUE CHITTO ATTENDANCE CENTER, FOOTBALL FIELD GRADING AND IMPROVEMENTS PROJECT, for the Lincoln County School District in Lincoln County, Mississippi, will be received by David Martin, Superintendent of the Linco"
-    }
-  },
-  {
-    "detail_id": 47196,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "21-20261027092525 Brookhaven",
-      "Advertised Date": "11/24/2026 5:00 PM",
-      "RFx #": "3170037103",
-      "Submission Date": "12/03/2026 2:00 PM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Sealed bids will be received until Thursday, December 3, 2026, 2:00 P.M. , and then publicly opened and read at the City Clerks office, City of Brookhaven, 101 West Chickasaw Street, Brookhaven, MS, 39601, for furnishing all labor, materials and equipm"
-    }
-  },
-  {
-    "detail_id": 47213,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "43-20261030105145 Gulfport",
-      "Advertised Date": "11/30/2026 5:00 PM",
-      "RFx #": "3170037112",
-      "Submission Date": "12/04/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "COMMODITIES",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "SUPPLIES - NON-TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Notice is hereby given that the City of Gulfport will receive sealed bids until 10:00 am, local time, December 4, 2026 at the Office of Procurement, located at 1422 23rd Ave, Gulfport, MS 39501 after which time they opened and read aloud"
-    }
-  },
-  {
-    "detail_id": 47220,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47221,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47222,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47223,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47224,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47225,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47226,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47227,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
   },
   {
     "detail_id": 47228,
@@ -320,6 +62,99 @@
   },
   {
     "detail_id": 47232,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47233,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47234,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47235,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47236,
+    "decision": "publish",
+    "county": "Jackson"
+  },
+  {
+    "detail_id": 47237,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47238,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47239,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47240,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47241,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47242,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47243,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47244,
     "decision": "skip_discovery_candidate",
     "reason": [
       "not_construction_relevant",
