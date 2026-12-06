@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:30:41.506031+00:00",
+  "generatedAt": "2026-12-06T19:30:06.309801+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "profileReadiness": {
     "commercialLicense": {
@@ -196,63 +196,6 @@
       ]
     },
     {
-      "id": "msproc-47236",
-      "name": "Jackson / 242-20261027144308 JCSD",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "city": "Jackson County",
-      "lat": 30.3674,
-      "lon": -88.5561,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-05",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-11T13:00:00-06:00",
-      "daysToDeadline": 6.0,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 37,
-      "fitScore": 30,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "EQUIPMENT - TECHNOLOGY",
-        "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47236?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47236"
-      ]
-    },
-    {
       "id": "mdot-109083-301000",
       "name": "MDOT Proposed: US 11 \u2014 Clarke County Bridge Replacement",
       "owner": "Mississippi Department of Transportation",
@@ -262,7 +205,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -316,7 +259,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -356,6 +299,63 @@
       ],
       "sourceRecordIds": [
         "mdot-110369-301000"
+      ]
+    },
+    {
+      "id": "msproc-47236",
+      "name": "Jackson / 242-20261027144308 JCSD",
+      "owner": "MPTAP",
+      "county": "Jackson",
+      "city": "Jackson County",
+      "lat": 30.3674,
+      "lon": -88.5561,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-06",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-11T13:00:00-06:00",
+      "daysToDeadline": 5.0,
+      "distanceMiles": 97.5,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 31,
+      "fitScore": 21,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "EQUIPMENT - TECHNOLOGY",
+        "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47236?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "msproc-47236"
       ]
     },
     {
@@ -421,7 +421,7 @@
       "lon": -88.641,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -745,63 +745,6 @@
       ]
     },
     {
-      "id": "msproc-47236",
-      "name": "Jackson / 242-20261027144308 JCSD",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "city": "Jackson County",
-      "lat": 30.3674,
-      "lon": -88.5561,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-05",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-11T13:00:00-06:00",
-      "daysToDeadline": 6.0,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 37,
-      "fitScore": 30,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "EQUIPMENT - TECHNOLOGY",
-        "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47236?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47236"
-      ]
-    },
-    {
       "id": "mdot-109083-301000",
       "name": "MDOT Proposed: US 11 \u2014 Clarke County Bridge Replacement",
       "owner": "Mississippi Department of Transportation",
@@ -811,7 +754,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -865,7 +808,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -905,6 +848,63 @@
       ],
       "sourceRecordIds": [
         "mdot-110369-301000"
+      ]
+    },
+    {
+      "id": "msproc-47236",
+      "name": "Jackson / 242-20261027144308 JCSD",
+      "owner": "MPTAP",
+      "county": "Jackson",
+      "city": "Jackson County",
+      "lat": 30.3674,
+      "lon": -88.5561,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-06",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-11T13:00:00-06:00",
+      "daysToDeadline": 5.0,
+      "distanceMiles": 97.5,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 31,
+      "fitScore": 21,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "EQUIPMENT - TECHNOLOGY",
+        "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47236?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "msproc-47236"
       ]
     },
     {
@@ -970,7 +970,7 @@
       "lon": -88.641,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1128,7 +1128,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1184,7 +1184,7 @@
       "verified": "2026-08-13",
       "freshnessStatus": null,
       "deadline": "2026-08-24T16:00:00",
-      "daysToDeadline": -103.1,
+      "daysToDeadline": -104.1,
       "distanceMiles": 34,
       "decision": "specialist_only",
       "recommendedLane": "specialist_only",
@@ -1302,7 +1302,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1813,7 +1813,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1865,7 +1865,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1916,7 +1916,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1967,7 +1967,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2017,7 +2017,7 @@
       "lon": -89.258,
       "value": null,
       "status": "Proposed 2027/05 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2068,7 +2068,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2170,7 +2170,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/02 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2221,7 +2221,7 @@
       "lon": -89.119,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2272,7 +2272,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2322,7 +2322,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2417,61 +2417,6 @@
       ]
     },
     {
-      "id": "msproc-46856",
-      "name": "Jones / 1130-27-R-IFBD-00026",
-      "owner": "MS DEPT FINANCE AND ADMINISTRATION",
-      "county": "Jones",
-      "city": "Jones County",
-      "lat": 31.6941,
-      "lon": -89.1306,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-05",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-10T14:00:00-06:00",
-      "daysToDeadline": 5.0,
-      "distanceMiles": 51.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 45,
-      "fitScore": 43,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "422-180 Parking Lot Improvements Ellisville State School"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/46856?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-46856"
-      ]
-    },
-    {
       "id": "msproc-47008",
       "name": "Forrest / 9280-27-R-IFBD-00023",
       "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
@@ -2481,10 +2426,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-08T14:00:00-06:00",
-      "daysToDeadline": 3.0,
+      "daysToDeadline": 2.0,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2536,10 +2481,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-09T00:00:00-06:00",
-      "daysToDeadline": 3.4,
+      "daysToDeadline": 2.4,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2591,10 +2536,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-10T10:00:00-06:00",
-      "daysToDeadline": 4.9,
+      "daysToDeadline": 3.9,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2646,10 +2591,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-10T10:00:00-06:00",
-      "daysToDeadline": 4.9,
+      "daysToDeadline": 3.9,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2692,6 +2637,61 @@
       ]
     },
     {
+      "id": "msproc-46856",
+      "name": "Jones / 1130-27-R-IFBD-00026",
+      "owner": "MS DEPT FINANCE AND ADMINISTRATION",
+      "county": "Jones",
+      "city": "Jones County",
+      "lat": 31.6941,
+      "lon": -89.1306,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-06",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-10T14:00:00-06:00",
+      "daysToDeadline": 4.0,
+      "distanceMiles": 51.6,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 44,
+      "fitScore": 34,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "CONSTRUCTION - SERVICES",
+        "422-180 Parking Lot Improvements Ellisville State School"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/46856?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-46856"
+      ]
+    },
+    {
       "id": "mdot-108781-306100",
       "name": "MDOT Proposed: Project \u2014 Stone County Bridge Preventive Maintenance",
       "owner": "Mississippi Department of Transportation",
@@ -2701,7 +2701,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2752,7 +2752,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2855,7 +2855,7 @@
       "lon": -89.826,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2906,7 +2906,7 @@
       "lon": -89.807,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3008,7 +3008,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3059,7 +3059,7 @@
       "lon": -90.107,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3110,7 +3110,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3161,7 +3161,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3212,7 +3212,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3723,7 +3723,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/02 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3775,7 +3775,7 @@
       "lon": -89.919,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3826,7 +3826,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3877,7 +3877,7 @@
       "lon": -89.919,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3928,7 +3928,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3979,7 +3979,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4030,7 +4030,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4081,7 +4081,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4132,7 +4132,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4389,7 +4389,7 @@
       "lon": -89.119,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4440,7 +4440,7 @@
       "lon": -88.647,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4491,7 +4491,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4541,7 +4541,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -5094,7 +5094,7 @@
       "lon": null,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-05",
+      "verified": "2026-12-06",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
