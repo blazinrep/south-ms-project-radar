@@ -1,27 +1,27 @@
 {
   "source": "ms_procurement",
-  "generated_at": "2026-12-08T00:47:20.603049+00:00",
+  "generated_at": "2026-12-08T22:38:19.729942+00:00",
   "summary": {
-    "new": 4,
+    "new": 0,
     "changed": 0,
-    "no_longer_open": 0,
+    "no_longer_open": 5,
     "stale_unverified": 0
   },
   "events": [
     {
-      "kind": "new_project",
-      "project_id": "msproc-47250",
-      "after": {
-        "id": "msproc-47250",
-        "name": "Harrison / 93-20261103091726 Harrison",
-        "county": "Harrison",
-        "city": "Harrison County",
-        "lat": 30.3674,
-        "lon": -89.0928,
+      "kind": "source_project_no_longer_open",
+      "project_id": "msproc-47008",
+      "before": {
+        "id": "msproc-47008",
+        "name": "Forrest / 9280-27-R-IFBD-00023",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "lat": 31.3271,
+        "lon": -89.2903,
         "locationPrecision": "county_seat_approx",
         "status": "Accepting bids",
         "bucket": "act",
-        "deadline": "2026-12-09T10:30:00-06:00",
+        "deadline": "2026-12-08T14:00:00-06:00",
         "prebid": null,
         "value": null,
         "match": 55,
@@ -30,12 +30,12 @@
         "distance": null,
         "scope": [
           "CONSTRUCTION - SERVICES",
-          "Notice is hereby given that Harrison County, Mississippi, will receive sealed bids at the BOARD CONFERENCE ROOM, FIRST JUDICIAL COURTHOUSE, 1801 23rd AVE, GULFPORT, MISSISSIPPI, until 10:30 A.M. (CDT) on Wednesday, December 9, 2026 and then publicly read"
+          "Sealed bids will be received by the University of Southern Mississippi Physical Plant Division, located at West 4th Street, Hattiesburg, Mississippi 39401, until 2:00 p.m. local time, on Tuesday, December 8, 2026 for supplying all labor, equipment, and ma"
         ],
         "why": "Official Mississippi procurement detail page with a future published deadline.",
-        "owner": "MPTAP",
+        "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
         "contact": "See official record and attachments",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47250?AppId=1",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47008?AppId=1",
         "verified": "2026-12-07",
         "sourceType": "Official Mississippi procurement",
         "capabilityTags": [],
@@ -50,72 +50,19 @@
           "lastCheckStatus": "live_verified",
           "needsHumanReview": true
         },
-        "sourceDetailId": "47250",
-        "sourceSmartNumber": "93-20261103091726 Harrison",
-        "sourceRFx": "3170037130",
+        "sourceDetailId": "47008",
+        "sourceSmartNumber": "9280-27-R-IFBD-00023",
+        "sourceRFx": "3160008416",
         "sourceRFxStatus": "Open",
         "majorProcurementCategory": "CONSTRUCTION",
         "subProcurementCategory": "CONSTRUCTION - SERVICES",
-        "submissionDateRaw": "12/09/2026 10:30 AM"
+        "submissionDateRaw": "12/08/2026 2:00 PM"
       }
     },
     {
-      "kind": "new_project",
-      "project_id": "msproc-47251",
-      "after": {
-        "id": "msproc-47251",
-        "name": "Marion / 56-20261103094052 Marion",
-        "county": "Marion",
-        "city": "Marion County",
-        "lat": 31.2518,
-        "lon": -89.8354,
-        "locationPrecision": "county_seat_approx",
-        "status": "Accepting bids",
-        "bucket": "act",
-        "deadline": "2026-12-08T10:00:00-06:00",
-        "prebid": null,
-        "value": null,
-        "match": 63,
-        "timing": 96,
-        "confidence": 96,
-        "distance": null,
-        "scope": [
-          "CONSTRUCTION - SERVICES",
-          "Sealed bids for paving of various county roads within Marion County, Mississippi will be received by the Marion County Board of Supervisors until 10:00 AM local time on Tuesday, December 8, 2026, at the Board Room located at 215 Broad Street, Columbia,"
-        ],
-        "why": "Official Mississippi procurement detail page with a future published deadline.",
-        "owner": "MPTAP",
-        "contact": "See official record and attachments",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47251?AppId=1",
-        "verified": "2026-12-07",
-        "sourceType": "Official Mississippi procurement",
-        "capabilityTags": [
-          "paving_base"
-        ],
-        "lifecycleStage": "open_procurement",
-        "signalType": "public_bid",
-        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-        "changeStatus": "new",
-        "freshnessStatus": "live_verified",
-        "automation": {
-          "sourceKey": "ms_procurement",
-          "lastSeen": "2026-12-07T18:47:18.353463-06:00",
-          "lastCheckStatus": "live_verified",
-          "needsHumanReview": true
-        },
-        "sourceDetailId": "47251",
-        "sourceSmartNumber": "56-20261103094052 Marion",
-        "sourceRFx": "3170037131",
-        "sourceRFxStatus": "Open",
-        "majorProcurementCategory": "CONSTRUCTION",
-        "subProcurementCategory": "CONSTRUCTION - SERVICES",
-        "submissionDateRaw": "12/08/2026 10:00 AM"
-      }
-    },
-    {
-      "kind": "new_project",
+      "kind": "source_project_no_longer_open",
       "project_id": "msproc-47252",
-      "after": {
+      "before": {
         "id": "msproc-47252",
         "name": "Marion / 56-20261103094451 Marion",
         "county": "Marion",
@@ -166,9 +113,113 @@
       }
     },
     {
-      "kind": "new_project",
+      "kind": "source_project_no_longer_open",
+      "project_id": "msproc-46989",
+      "before": {
+        "id": "msproc-46989",
+        "name": "Forrest / 9280-27-R-IFBD-00022",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "lat": 31.3271,
+        "lon": -89.2903,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2026-12-08T14:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 55,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "EQUIPMENT - NON-TECHNOLOGY",
+          "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Tuesday, December 8, 2026, 2:"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/46989?AppId=1",
+        "verified": "2026-12-07",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-07T18:47:18.353463-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "46989",
+        "sourceSmartNumber": "9280-27-R-IFBD-00022",
+        "sourceRFx": "3160008415",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "COMMODITIES",
+        "subProcurementCategory": "EQUIPMENT - NON-TECHNOLOGY",
+        "submissionDateRaw": "12/08/2026 2:00 PM"
+      }
+    },
+    {
+      "kind": "source_project_no_longer_open",
+      "project_id": "msproc-47251",
+      "before": {
+        "id": "msproc-47251",
+        "name": "Marion / 56-20261103094052 Marion",
+        "county": "Marion",
+        "city": "Marion County",
+        "lat": 31.2518,
+        "lon": -89.8354,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2026-12-08T10:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 63,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "CONSTRUCTION - SERVICES",
+          "Sealed bids for paving of various county roads within Marion County, Mississippi will be received by the Marion County Board of Supervisors until 10:00 AM local time on Tuesday, December 8, 2026, at the Board Room located at 215 Broad Street, Columbia,"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "MPTAP",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47251?AppId=1",
+        "verified": "2026-12-07",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [
+          "paving_base"
+        ],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-07T18:47:18.353463-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47251",
+        "sourceSmartNumber": "56-20261103094052 Marion",
+        "sourceRFx": "3170037131",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "CONSTRUCTION",
+        "subProcurementCategory": "CONSTRUCTION - SERVICES",
+        "submissionDateRaw": "12/08/2026 10:00 AM"
+      }
+    },
+    {
+      "kind": "source_project_no_longer_open",
       "project_id": "msproc-47258",
-      "after": {
+      "before": {
         "id": "msproc-47258",
         "name": "Forrest / 256-20261105163404 BSFC",
         "county": "Forrest",
