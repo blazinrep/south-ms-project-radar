@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 121,
+  "projectCount": 116,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4320,64 +4320,6 @@
       ]
     },
     {
-      "projectId": "msproc-46989",
-      "projectName": "Forrest / 9280-27-R-IFBD-00022",
-      "evidenceCount": 3,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 9280-27-R-IFBD-00022"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - NON-TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Tuesday, December 8, 2026, 2:"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47008",
-      "projectName": "Forrest / 9280-27-R-IFBD-00023",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 9280-27-R-IFBD-00023"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Sealed bids will be received by the University of Southern Mississippi Physical Plant Division, located at West 4th Street, Hattiesburg, Mississippi 39401, until 2:00 p.m. local time, on Tuesday, December 8, 2026 for supplying all labor, equipment, and ma"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Sealed bids will be received by the University of Southern Mississippi Physical Plant Division, located at West 4th Street, Hattiesburg, Mississippi 39401, until 2:00 p.m. local time, on Tuesday, December 8, 2026 for supplying all labor, equipment, and ma"
-        }
-      ]
-    },
-    {
       "projectId": "msproc-47091",
       "projectName": "Forrest / 9280-27-R-IFBD-00024",
       "evidenceCount": 8,
@@ -4569,123 +4511,6 @@
         {
           "source": "opportunity.scope",
           "text": "Notice is hereby given that Harrison County, Mississippi, will receive sealed bids at the BOARD CONFERENCE ROOM, FIRST JUDICIAL COURTHOUSE, 1801 23rd AVE, GULFPORT, MISSISSIPPI, until 10:30 A.M. (CDT) on Wednesday, December 9, 2026 and then publicly read"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47251",
-      "projectName": "Marion / 56-20261103094052 Marion",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Marion / 56-20261103094052 Marion"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Sealed bids for paving of various county roads within Marion County, Mississippi will be received by the Marion County Board of Supervisors until 10:00 AM local time on Tuesday, December 8, 2026, at the Board Room located at 215 Broad Street, Columbia,"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Sealed bids for paving of various county roads within Marion County, Mississippi will be received by the Marion County Board of Supervisors until 10:00 AM local time on Tuesday, December 8, 2026, at the Board Room located at 215 Broad Street, Columbia,"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47252",
-      "projectName": "Marion / 56-20261103094451 Marion",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Marion / 56-20261103094451 Marion"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Sealed bids for paving of various county roads within Marion County, Mississippi will be received by the Marion County Board of Supervisors until 10:00 AM local time on Tuesday, December 8, 2026, at the Board Room located at 215 Broad Street, Columbia,"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Sealed bids for paving of various county roads within Marion County, Mississippi will be received by the Marion County Board of Supervisors until 10:00 AM local time on Tuesday, December 8, 2026, at the Board Room located at 215 Broad Street, Columbia,"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47258",
-      "projectName": "Forrest / 256-20261105163404 BSFC",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 256-20261105163404 BSFC"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 AM on Tuesday, December 8, 2026, for Roof Coating Department of Human Services Building and Chancery Building. The work consists of"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 AM on Tuesday, December 8, 2026, for Roof Coating Department of Human Services Building and Chancery Building. The work consists of"
         }
       ]
     },
