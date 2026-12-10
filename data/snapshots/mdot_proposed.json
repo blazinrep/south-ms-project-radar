@@ -1,7 +1,139 @@
 {
   "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-  "retrieved_at": "2026-12-08T22:20:44.144757+00:00",
+  "retrieved_at": "2026-12-10T01:27:32.333649+00:00",
   "records": [
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "108949/301000",
+      "fed_project_no": "STBG-0002-02(076)",
+      "parallel_to_project_no": "",
+      "county": "Greene",
+      "route": "MS 57",
+      "scope": "Overlay",
+      "termini": "SR 57 from Strange Street to Wayne County Line"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "108949/302000",
+      "fed_project_no": "STBG-0002-02(076)",
+      "parallel_to_project_no": "108949/301000",
+      "county": "Wayne",
+      "route": "MS 57",
+      "scope": "Overlay",
+      "termini": "SR 57 from Greene County Line to US 45"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "108949/303000",
+      "fed_project_no": "STBG-0025-02(017)",
+      "parallel_to_project_no": "108949/301000",
+      "county": "Greene",
+      "route": "US 45",
+      "scope": "Overlay",
+      "termini": "US 45 from Alabama State Line to the Wayne County Line"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "108949/304000",
+      "fed_project_no": "STBG-0025-02(017)",
+      "parallel_to_project_no": "108949/301000",
+      "county": "Wayne",
+      "route": "US 45",
+      "scope": "Overlay",
+      "termini": "US 45 from Greene County Line to 0.35 mile South of Eret Road"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "109987/301000",
+      "fed_project_no": "STBG-0063-04(012)",
+      "parallel_to_project_no": "108949/301000",
+      "county": "Greene",
+      "route": "MS 42",
+      "scope": "Overlay",
+      "termini": "MS 42 from the intersection of Old MS 57 (Main Street) in State Line to the Wayne County Line"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "109988/301000",
+      "fed_project_no": "STBG-0063-04(013)",
+      "parallel_to_project_no": "108949/301000",
+      "county": "Wayne",
+      "route": "MS 42",
+      "scope": "Overlay",
+      "termini": "MS 42 from the Greene County Line to the intersection of US 45 and MS 42 from US 45 to the Alabama State Line"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 6",
+      "project_no": "109986/301000",
+      "fed_project_no": "STBG-2170-00(028)",
+      "parallel_to_project_no": "",
+      "county": "Forrest",
+      "route": "US 11",
+      "scope": "Overlay",
+      "termini": "US 11 from the north Abutment of the Leaf River Bridge to the Jones County Line"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 7",
+      "project_no": "110044/301000",
+      "fed_project_no": "NHPP-0055-01(153)",
+      "parallel_to_project_no": "",
+      "county": "Lincoln",
+      "route": "I 55",
+      "scope": "Bridge Repair",
+      "termini": "I-55 over CNIC Railroad (Br #s 40.3 A & B)"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 7",
+      "project_no": "110299/301000",
+      "fed_project_no": "ER-0240-00(021)",
+      "parallel_to_project_no": "",
+      "county": "Covington",
+      "route": "MS 589",
+      "scope": "Storm Damage",
+      "termini": "SR 589 over Beaver Creek - Box Culvert"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 7",
+      "project_no": "110300/302000",
+      "fed_project_no": "ER-0008-02(137)",
+      "parallel_to_project_no": "110299/301000",
+      "county": "Covington",
+      "route": "US 49",
+      "scope": "Storm Damage",
+      "termini": "US 49 Retaining Wall and Median Inlet - PR"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 7",
+      "project_no": "110377/301000",
+      "fed_project_no": "ER-0008-02(139)",
+      "parallel_to_project_no": "110299/301000",
+      "county": "Covington",
+      "route": "US 49",
+      "scope": "Bridge Repair",
+      "termini": "US 49 over Big Swamp Creek Bridge #s 90.1A & 90.1B)"
+    },
+    {
+      "month": "2026/12",
+      "district": "District 7",
+      "project_no": "110378/301000",
+      "fed_project_no": "ER-0008-02(138)",
+      "parallel_to_project_no": "110299/301000",
+      "county": "Covington",
+      "route": "US 49",
+      "scope": "Bridge Repair",
+      "termini": "US 49 over Double Branch Creek (Bridge # 89.1B)"
+    },
     {
       "month": "2027/01",
       "district": "District 6",
