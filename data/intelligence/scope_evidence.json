@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 116,
+  "projectCount": 117,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4281,84 +4281,6 @@
       ]
     },
     {
-      "projectId": "msproc-46856",
-      "projectName": "Jones / 1130-27-R-IFBD-00026",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jones / 1130-27-R-IFBD-00026"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "422-180 Parking Lot Improvements Ellisville State School"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "422-180 Parking Lot Improvements Ellisville State School"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47091",
-      "projectName": "Forrest / 9280-27-R-IFBD-00024",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 9280-27-R-IFBD-00024"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Wednesday, December 9, 2026, 2"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "EQUIPMENT - TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Wednesday, December 9, 2026, 2"
-        }
-      ]
-    },
-    {
       "projectId": "msproc-47126",
       "projectName": "Forrest / 65-20261023120851 Hattiesburg",
       "evidenceCount": 8,
@@ -4476,13 +4398,13 @@
       ]
     },
     {
-      "projectId": "msproc-47250",
-      "projectName": "Harrison / 93-20261103091726 Harrison",
+      "projectId": "msproc-47280",
+      "projectName": "Lincoln / 184-20261113092928 LCBS",
       "evidenceCount": 8,
       "evidence": [
         {
           "source": "project.name",
-          "text": "Harrison / 93-20261103091726 Harrison"
+          "text": "Lincoln / 184-20261113092928 LCBS"
         },
         {
           "source": "project.scope",
@@ -4490,7 +4412,7 @@
         },
         {
           "source": "project.scope",
-          "text": "Notice is hereby given that Harrison County, Mississippi, will receive sealed bids at the BOARD CONFERENCE ROOM, FIRST JUDICIAL COURTHOUSE, 1801 23rd AVE, GULFPORT, MISSISSIPPI, until 10:30 A.M. (CDT) on Wednesday, December 9, 2026 and then publicly read"
+          "text": "The Owner, Lincoln County Board of Supervisors, will receive sealed bids for Lincoln County Justice Court Reroof - Bid Package No. 4 at the Lincoln County Board of Supervisors, Board Room, 301 South First St., Brookhaven, MS 39601 until 10:30 a.m. CST o"
         },
         {
           "source": "intelligence.whyItMatters",
@@ -4510,7 +4432,124 @@
         },
         {
           "source": "opportunity.scope",
-          "text": "Notice is hereby given that Harrison County, Mississippi, will receive sealed bids at the BOARD CONFERENCE ROOM, FIRST JUDICIAL COURTHOUSE, 1801 23rd AVE, GULFPORT, MISSISSIPPI, until 10:30 A.M. (CDT) on Wednesday, December 9, 2026 and then publicly read"
+          "text": "The Owner, Lincoln County Board of Supervisors, will receive sealed bids for Lincoln County Justice Court Reroof - Bid Package No. 4 at the Lincoln County Board of Supervisors, Board Room, 301 South First St., Brookhaven, MS 39601 until 10:30 a.m. CST o"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47285",
+      "projectName": "Lincoln / 184-20261117142053 LCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Lincoln / 184-20261117142053 LCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "The Owner, Lincoln County Board Of Supervisors, will receive sealed bids for Lincoln County Courthouse Second Floor Renovation - Bid package 2 at the Lincoln County Board Of Supervisors, Board Room, 301 south First St., Brookhaven, MS 39601 until 10:OO a."
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "The Owner, Lincoln County Board Of Supervisors, will receive sealed bids for Lincoln County Courthouse Second Floor Renovation - Bid package 2 at the Lincoln County Board Of Supervisors, Board Room, 301 south First St., Brookhaven, MS 39601 until 10:OO a."
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47286",
+      "projectName": "Jones / 61-20261117165334 JCSD",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jones / 61-20261117165334 JCSD"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "A. Your firm is invited to submit an offer under seal to the Owner (Jones County School District, 5204 US-11, Ellisville, MS 39437) located at the above address for construction of a building located at the following address before 2:"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "A. Your firm is invited to submit an offer under seal to the Owner (Jones County School District, 5204 US-11, Ellisville, MS 39437) located at the above address for construction of a building located at the following address before 2:"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47292",
+      "projectName": "Jones / 1130-27-R-IFBD-00026-V01",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jones / 1130-27-R-IFBD-00026-V01"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "422-180 Parking Lot Improvements Ellisville State School"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "422-180 Parking Lot Improvements Ellisville State School"
         }
       ]
     },

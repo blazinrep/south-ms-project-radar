@@ -1,7 +1,7 @@
 {
   "version": "0.10.0",
-  "projectCount": 116,
-  "matchedProjectCount": 81,
+  "projectCount": 117,
+  "matchedProjectCount": 82,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -1142,7 +1142,7 @@
       "projectName": "MDOT Proposed: I 55 \u2014 Lincoln County Bridge Repair",
       "owner": "Mississippi Department of Transportation",
       "county": "Lincoln",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -1178,7 +1178,7 @@
       "projectName": "MDOT Proposed: MS 57 \u2014 Greene County Overlay",
       "owner": "Mississippi Department of Transportation",
       "county": "Greene",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -1211,7 +1211,7 @@
       "projectName": "MDOT Proposed: US 45 \u2014 Greene County Overlay",
       "owner": "Mississippi Department of Transportation",
       "county": "Greene",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -1244,7 +1244,7 @@
       "projectName": "MDOT Proposed: MS 42 \u2014 Greene County Overlay",
       "owner": "Mississippi Department of Transportation",
       "county": "Greene",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -1277,7 +1277,7 @@
       "projectName": "MDOT Proposed: MS 42 \u2014 Wayne County Overlay",
       "owner": "Mississippi Department of Transportation",
       "county": "Wayne",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -1310,7 +1310,7 @@
       "projectName": "MDOT Proposed: US 11 \u2014 Forrest County Overlay",
       "owner": "Mississippi Department of Transportation",
       "county": "Forrest",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -2408,7 +2408,7 @@
       "projectName": "MDOT Proposed: US 49 \u2014 Covington County Bridge Repair",
       "owner": "Mississippi Department of Transportation",
       "county": "Covington",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -2444,7 +2444,7 @@
       "projectName": "MDOT Proposed: US 49 \u2014 Covington County Bridge Repair",
       "owner": "Mississippi Department of Transportation",
       "county": "Covington",
-      "status": "Proposed 2026/11 letting",
+      "status": "Proposed 2026/12 letting",
       "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
       "tradeMatches": [
         {
@@ -2543,6 +2543,41 @@
           "opportunitySummary": "Possible paving / asphalt scope detected from paving, but the package is not yet clear.",
           "recommendedAction": "Verify trade-specific drawings/specifications before spending estimating time or contacting bidders.",
           "whyMatched": "Relevant scope detected: paving"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47280",
+      "projectName": "Lincoln / 184-20261113092928 LCBS",
+      "owner": "MPTAP",
+      "county": "Lincoln",
+      "status": "Accepting bids",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47280?AppId=1",
+      "tradeMatches": [
+        {
+          "tradeKey": "roofing",
+          "trade": "Roofing",
+          "opportunityLabel": "ROOFING OPPORTUNITY",
+          "confidence": "moderate",
+          "matchScore": 4,
+          "matchedScope": [
+            "reroof"
+          ],
+          "strongSignals": [
+            "reroof"
+          ],
+          "exclusionsFound": [],
+          "qualificationGates": [
+            "commercial_license",
+            "insurance",
+            "manufacturer_requirements",
+            "crew_capacity"
+          ],
+          "riskFlags": [],
+          "verifyFirst": true,
+          "opportunitySummary": "Relevant roofing scope appears in the project: reroof.",
+          "recommendedAction": "Verify the relevant plans/specs and determine whether this trade is bid directly or through a prime contractor.",
+          "whyMatched": "Strong scope signal detected: reroof"
         }
       ]
     },
