@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-10T01:45:02.082299+00:00",
-  "lastInputGeneratedAt": "2026-12-10T01:44:49.348282+00:00",
+  "updatedAt": "2026-12-11T04:46:18.035336+00:00",
+  "lastInputGeneratedAt": "2026-12-11T04:46:05.579549+00:00",
   "totals": {
-    "inputsProcessed": 86,
-    "eventsSeen": 208,
-    "needsAttention": 126,
-    "filtered": 82,
+    "inputsProcessed": 87,
+    "eventsSeen": 213,
+    "needsAttention": 129,
+    "filtered": 84,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 1743
+    "rawFetchErrors": 1760
   }
 }

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T01:45:01.570416+00:00",
+  "generatedAt": "2026-12-11T04:46:17.571228+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
-  "sourceRecordCount": 117,
-  "canonicalProjectCount": 108,
+  "sourceRecordCount": 116,
+  "canonicalProjectCount": 107,
   "duplicateGroups": 8,
   "rejectedCount": 0,
   "decisionCounts": {
     "specialist_only": 1,
-    "low_priority": 88,
+    "low_priority": 87,
     "verify_then_pursue": 2,
     "optional_outside_radius": 8,
     "verify_scope": 1
@@ -222,7 +222,7 @@
       "name": "Jackson / 242-20261027144308 JCSD",
       "county": "Jackson",
       "deadline": "2026-12-11T13:00:00-06:00",
-      "daysToDeadline": 1.7,
+      "daysToDeadline": 0.6,
       "distanceMiles": 97.5,
       "decision": "optional_outside_radius",
       "pursuitPath": "investigate",
