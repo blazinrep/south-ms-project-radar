@@ -1,49 +1,39 @@
 [
   {
-    "detail_id": 46856,
-    "decision": "explicitly_remove",
-    "reason": "source_status_archived",
-    "fields": {
-      "Smart Number": "1130-27-R-IFBD-00026",
-      "Advertised Date": "11/03/2026 2:00 PM",
-      "RFx #": "3160008345",
-      "Submission Date": "12/10/2026 2:00 PM",
-      "RFx Status": "Archived",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "12/10/2026 2:00 PM",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "Invitation for Bid",
-      "Agency": "MS DEPT FINANCE AND ADMINISTRATION",
-      "RFx Description": "422-180 Parking Lot Improvements Ellisville State School"
-    }
-  },
-  {
-    "detail_id": 47091,
+    "detail_id": 47126,
     "decision": "explicitly_remove",
     "reason": "source_status_closed",
     "fields": {
-      "Smart Number": "9280-27-R-IFBD-00024",
-      "Advertised Date": "11/22/2026 12:00 AM",
-      "RFx #": "3160008420",
-      "Submission Date": "12/09/2026 12:00 AM",
+      "Smart Number": "65-20261023120851 Hattiesburg",
+      "Advertised Date": "11/18/2026 5:00 PM",
+      "RFx #": "3170037049",
+      "Submission Date": "12/10/2026 10:00 AM",
       "RFx Status": "Closed",
       "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "12/09/2026 12:00 AM",
-      "Sub Procurement Category": "EQUIPMENT - TECHNOLOGY",
-      "RFx Type": "Invitation for Bid",
-      "Agency": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
-      "RFx Description": "NOTICE TO BIDDERS Sealed bids will be received in the Office of the Director of Procurement Services, The University of Southern Mississippi, 118 College Drive #5003, Bond Hall, Room 214, Hattiesburg, Mississippi, until Wednesday, December 9, 2026, 2"
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "NOTICE is hereby given that the City Clerk of the City of Hattiesburg, MISSISSIPPI, will receive sealed bids until 10:00AM on December 10, 2026, in the City Council Chambers at City Hall, 200 Forrest Street, Hattiesburg, MS 39401, and then at said"
     }
   },
   {
-    "detail_id": 47126,
-    "decision": "publish",
-    "county": "Forrest"
-  },
-  {
     "detail_id": 47130,
-    "decision": "publish",
-    "county": "Forrest"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "187-20261027112712 Hattiesburg",
+      "Advertised Date": "11/18/2026 5:00 PM",
+      "RFx #": "3170037026",
+      "Submission Date": "12/10/2026 10:00 AM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "CONSTRUCTION",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "NOTICE is hereby given that the Mayor and Council Of the City ofHattiesburg, Mississippi, Will receive sealed bids until December 10.2026 at 10:00 a.m. in the City Clerks Office, in the City Hall Of said City, for furnishing the City's requirements for th"
+    }
   },
   {
     "detail_id": 47236,
@@ -51,146 +41,9 @@
     "county": "Jackson"
   },
   {
-    "detail_id": 47250,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "93-20261103091726 Harrison",
-      "Advertised Date": "12/07/2026 5:00 PM",
-      "RFx #": "3170037130",
-      "Submission Date": "12/09/2026 10:30 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Notice is hereby given that Harrison County, Mississippi, will receive sealed bids at the BOARD CONFERENCE ROOM, FIRST JUDICIAL COURTHOUSE, 1801 23rd AVE, GULFPORT, MISSISSIPPI, until 10:30 A.M. (CDT) on Wednesday, December 9, 2026 and then publicly read"
-    }
-  },
-  {
-    "detail_id": 47268,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47269,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47270,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47271,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47272,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47273,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant"
-    ]
-  },
-  {
-    "detail_id": 47274,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant"
-    ]
-  },
-  {
-    "detail_id": 47275,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47276,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47277,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47278,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47279,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
     "detail_id": 47280,
     "decision": "publish",
     "county": "Lincoln"
-  },
-  {
-    "detail_id": 47281,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47282,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47283,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47284,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
   },
   {
     "detail_id": 47285,
@@ -199,43 +52,21 @@
   },
   {
     "detail_id": 47286,
-    "decision": "publish",
-    "county": "Jones"
-  },
-  {
-    "detail_id": 47287,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47288,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47289,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47290,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47291,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "61-20261117165334 JCSD",
+      "Advertised Date": "12/09/2026 2:00 PM",
+      "RFx #": "3170037155",
+      "Submission Date": "12/10/2026 2:00 PM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "CONSTRUCTION",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "A. Your firm is invited to submit an offer under seal to the Owner (Jones County School District, 5204 US-11, Ellisville, MS 39437) located at the above address for construction of a building located at the following address before 2:"
+    }
   },
   {
     "detail_id": 47292,
@@ -267,6 +98,100 @@
     "detail_id": 47296,
     "decision": "skip_discovery_candidate",
     "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47297,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47298,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47299,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47300,
+    "decision": "publish",
+    "county": "Marion"
+  },
+  {
+    "detail_id": 47301,
+    "decision": "publish",
+    "county": "Forrest"
+  },
+  {
+    "detail_id": 47302,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant"
+    ]
+  },
+  {
+    "detail_id": 47303,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47304,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47305,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47306,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47307,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47308,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47309,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
       "outside_or_unresolved_territory"
     ]
   }
