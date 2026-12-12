@@ -1,7 +1,7 @@
 {
   "version": "0.10.0",
-  "projectCount": 116,
-  "matchedProjectCount": 82,
+  "projectCount": 115,
+  "matchedProjectCount": 81,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -2543,41 +2543,6 @@
           "opportunitySummary": "Possible paving / asphalt scope detected from paving, but the package is not yet clear.",
           "recommendedAction": "Verify trade-specific drawings/specifications before spending estimating time or contacting bidders.",
           "whyMatched": "Relevant scope detected: paving"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47280",
-      "projectName": "Lincoln / 184-20261113092928 LCBS",
-      "owner": "MPTAP",
-      "county": "Lincoln",
-      "status": "Accepting bids",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47280?AppId=1",
-      "tradeMatches": [
-        {
-          "tradeKey": "roofing",
-          "trade": "Roofing",
-          "opportunityLabel": "ROOFING OPPORTUNITY",
-          "confidence": "moderate",
-          "matchScore": 4,
-          "matchedScope": [
-            "reroof"
-          ],
-          "strongSignals": [
-            "reroof"
-          ],
-          "exclusionsFound": [],
-          "qualificationGates": [
-            "commercial_license",
-            "insurance",
-            "manufacturer_requirements",
-            "crew_capacity"
-          ],
-          "riskFlags": [],
-          "verifyFirst": true,
-          "opportunitySummary": "Relevant roofing scope appears in the project: reroof.",
-          "recommendedAction": "Verify the relevant plans/specs and determine whether this trade is bid directly or through a prime contractor.",
-          "whyMatched": "Strong scope signal detected: reroof"
         }
       ]
     },

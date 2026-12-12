@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T04:46:17.571228+00:00",
+  "generatedAt": "2026-12-12T04:30:57.666140+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
-  "sourceRecordCount": 116,
-  "canonicalProjectCount": 107,
+  "sourceRecordCount": 115,
+  "canonicalProjectCount": 106,
   "duplicateGroups": 8,
   "rejectedCount": 0,
   "decisionCounts": {
     "specialist_only": 1,
     "low_priority": 87,
     "verify_then_pursue": 2,
-    "optional_outside_radius": 8,
+    "optional_outside_radius": 7,
     "verify_scope": 1
   },
   "actionQueue": [
@@ -218,45 +218,6 @@
       "qualificationGates": []
     },
     {
-      "id": "msproc-47236",
-      "name": "Jackson / 242-20261027144308 JCSD",
-      "county": "Jackson",
-      "deadline": "2026-12-11T13:00:00-06:00",
-      "daysToDeadline": 0.6,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "pursuitPath": "investigate",
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "scores": {
-        "scopeFit": 0,
-        "pursuitAccessibility": 7,
-        "runway": 2,
-        "geography": 0,
-        "evidenceQuality": 8,
-        "fitTotal": 17,
-        "actionPriority": 29
-      },
-      "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "nextAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "actionType": "research_and_verify",
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "qualificationGates": [
-        {
-          "type": "commercial_license",
-          "status": "verify_if_applicable",
-          "detail": "Verify applicable Mississippi contractor licensing/classification requirements for the exact scope and contract value."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ]
-    },
-    {
       "id": "mdot-109253-301000",
       "name": "MDOT Proposed: I 59 \u2014 Clarke County OGFC Lift",
       "county": "Clarke",
@@ -305,6 +266,34 @@
         "actionPriority": 27
       },
       "whyItMatters": "Official MDOT future-letting signal for not assigned - define scope. Early-stage watch item; not yet represented as an open bid.",
+      "nextAction": "Watch for the letting package and identify likely primes before bid release.",
+      "actionType": "research_and_verify",
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "qualificationGates": []
+    },
+    {
+      "id": "mdot-109994-301000",
+      "name": "MDOT Proposed: US 11 \u2014 Clarke County Overlay",
+      "county": "Clarke",
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 87.0,
+      "decision": "optional_outside_radius",
+      "pursuitPath": "watch",
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "scores": {
+        "scopeFit": 3,
+        "pursuitAccessibility": 9,
+        "runway": 7,
+        "geography": 0,
+        "evidenceQuality": 8,
+        "fitTotal": 27,
+        "actionPriority": 27
+      },
+      "whyItMatters": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
       "nextAction": "Watch for the letting package and identify likely primes before bid release.",
       "actionType": "research_and_verify",
       "riskFlags": [

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T04:46:18.035007+00:00",
+  "generatedAt": "2026-12-12T04:30:58.174030+00:00",
   "adapter": "TrackWatch Contractor Adapter V0.1.1",
   "inputSource": "Mississippi procurement monitor",
-  "inputGeneratedAt": "2026-12-11T04:46:05.579549+00:00",
+  "inputGeneratedAt": "2026-12-12T04:30:43.271495+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "summary": {
     "eventsSeen": 5,
@@ -10,29 +10,29 @@
     "filtered": 2,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 17,
+    "rawFetchErrors": 18,
     "byType": {
       "opportunity_closed": 3
     }
   },
   "attention": [
     {
-      "id": "e032b105b70eaba79f7c",
-      "projectId": "msproc-47286",
+      "id": "7884f0956e2b83890d7e",
+      "projectId": "msproc-47280",
       "type": "opportunity_closed",
       "priority": "high",
       "title": "Opportunity no longer open",
       "project": {
-        "name": "Jones / 61-20261117165334 JCSD",
-        "county": "Jones",
-        "city": "Jones County",
+        "name": "Lincoln / 184-20261113092928 LCBS",
+        "county": "Lincoln",
+        "city": "Lincoln County",
         "decision": null,
         "tradeFit": null,
         "actionPriority": null,
         "fitScore": null,
-        "deadline": "2026-12-10T14:00:00-06:00",
+        "deadline": "2026-12-11T10:30:00-06:00",
         "status": "Accepting bids",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47286?AppId=1"
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47280?AppId=1"
       },
       "relevance": "source record is in act bucket",
       "capabilityHits": [],
@@ -47,7 +47,7 @@
       "changes": [
         {
           "field": "deadline",
-          "before": "2026-12-10T14:00:00-06:00",
+          "before": "2026-12-11T10:30:00-06:00",
           "after": null
         },
         {
@@ -69,7 +69,7 @@
           "field": "scope",
           "before": [
             "CONSTRUCTION - SERVICES",
-            "A. Your firm is invited to submit an offer under seal to the Owner (Jones County School District, 5204 US-11, Ellisville, MS 39437) located at the above address for construction of a building located at the following address before 2:"
+            "The Owner, Lincoln County Board of Supervisors, will receive sealed bids for Lincoln County Justice Court Reroof - Bid Package No. 4 at the Lincoln County Board of Supervisors, Board Room, 301 South First St., Brookhaven, MS 39601 until 10:30 a.m. CST o"
           ],
           "after": null
         },
@@ -82,22 +82,22 @@
       "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
     },
     {
-      "id": "ddd99053875efee06b0e",
-      "projectId": "msproc-47130",
+      "id": "c1a9298be34d1cc59db6",
+      "projectId": "msproc-47285",
       "type": "opportunity_closed",
       "priority": "high",
       "title": "Opportunity no longer open",
       "project": {
-        "name": "Forrest / 187-20261027112712 Hattiesburg",
-        "county": "Forrest",
-        "city": "Forrest County",
+        "name": "Lincoln / 184-20261117142053 LCBS",
+        "county": "Lincoln",
+        "city": "Lincoln County",
         "decision": null,
         "tradeFit": null,
         "actionPriority": null,
         "fitScore": null,
-        "deadline": "2026-12-10T10:00:00-06:00",
+        "deadline": "2026-12-11T10:00:00-06:00",
         "status": "Accepting bids",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47130?AppId=1"
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47285?AppId=1"
       },
       "relevance": "source record is in act bucket",
       "capabilityHits": [],
@@ -112,7 +112,7 @@
       "changes": [
         {
           "field": "deadline",
-          "before": "2026-12-10T10:00:00-06:00",
+          "before": "2026-12-11T10:00:00-06:00",
           "after": null
         },
         {
@@ -134,7 +134,7 @@
           "field": "scope",
           "before": [
             "CONSTRUCTION - SERVICES",
-            "NOTICE is hereby given that the Mayor and Council Of the City ofHattiesburg, Mississippi, Will receive sealed bids until December 10.2026 at 10:00 a.m. in the City Clerks Office, in the City Hall Of said City, for furnishing the City's requirements for th"
+            "The Owner, Lincoln County Board Of Supervisors, will receive sealed bids for Lincoln County Courthouse Second Floor Renovation - Bid package 2 at the Lincoln County Board Of Supervisors, Board Room, 301 south First St., Brookhaven, MS 39601 until 10:OO a."
           ],
           "after": null
         },
@@ -147,22 +147,22 @@
       "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
     },
     {
-      "id": "3e9f01005329d983830c",
-      "projectId": "msproc-47126",
+      "id": "a3d2b882097ff34212ac",
+      "projectId": "msproc-47236",
       "type": "opportunity_closed",
       "priority": "high",
       "title": "Opportunity no longer open",
       "project": {
-        "name": "Forrest / 65-20261023120851 Hattiesburg",
-        "county": "Forrest",
-        "city": "Forrest County",
+        "name": "Jackson / 242-20261027144308 JCSD",
+        "county": "Jackson",
+        "city": "Jackson County",
         "decision": null,
         "tradeFit": null,
         "actionPriority": null,
         "fitScore": null,
-        "deadline": "2026-12-10T10:00:00-06:00",
+        "deadline": "2026-12-11T13:00:00-06:00",
         "status": "Accepting bids",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47126?AppId=1"
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47236?AppId=1"
       },
       "relevance": "source record is in act bucket",
       "capabilityHits": [],
@@ -177,7 +177,7 @@
       "changes": [
         {
           "field": "deadline",
-          "before": "2026-12-10T10:00:00-06:00",
+          "before": "2026-12-11T13:00:00-06:00",
           "after": null
         },
         {
@@ -198,8 +198,8 @@
         {
           "field": "scope",
           "before": [
-            "CONSTRUCTION - SERVICES",
-            "NOTICE is hereby given that the City Clerk of the City of Hattiesburg, MISSISSIPPI, will receive sealed bids until 10:00AM on December 10, 2026, in the City Council Chambers at City Hall, 200 Forrest Street, Hattiesburg, MS 39401, and then at said"
+            "EQUIPMENT - TECHNOLOGY",
+            "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
           ],
           "after": null
         },
@@ -214,23 +214,23 @@
   ],
   "filtered": [
     {
-      "projectId": "msproc-47300",
+      "projectId": "msproc-47313",
       "kind": "new_project",
       "reason": "current Project Radar decision is low_priority"
     },
     {
-      "projectId": "msproc-47301",
+      "projectId": "msproc-47315",
       "kind": "new_project",
       "reason": "current Project Radar decision is low_priority"
     }
   ],
   "sourceTelemetry": {
     "monitorOk": true,
-    "checkedAt": "2026-12-10T22:46:02.941911-06:00",
-    "knownActiveChecked": 7,
-    "currentRecords": 6,
+    "checkedAt": "2026-12-11T22:30:39.570869-06:00",
+    "knownActiveChecked": 6,
+    "currentRecords": 5,
     "staleUnverified": 0,
-    "rawNetworkOrHttpFailures": 17,
+    "rawNetworkOrHttpFailures": 18,
     "note": "Raw discovery fetch failures are telemetry, not a human alert, unless known records became stale or the monitor reports unhealthy."
   }
 }

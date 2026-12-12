@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 116,
+  "projectCount": 115,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4281,123 +4281,6 @@
       ]
     },
     {
-      "projectId": "msproc-47236",
-      "projectName": "Jackson / 242-20261027144308 JCSD",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jackson / 242-20261027144308 JCSD"
-        },
-        {
-          "source": "project.scope",
-          "text": "EQUIPMENT - TECHNOLOGY"
-        },
-        {
-          "source": "project.scope",
-          "text": "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "EQUIPMENT - TECHNOLOGY"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47280",
-      "projectName": "Lincoln / 184-20261113092928 LCBS",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Lincoln / 184-20261113092928 LCBS"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "The Owner, Lincoln County Board of Supervisors, will receive sealed bids for Lincoln County Justice Court Reroof - Bid Package No. 4 at the Lincoln County Board of Supervisors, Board Room, 301 South First St., Brookhaven, MS 39601 until 10:30 a.m. CST o"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "The Owner, Lincoln County Board of Supervisors, will receive sealed bids for Lincoln County Justice Court Reroof - Bid Package No. 4 at the Lincoln County Board of Supervisors, Board Room, 301 South First St., Brookhaven, MS 39601 until 10:30 a.m. CST o"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47285",
-      "projectName": "Lincoln / 184-20261117142053 LCBS",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Lincoln / 184-20261117142053 LCBS"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "The Owner, Lincoln County Board Of Supervisors, will receive sealed bids for Lincoln County Courthouse Second Floor Renovation - Bid package 2 at the Lincoln County Board Of Supervisors, Board Room, 301 south First St., Brookhaven, MS 39601 until 10:OO a."
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "The Owner, Lincoln County Board Of Supervisors, will receive sealed bids for Lincoln County Courthouse Second Floor Renovation - Bid package 2 at the Lincoln County Board Of Supervisors, Board Room, 301 south First St., Brookhaven, MS 39601 until 10:OO a."
-        }
-      ]
-    },
-    {
       "projectId": "msproc-47292",
       "projectName": "Jones / 1130-27-R-IFBD-00026-V01",
       "evidenceCount": 8,
@@ -4511,6 +4394,84 @@
         {
           "source": "opportunity.scope",
           "text": "The City of Petal, Forrest County, Mississippi, will receive bids for the Town Park Walking Path for a total project length of 0.204 miles, Federal Aid Project No. STP-2120-00(001)LPA/109866-701000 no later than 10:00 a.m., Local Time, December 15,2026,"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47313",
+      "projectName": "Jefferson Davis / 19-20261109102520 PCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jefferson Davis / 19-20261109102520 PCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "Separate and sealed bids or electronic bids for the construction of COUNTY ROAD 7021 (SOUTH WYNINEGAR ROAD) IMPROVEMENTS will be received by the PRENTISS COUNTY BOARD OF SUPERVISORS located at their PRENTISS COUNTY CHANCERY BUILDING, 100 N. MAIN ST., B"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Separate and sealed bids or electronic bids for the construction of COUNTY ROAD 7021 (SOUTH WYNINEGAR ROAD) IMPROVEMENTS will be received by the PRENTISS COUNTY BOARD OF SUPERVISORS located at their PRENTISS COUNTY CHANCERY BUILDING, 100 N. MAIN ST., B"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47315",
+      "projectName": "Lincoln / 21-20261109142704 BSLC",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Lincoln / 21-20261109142704 BSLC"
+        },
+        {
+          "source": "project.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "project.scope",
+          "text": "Sealed bids will be received by the Board of Supervisors of Lincoln County, Mississippi at the Lincoln County Courthouse, Brookhaven, Mississippi, until 10:00 AM on the 15th day of December 2026 and shortly thereafter publicly opened for the constructio"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Sealed bids will be received by the Board of Supervisors of Lincoln County, Mississippi at the Lincoln County Courthouse, Brookhaven, Mississippi, until 10:00 AM on the 15th day of December 2026 and shortly thereafter publicly opened for the constructio"
         }
       ]
     },
