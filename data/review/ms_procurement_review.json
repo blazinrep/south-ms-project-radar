@@ -1,59 +1,5 @@
 [
   {
-    "detail_id": 47236,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "242-20261027144308 JCSD",
-      "Advertised Date": "12/04/2026 5:00 PM",
-      "RFx #": "3170037120",
-      "Submission Date": "12/11/2026 1:00 PM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "INFORMATION TECHNOLOGY (IT)",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "EQUIPMENT - TECHNOLOGY",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "Sealed bids will be received by the Jackson County School District up to and no later than 1:00 p.m. December 11th, 2026, at 4700 Colonel Vickrey Road, Vancleave, MS 39565, for the procurement of E-Rate products and services via E-Rate funding. A copy"
-    }
-  },
-  {
-    "detail_id": 47280,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "184-20261113092928 LCBS",
-      "Advertised Date": "12/09/2026 12:00 PM",
-      "RFx #": "3170037151",
-      "Submission Date": "12/11/2026 10:30 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "The Owner, Lincoln County Board of Supervisors, will receive sealed bids for Lincoln County Justice Court Reroof - Bid Package No. 4 at the Lincoln County Board of Supervisors, Board Room, 301 South First St., Brookhaven, MS 39601 until 10:30 a.m. CST o"
-    }
-  },
-  {
-    "detail_id": 47285,
-    "decision": "explicitly_remove",
-    "reason": "source_status_closed",
-    "fields": {
-      "Smart Number": "184-20261117142053 LCBS",
-      "Advertised Date": "12/09/2026 2:00 PM",
-      "RFx #": "3170037154",
-      "Submission Date": "12/11/2026 10:00 AM",
-      "RFx Status": "Closed",
-      "Major Procurement Category": "CONSTRUCTION",
-      "RFx Opening Date": "N/A",
-      "Sub Procurement Category": "CONSTRUCTION - SERVICES",
-      "RFx Type": "MDA - RFx",
-      "Agency": "MPTAP",
-      "RFx Description": "The Owner, Lincoln County Board Of Supervisors, will receive sealed bids for Lincoln County Courthouse Second Floor Renovation - Bid package 2 at the Lincoln County Board Of Supervisors, Board Room, 301 south First St., Brookhaven, MS 39601 until 10:OO a."
-    }
-  },
-  {
     "detail_id": 47292,
     "decision": "publish",
     "county": "Jones"
@@ -69,89 +15,14 @@
     "county": "Forrest"
   },
   {
-    "detail_id": 47305,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47306,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47307,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47308,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47309,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47310,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47311,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
-    "detail_id": 47312,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
     "detail_id": 47313,
     "decision": "publish",
     "county": "Jefferson Davis"
   },
   {
-    "detail_id": 47314,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
     "detail_id": 47315,
     "decision": "publish",
     "county": "Lincoln"
-  },
-  {
-    "detail_id": 47316,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "outside_or_unresolved_territory"
-    ]
   },
   {
     "detail_id": 47317,
