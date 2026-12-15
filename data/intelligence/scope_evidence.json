@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 115,
+  "projectCount": 118,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4472,6 +4472,123 @@
         {
           "source": "opportunity.scope",
           "text": "Sealed bids will be received by the Board of Supervisors of Lincoln County, Mississippi at the Lincoln County Courthouse, Brookhaven, Mississippi, until 10:00 AM on the 15th day of December 2026 and shortly thereafter publicly opened for the constructio"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47324",
+      "projectName": "Clarke / 124-20261118095930 BSQC",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Clarke / 124-20261118095930 BSQC"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "Sealed bids will be received by the Board of Supervisors of Quitman County Mississippi at the Quitman County Courthouse, Marks, Mississippi, until 1:00 PM on the 15th day of December, 2026 and shortly thereafter publicly opened for the construction of"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Sealed bids will be received by the Board of Supervisors of Quitman County Mississippi at the Quitman County Courthouse, Marks, Mississippi, until 1:00 PM on the 15th day of December, 2026 and shortly thereafter publicly opened for the construction of"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47344",
+      "projectName": "Forrest / 9280-27-R-IFBD-00028",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Forrest / 9280-27-R-IFBD-00028"
+        },
+        {
+          "source": "project.scope",
+          "text": "PERSONNEL SERVICE - TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Sealed proposals will be received by the University of Southern Mississippi Facilities, Planning, and Management (Henderson Physical Plant) Department, 3105 West 4th Street, Hattiesburg, Mississippi, until Thursday, January 14, 2027, at 2:00 p.m., for the"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "PERSONNEL SERVICE - TECHNOLOGY"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Sealed proposals will be received by the University of Southern Mississippi Facilities, Planning, and Management (Henderson Physical Plant) Department, 3105 West 4th Street, Hattiesburg, Mississippi, until Thursday, January 14, 2027, at 2:00 p.m., for the"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47345",
+      "projectName": "Forrest / 9280-27-R-IFBD-00029",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Forrest / 9280-27-R-IFBD-00029"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "The University of Southern Mississippi Physical Plant Division will receive sealed proposals at the University of Southern Mississippi Physical Plant Department Conference Room 3105 West 4th Street in Hattiesburg Mississippi 39406 until 10:00 a.m., local"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "The University of Southern Mississippi Physical Plant Division will receive sealed proposals at the University of Southern Mississippi Physical Plant Department Conference Room 3105 West 4th Street in Hattiesburg Mississippi 39406 until 10:00 a.m., local"
         }
       ]
     },
