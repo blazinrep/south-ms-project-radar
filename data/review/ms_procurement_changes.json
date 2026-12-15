@@ -1,11 +1,165 @@
 {
   "source": "ms_procurement",
-  "generated_at": "2026-12-14T02:39:06.683552+00:00",
+  "generated_at": "2026-12-15T08:56:23.507851+00:00",
   "summary": {
-    "new": 0,
+    "new": 3,
     "changed": 0,
     "no_longer_open": 0,
     "stale_unverified": 0
   },
-  "events": []
+  "events": [
+    {
+      "kind": "new_project",
+      "project_id": "msproc-47324",
+      "after": {
+        "id": "msproc-47324",
+        "name": "Clarke / 124-20261118095930 BSQC",
+        "county": "Clarke",
+        "city": "Clarke County",
+        "lat": 32.0404,
+        "lon": -88.7281,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2026-12-15T10:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 55,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "CONSTRUCTION - SERVICES",
+          "Sealed bids will be received by the Board of Supervisors of Quitman County Mississippi at the Quitman County Courthouse, Marks, Mississippi, until 1:00 PM on the 15th day of December, 2026 and shortly thereafter publicly opened for the construction of"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "MPTAP",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47324?AppId=1",
+        "verified": "2026-12-15",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-15T02:56:21.240251-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47324",
+        "sourceSmartNumber": "124-20261118095930 BSQC",
+        "sourceRFx": "3170037182",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "CONSTRUCTION",
+        "subProcurementCategory": "CONSTRUCTION - SERVICES",
+        "submissionDateRaw": "12/15/2026 10:00 AM"
+      }
+    },
+    {
+      "kind": "new_project",
+      "project_id": "msproc-47344",
+      "after": {
+        "id": "msproc-47344",
+        "name": "Forrest / 9280-27-R-IFBD-00028",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "lat": 31.3271,
+        "lon": -89.2903,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2027-01-14T14:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 55,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "PERSONNEL SERVICE - TECHNOLOGY",
+          "Sealed proposals will be received by the University of Southern Mississippi Facilities, Planning, and Management (Henderson Physical Plant) Department, 3105 West 4th Street, Hattiesburg, Mississippi, until Thursday, January 14, 2027, at 2:00 p.m., for the"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47344?AppId=1",
+        "verified": "2026-12-15",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-15T02:56:21.240251-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47344",
+        "sourceSmartNumber": "9280-27-R-IFBD-00028",
+        "sourceRFx": "3160008460",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "CONSTRUCTION",
+        "subProcurementCategory": "PERSONNEL SERVICE - TECHNOLOGY",
+        "submissionDateRaw": "01/14/2027 2:00 PM"
+      }
+    },
+    {
+      "kind": "new_project",
+      "project_id": "msproc-47345",
+      "after": {
+        "id": "msproc-47345",
+        "name": "Forrest / 9280-27-R-IFBD-00029",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "lat": 31.3271,
+        "lon": -89.2903,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2027-01-21T10:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 55,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "CONSTRUCTION - SERVICES",
+          "The University of Southern Mississippi Physical Plant Division will receive sealed proposals at the University of Southern Mississippi Physical Plant Department Conference Room 3105 West 4th Street in Hattiesburg Mississippi 39406 until 10:00 a.m., local"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47345?AppId=1",
+        "verified": "2026-12-15",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-15T02:56:21.240251-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47345",
+        "sourceSmartNumber": "9280-27-R-IFBD-00029",
+        "sourceRFx": "3160008461",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "CONSTRUCTION",
+        "subProcurementCategory": "CONSTRUCTION - SERVICES",
+        "submissionDateRaw": "01/21/2027 10:00 AM"
+      }
+    }
+  ]
 }
