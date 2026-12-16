@@ -1,51 +1,7 @@
 {
   "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-  "retrieved_at": "2026-12-15T08:35:57.419846+00:00",
+  "retrieved_at": "2026-12-16T05:00:02.284798+00:00",
   "records": [
-    {
-      "month": "2026/12",
-      "district": "District 7",
-      "project_no": "110299/301000",
-      "fed_project_no": "ER-0240-00(021)",
-      "parallel_to_project_no": "",
-      "county": "Covington",
-      "route": "MS 589",
-      "scope": "Storm Damage",
-      "termini": "SR 589 over Beaver Creek - Box Culvert"
-    },
-    {
-      "month": "2026/12",
-      "district": "District 7",
-      "project_no": "110300/302000",
-      "fed_project_no": "ER-0008-02(137)",
-      "parallel_to_project_no": "110299/301000",
-      "county": "Covington",
-      "route": "US 49",
-      "scope": "Storm Damage",
-      "termini": "US 49 Retaining Wall and Median Inlet - PR"
-    },
-    {
-      "month": "2026/12",
-      "district": "District 7",
-      "project_no": "110377/301000",
-      "fed_project_no": "ER-0008-02(139)",
-      "parallel_to_project_no": "110299/301000",
-      "county": "Covington",
-      "route": "US 49",
-      "scope": "Bridge Repair",
-      "termini": "US 49 over Big Swamp Creek Bridge #s 90.1A & 90.1B)"
-    },
-    {
-      "month": "2026/12",
-      "district": "District 7",
-      "project_no": "110378/301000",
-      "fed_project_no": "ER-0008-02(138)",
-      "parallel_to_project_no": "110299/301000",
-      "county": "Covington",
-      "route": "US 49",
-      "scope": "Bridge Repair",
-      "termini": "US 49 over Double Branch Creek (Bridge # 89.1B)"
-    },
     {
       "month": "2027/01",
       "district": "District 6",
@@ -100,6 +56,50 @@
       "route": "MS 184",
       "scope": "Scrub Seal & Overlay",
       "termini": "MS 184 From US 84 to US 49 and the frontage roads along US 49 in Collins between Walter's Road and Sylvia Street"
+    },
+    {
+      "month": "2027/01",
+      "district": "District 7",
+      "project_no": "110299/301000",
+      "fed_project_no": "ER-0240-00(021)",
+      "parallel_to_project_no": "",
+      "county": "Covington",
+      "route": "MS 589",
+      "scope": "Storm Damage",
+      "termini": "SR 589 over Beaver Creek - Box Culvert"
+    },
+    {
+      "month": "2027/01",
+      "district": "District 7",
+      "project_no": "110300/302000",
+      "fed_project_no": "ER-0008-02(137)",
+      "parallel_to_project_no": "110299/301000",
+      "county": "Covington",
+      "route": "US 49",
+      "scope": "Storm Damage",
+      "termini": "US 49 Retaining Wall and Median Inlet - PR"
+    },
+    {
+      "month": "2027/01",
+      "district": "District 7",
+      "project_no": "110377/301000",
+      "fed_project_no": "ER-0008-02(139)",
+      "parallel_to_project_no": "110299/301000",
+      "county": "Covington",
+      "route": "US 49",
+      "scope": "Bridge Repair",
+      "termini": "US 49 over Big Swamp Creek Bridge #s 90.1A & 90.1B)"
+    },
+    {
+      "month": "2027/01",
+      "district": "District 7",
+      "project_no": "110378/301000",
+      "fed_project_no": "ER-0008-02(138)",
+      "parallel_to_project_no": "110299/301000",
+      "county": "Covington",
+      "route": "US 49",
+      "scope": "Bridge Repair",
+      "termini": "US 49 over Double Branch Creek (Bridge # 89.1B)"
     },
     {
       "month": "2027/02",
