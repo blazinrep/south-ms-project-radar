@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 118,
+  "projectCount": 117,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4316,45 +4316,6 @@
         {
           "source": "opportunity.scope",
           "text": "422-180 Parking Lot Improvements Ellisville State School"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47313",
-      "projectName": "Jefferson Davis / 19-20261109102520 PCBS",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jefferson Davis / 19-20261109102520 PCBS"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "Separate and sealed bids or electronic bids for the construction of COUNTY ROAD 7021 (SOUTH WYNINEGAR ROAD) IMPROVEMENTS will be received by the PRENTISS COUNTY BOARD OF SUPERVISORS located at their PRENTISS COUNTY CHANCERY BUILDING, 100 N. MAIN ST., B"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Separate and sealed bids or electronic bids for the construction of COUNTY ROAD 7021 (SOUTH WYNINEGAR ROAD) IMPROVEMENTS will be received by the PRENTISS COUNTY BOARD OF SUPERVISORS located at their PRENTISS COUNTY CHANCERY BUILDING, 100 N. MAIN ST., B"
         }
       ]
     },
