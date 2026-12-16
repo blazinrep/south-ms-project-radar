@@ -1,43 +1,311 @@
 {
-  "generatedAt": "2026-12-15T08:56:35.918379+00:00",
+  "generatedAt": "2026-12-16T05:14:12.548820+00:00",
   "adapter": "TrackWatch Contractor Adapter V0.1.1",
   "inputSource": "Mississippi procurement monitor",
-  "inputGeneratedAt": "2026-12-15T08:56:23.507851+00:00",
+  "inputGeneratedAt": "2026-12-16T05:13:58.178974+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "summary": {
-    "eventsSeen": 3,
-    "needsAttention": 0,
-    "filtered": 3,
+    "eventsSeen": 8,
+    "needsAttention": 4,
+    "filtered": 4,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 6,
-    "byType": {}
+    "rawFetchErrors": 4,
+    "byType": {
+      "opportunity_closed": 4
+    }
   },
-  "attention": [],
+  "attention": [
+    {
+      "id": "f02c75f4c5b5d057328c",
+      "projectId": "msproc-47315",
+      "type": "opportunity_closed",
+      "priority": "high",
+      "title": "Opportunity no longer open",
+      "project": {
+        "name": "Lincoln / 21-20261109142704 BSLC",
+        "county": "Lincoln",
+        "city": "Lincoln County",
+        "decision": null,
+        "tradeFit": null,
+        "actionPriority": null,
+        "fitScore": null,
+        "deadline": "2026-12-15T10:00:00-06:00",
+        "status": "Accepting bids",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47315?AppId=1"
+      },
+      "relevance": "source record is in act bucket",
+      "capabilityHits": [],
+      "changedFields": [
+        "deadline",
+        "status",
+        "sourceRFxStatus",
+        "lifecycleStage",
+        "scope",
+        "nextMove"
+      ],
+      "changes": [
+        {
+          "field": "deadline",
+          "before": "2026-12-15T10:00:00-06:00",
+          "after": null
+        },
+        {
+          "field": "status",
+          "before": "Accepting bids",
+          "after": null
+        },
+        {
+          "field": "sourceRFxStatus",
+          "before": "Open",
+          "after": null
+        },
+        {
+          "field": "lifecycleStage",
+          "before": "open_procurement",
+          "after": null
+        },
+        {
+          "field": "scope",
+          "before": [
+            "HIGHWAY CONSTRUCTION",
+            "Sealed bids will be received by the Board of Supervisors of Lincoln County, Mississippi at the Lincoln County Courthouse, Brookhaven, Mississippi, until 10:00 AM on the 15th day of December 2026 and shortly thereafter publicly opened for the constructio"
+          ],
+          "after": null
+        },
+        {
+          "field": "nextMove",
+          "before": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+          "after": null
+        }
+      ],
+      "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
+    },
+    {
+      "id": "5b4e784b92c3d32084e5",
+      "projectId": "msproc-47301",
+      "type": "opportunity_closed",
+      "priority": "high",
+      "title": "Opportunity no longer open",
+      "project": {
+        "name": "Forrest / 65-20261106102041 Petal",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "decision": null,
+        "tradeFit": null,
+        "actionPriority": null,
+        "fitScore": null,
+        "deadline": "2026-12-15T10:00:00-06:00",
+        "status": "Accepting bids",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47301?AppId=1"
+      },
+      "relevance": "source record is in act bucket",
+      "capabilityHits": [],
+      "changedFields": [
+        "deadline",
+        "status",
+        "sourceRFxStatus",
+        "lifecycleStage",
+        "scope",
+        "nextMove"
+      ],
+      "changes": [
+        {
+          "field": "deadline",
+          "before": "2026-12-15T10:00:00-06:00",
+          "after": null
+        },
+        {
+          "field": "status",
+          "before": "Accepting bids",
+          "after": null
+        },
+        {
+          "field": "sourceRFxStatus",
+          "before": "Open",
+          "after": null
+        },
+        {
+          "field": "lifecycleStage",
+          "before": "open_procurement",
+          "after": null
+        },
+        {
+          "field": "scope",
+          "before": [
+            "CONSTRUCTION - SERVICES",
+            "The City of Petal, Forrest County, Mississippi, will receive bids for the Town Park Walking Path for a total project length of 0.204 miles, Federal Aid Project No. STP-2120-00(001)LPA/109866-701000 no later than 10:00 a.m., Local Time, December 15,2026,"
+          ],
+          "after": null
+        },
+        {
+          "field": "nextMove",
+          "before": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+          "after": null
+        }
+      ],
+      "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
+    },
+    {
+      "id": "91bb20289cb6fff16018",
+      "projectId": "msproc-47324",
+      "type": "opportunity_closed",
+      "priority": "high",
+      "title": "Opportunity no longer open",
+      "project": {
+        "name": "Clarke / 124-20261118095930 BSQC",
+        "county": "Clarke",
+        "city": "Clarke County",
+        "decision": null,
+        "tradeFit": null,
+        "actionPriority": null,
+        "fitScore": null,
+        "deadline": "2026-12-15T10:00:00-06:00",
+        "status": "Accepting bids",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47324?AppId=1"
+      },
+      "relevance": "source record is in act bucket",
+      "capabilityHits": [],
+      "changedFields": [
+        "deadline",
+        "status",
+        "sourceRFxStatus",
+        "lifecycleStage",
+        "scope",
+        "nextMove"
+      ],
+      "changes": [
+        {
+          "field": "deadline",
+          "before": "2026-12-15T10:00:00-06:00",
+          "after": null
+        },
+        {
+          "field": "status",
+          "before": "Accepting bids",
+          "after": null
+        },
+        {
+          "field": "sourceRFxStatus",
+          "before": "Open",
+          "after": null
+        },
+        {
+          "field": "lifecycleStage",
+          "before": "open_procurement",
+          "after": null
+        },
+        {
+          "field": "scope",
+          "before": [
+            "CONSTRUCTION - SERVICES",
+            "Sealed bids will be received by the Board of Supervisors of Quitman County Mississippi at the Quitman County Courthouse, Marks, Mississippi, until 1:00 PM on the 15th day of December, 2026 and shortly thereafter publicly opened for the construction of"
+          ],
+          "after": null
+        },
+        {
+          "field": "nextMove",
+          "before": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+          "after": null
+        }
+      ],
+      "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
+    },
+    {
+      "id": "a34cdceca6835bba727d",
+      "projectId": "msproc-47300",
+      "type": "opportunity_closed",
+      "priority": "high",
+      "title": "Opportunity no longer open",
+      "project": {
+        "name": "Marion / 56-20261105124210 Columbia",
+        "county": "Marion",
+        "city": "Marion County",
+        "decision": null,
+        "tradeFit": null,
+        "actionPriority": null,
+        "fitScore": null,
+        "deadline": "2026-12-15T10:00:00-06:00",
+        "status": "Accepting bids",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47300?AppId=1"
+      },
+      "relevance": "source record is in act bucket",
+      "capabilityHits": [],
+      "changedFields": [
+        "deadline",
+        "status",
+        "sourceRFxStatus",
+        "lifecycleStage",
+        "scope",
+        "nextMove"
+      ],
+      "changes": [
+        {
+          "field": "deadline",
+          "before": "2026-12-15T10:00:00-06:00",
+          "after": null
+        },
+        {
+          "field": "status",
+          "before": "Accepting bids",
+          "after": null
+        },
+        {
+          "field": "sourceRFxStatus",
+          "before": "Open",
+          "after": null
+        },
+        {
+          "field": "lifecycleStage",
+          "before": "open_procurement",
+          "after": null
+        },
+        {
+          "field": "scope",
+          "before": [
+            "CONSTRUCTION - SERVICES",
+            "Sealed bids for the construction of the R.A. JOHNSON DRIVE SPORTS COMPLEX, RESTROOM AND STORAGE BUILDING PROJECT, for the City of Columbia in Columbia, Mississippi, will be received by The Honorable Justin McKenzie, Mayor of the City of Columbia, Missis"
+          ],
+          "after": null
+        },
+        {
+          "field": "nextMove",
+          "before": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+          "after": null
+        }
+      ],
+      "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
+    }
+  ],
   "filtered": [
     {
-      "projectId": "msproc-47324",
+      "projectId": "msproc-47347",
       "kind": "new_project",
       "reason": "current Project Radar decision is optional_outside_radius"
     },
     {
-      "projectId": "msproc-47344",
+      "projectId": "msproc-47348",
+      "kind": "new_project",
+      "reason": "current Project Radar decision is optional_outside_radius"
+    },
+    {
+      "projectId": "msproc-47350",
       "kind": "new_project",
       "reason": "current Project Radar decision is low_priority"
     },
     {
-      "projectId": "msproc-47345",
+      "projectId": "msproc-47354",
       "kind": "new_project",
-      "reason": "current Project Radar decision is low_priority"
+      "reason": "current Project Radar decision is optional_outside_radius"
     }
   ],
   "sourceTelemetry": {
     "monitorOk": true,
-    "checkedAt": "2026-12-15T02:56:21.240251-06:00",
-    "knownActiveChecked": 5,
+    "checkedAt": "2026-12-15T23:13:56.415099-06:00",
+    "knownActiveChecked": 8,
     "currentRecords": 8,
     "staleUnverified": 0,
-    "rawNetworkOrHttpFailures": 6,
+    "rawNetworkOrHttpFailures": 4,
     "note": "Raw discovery fetch failures are telemetry, not a human alert, unless known records became stale or the monitor reports unhealthy."
   }
 }
