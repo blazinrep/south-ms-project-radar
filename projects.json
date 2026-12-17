@@ -3909,7 +3909,7 @@
     "owner": "MS DEPT FINANCE AND ADMINISTRATION",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47292?AppId=1",
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -3919,7 +3919,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -3956,7 +3956,7 @@
     "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47344?AppId=1",
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -3966,7 +3966,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4003,7 +4003,7 @@
     "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47345?AppId=1",
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4013,7 +4013,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4050,7 +4050,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47347?AppId=1",
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [
       "drainage"
@@ -4062,7 +4062,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4099,7 +4099,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47348?AppId=1",
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4109,7 +4109,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4146,7 +4146,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47350?AppId=1",
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4156,7 +4156,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4169,16 +4169,16 @@
     "submissionDateRaw": "12/18/2026 10:00 AM"
   },
   {
-    "id": "msproc-47354",
-    "name": "Greene / 45-20261119164128 Greene",
-    "county": "Greene",
-    "city": "Greene County",
-    "lat": 31.1557,
-    "lon": -88.5578,
+    "id": "msproc-47384",
+    "name": "Pearl River / 4595-20261119105206 PRCBS",
+    "county": "Pearl River",
+    "city": "Pearl River County",
+    "lat": 30.8407,
+    "lon": -89.5342,
     "locationPrecision": "county_seat_approx",
     "status": "Accepting bids",
     "bucket": "act",
-    "deadline": "2026-12-17T10:00:00-06:00",
+    "deadline": "2027-01-07T10:00:00-06:00",
     "prebid": null,
     "value": null,
     "match": 55,
@@ -4187,13 +4187,13 @@
     "distance": null,
     "scope": [
       "HIGHWAY CONSTRUCTION",
-      "Notice is hereby given that GREENE COUNTY, MISSISSIPPI by and through its Board of Supervisors will receive written, sealed bids until 10:00 a.m. on Thursday, December 17, 2026 for the purchase of the following construction related services for period e"
+      "Sealed bids will be received by the Board of Supervisors of PEARL RIVER COUNTY, 207 West Pearl Street in Poplarville, Mississippi until 10:00 oclock A.M. on January 07, 2027 and shortly thereafter publicly opened and read aloud. Bidders who wish to sub"
     ],
     "why": "Official Mississippi procurement detail page with a future published deadline.",
     "owner": "MPTAP",
     "contact": "See official record and attachments",
-    "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47354?AppId=1",
-    "verified": "2026-12-16",
+    "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47384?AppId=1",
+    "verified": "2026-12-17",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4203,16 +4203,63 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-16T14:25:30.815895-06:00",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
-    "sourceDetailId": "47354",
-    "sourceSmartNumber": "45-20261119164128 Greene",
-    "sourceRFx": "3170037215",
+    "sourceDetailId": "47384",
+    "sourceSmartNumber": "4595-20261119105206 PRCBS",
+    "sourceRFx": "3170037240",
     "sourceRFxStatus": "Open",
     "majorProcurementCategory": "CONSTRUCTION",
     "subProcurementCategory": "HIGHWAY CONSTRUCTION",
-    "submissionDateRaw": "12/17/2026 10:00 AM"
+    "submissionDateRaw": "01/07/2027 10:00 AM"
+  },
+  {
+    "id": "msproc-47385",
+    "name": "Jefferson Davis / 4595-20261119111600 JDCBS",
+    "county": "Jefferson Davis",
+    "city": "Jefferson Davis County",
+    "lat": 31.5985,
+    "lon": -89.867,
+    "locationPrecision": "county_seat_approx",
+    "status": "Accepting bids",
+    "bucket": "act",
+    "deadline": "2027-01-06T14:00:00-06:00",
+    "prebid": null,
+    "value": null,
+    "match": 55,
+    "timing": 96,
+    "confidence": 96,
+    "distance": null,
+    "scope": [
+      "HIGHWAY CONSTRUCTION",
+      "Sealed bids will be received by the Board of Supervisors of JEFFERSON DAVIS COUNTY, 2426 PEARL AVENUE in Prentiss, Mississippi until 2:00 oclock P.M. on January 06, 2027 and shortly thereafter publicly opened and read aloud. Bidders who wish to submit"
+    ],
+    "why": "Official Mississippi procurement detail page with a future published deadline.",
+    "owner": "MPTAP",
+    "contact": "See official record and attachments",
+    "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47385?AppId=1",
+    "verified": "2026-12-17",
+    "sourceType": "Official Mississippi procurement",
+    "capabilityTags": [],
+    "lifecycleStage": "open_procurement",
+    "signalType": "public_bid",
+    "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+    "changeStatus": "new",
+    "freshnessStatus": "live_verified",
+    "automation": {
+      "sourceKey": "ms_procurement",
+      "lastSeen": "2026-12-17T11:20:16.872368-06:00",
+      "lastCheckStatus": "live_verified",
+      "needsHumanReview": true
+    },
+    "sourceDetailId": "47385",
+    "sourceSmartNumber": "4595-20261119111600 JDCBS",
+    "sourceRFx": "3170037241",
+    "sourceRFxStatus": "Open",
+    "majorProcurementCategory": "CONSTRUCTION",
+    "subProcurementCategory": "HIGHWAY CONSTRUCTION",
+    "submissionDateRaw": "01/06/2027 2:00 PM"
   }
 ]
