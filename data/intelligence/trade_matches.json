@@ -1,6 +1,6 @@
 {
   "version": "0.10.0",
-  "projectCount": 118,
+  "projectCount": 116,
   "matchedProjectCount": 82,
   "projects": [
     {
@@ -2272,6 +2272,39 @@
       ]
     },
     {
+      "projectId": "mdot-110244-301000",
+      "projectName": "MDOT Proposed: MS 184 \u2014 Covington County Overlay",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Covington",
+      "status": "Proposed 2027/01 letting",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "tradeMatches": [
+        {
+          "tradeKey": "paving_asphalt",
+          "trade": "Paving / Asphalt",
+          "opportunityLabel": "PAVING / ASPHALT OPPORTUNITY",
+          "confidence": "possible",
+          "matchScore": 1,
+          "matchedScope": [
+            "paving"
+          ],
+          "strongSignals": [],
+          "exclusionsFound": [],
+          "qualificationGates": [
+            "commercial_license",
+            "equipment_capacity",
+            "insurance",
+            "crew_capacity"
+          ],
+          "riskFlags": [],
+          "verifyFirst": true,
+          "opportunitySummary": "Possible paving / asphalt scope detected from paving, but the package is not yet clear.",
+          "recommendedAction": "Verify trade-specific drawings/specifications before spending estimating time or contacting bidders.",
+          "whyMatched": "Relevant scope detected: paving"
+        }
+      ]
+    },
+    {
       "projectId": "mdot-108782-307000",
       "projectName": "MDOT Proposed: MS 35 \u2014 Covington County Bridge Preventive Maintenance",
       "owner": "Mississippi Department of Transportation",
@@ -2543,39 +2576,6 @@
           "opportunitySummary": "Possible paving / asphalt scope detected from paving, but the package is not yet clear.",
           "recommendedAction": "Verify trade-specific drawings/specifications before spending estimating time or contacting bidders.",
           "whyMatched": "Relevant scope detected: paving"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47347",
-      "projectName": "Jackson / 336-20261114045041 Moss Point",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "status": "Accepting bids",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47347?AppId=1",
-      "tradeMatches": [
-        {
-          "tradeKey": "excavation_sitework",
-          "trade": "Excavation / Sitework",
-          "opportunityLabel": "EXCAVATION / SITEWORK OPPORTUNITY",
-          "confidence": "possible",
-          "matchScore": 1,
-          "matchedScope": [
-            "drainage"
-          ],
-          "strongSignals": [],
-          "exclusionsFound": [],
-          "qualificationGates": [
-            "commercial_license",
-            "bonding",
-            "insurance",
-            "crew_capacity"
-          ],
-          "riskFlags": [],
-          "verifyFirst": true,
-          "opportunitySummary": "Possible excavation / sitework scope detected from drainage, but the package is not yet clear.",
-          "recommendedAction": "Verify trade-specific drawings/specifications before spending estimating time or contacting bidders.",
-          "whyMatched": "Relevant scope detected: drainage"
         }
       ]
     },

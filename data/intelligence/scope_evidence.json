@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 118,
+  "projectCount": 116,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -3559,16 +3559,16 @@
     },
     {
       "projectId": "mdot-110244-301000",
-      "projectName": "MDOT Proposed: MS 184 \u2014 Covington County Scrub Seal & Overlay",
+      "projectName": "MDOT Proposed: MS 184 \u2014 Covington County Overlay",
       "evidenceCount": 10,
       "evidence": [
         {
           "source": "project.name",
-          "text": "MDOT Proposed: MS 184 \u2014 Covington County Scrub Seal & Overlay"
+          "text": "MDOT Proposed: MS 184 \u2014 Covington County Overlay"
         },
         {
           "source": "project.scope",
-          "text": "Scrub Seal & Overlay"
+          "text": "Overlay"
         },
         {
           "source": "project.scope",
@@ -3580,7 +3580,7 @@
         },
         {
           "source": "intelligence.whyItMatters",
-          "text": "Official MDOT future-letting signal for scrub seal & overlay. Early-stage watch item; not yet represented as an open bid."
+          "text": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid."
         },
         {
           "source": "intelligence.nextAction",
@@ -3592,7 +3592,7 @@
         },
         {
           "source": "opportunity.scope",
-          "text": "Scrub Seal & Overlay"
+          "text": "Overlay"
         },
         {
           "source": "opportunity.scope",
@@ -4398,127 +4398,6 @@
       ]
     },
     {
-      "projectId": "msproc-47347",
-      "projectName": "Jackson / 336-20261114045041 Moss Point",
-      "evidenceCount": 9,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jackson / 336-20261114045041 Moss Point"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "The City of Moss Point (Owner) is requesting Bids for the construction of the following Project: EMERGENCY DRAINAGE REHABILITATION Bids for the construction of the Project will be received at the City of Moss Point, City Clerks office located at 4320"
-        },
-        {
-          "source": "intelligence.fitEvidence",
-          "text": "drainage"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "The City of Moss Point (Owner) is requesting Bids for the construction of the following Project: EMERGENCY DRAINAGE REHABILITATION Bids for the construction of the Project will be received at the City of Moss Point, City Clerks office located at 4320"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47348",
-      "projectName": "Jackson / 152-20261116111259 Pascagoula",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jackson / 152-20261116111259 Pascagoula"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "The City of Pascagoula (Owner) is requesting Bids for the construction of the following Project: 14TH STREET STORAGE BUILDING Bids for the construction of the Project will be received at the City Clerk of Pascagoula, Mississippi located at 535 Delmas A"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "The City of Pascagoula (Owner) is requesting Bids for the construction of the following Project: 14TH STREET STORAGE BUILDING Bids for the construction of the Project will be received at the City Clerk of Pascagoula, Mississippi located at 535 Delmas A"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47350",
-      "projectName": "Forrest / 65-20261118111342 Hattiesburg",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Forrest / 65-20261118111342 Hattiesburg"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "NOTICE is hereby given that the City Clerk of the City of Hattiesburg, MISSISSIPPI, will receive sealed bids until 10:00AM on December 18, 2026, in the City Council Chambers at City Hall, 200 Forrest Street, Hattiesburg, MS 39401, and then at said l"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "NOTICE is hereby given that the City Clerk of the City of Hattiesburg, MISSISSIPPI, will receive sealed bids until 10:00AM on December 18, 2026, in the City Council Chambers at City Hall, 200 Forrest Street, Hattiesburg, MS 39401, and then at said l"
-        }
-      ]
-    },
-    {
       "projectId": "msproc-47384",
       "projectName": "Pearl River / 4595-20261119105206 PRCBS",
       "evidenceCount": 8,
@@ -4593,6 +4472,45 @@
         {
           "source": "opportunity.scope",
           "text": "Sealed bids will be received by the Board of Supervisors of JEFFERSON DAVIS COUNTY, 2426 PEARL AVENUE in Prentiss, Mississippi until 2:00 oclock P.M. on January 06, 2027 and shortly thereafter publicly opened and read aloud. Bidders who wish to submit"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47400",
+      "projectName": "Pike / 371-20261202085456 BSPC",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Pike / 371-20261202085456 BSPC"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - FURNITURE AND EQUIPMENT"
+        },
+        {
+          "source": "project.scope",
+          "text": "Please take notice that the Board of Supervisors of Pike County, Mississippi, will accept sealed bids until 9:00 A.M. Wednesday, December 30, 2026, at the County Administrators office at the Chancery Court Annex, Magnolia, Mississippi, for the purchas"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - FURNITURE AND EQUIPMENT"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Please take notice that the Board of Supervisors of Pike County, Mississippi, will accept sealed bids until 9:00 A.M. Wednesday, December 30, 2026, at the County Administrators office at the Chancery Court Annex, Magnolia, Mississippi, for the purchas"
         }
       ]
     },

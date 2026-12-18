@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:20:38.007999+00:00",
+  "generatedAt": "2026-12-18T16:56:39.072413+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "profileReadiness": {
     "commercialLicense": {
@@ -20,7 +20,7 @@
       "status": "unknown"
     }
   },
-  "count": 101,
+  "count": 99,
   "topPursuitCards": [
     {
       "id": "gulfport_planroom-20714",
@@ -196,65 +196,6 @@
       ]
     },
     {
-      "id": "msproc-47347",
-      "name": "Jackson / 336-20261114045041 Moss Point",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "city": "Jackson County",
-      "lat": 30.3674,
-      "lon": -88.5561,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-17",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-17T14:00:00-06:00",
-      "daysToDeadline": 0.1,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 40,
-      "fitScore": 28,
-      "tradeFit": "weak",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "The City of Moss Point (Owner) is requesting Bids for the construction of the following Project: EMERGENCY DRAINAGE REHABILITATION Bids for the construction of the Project will be received at the City of Moss Point, City Clerks office located at 4320"
-      ],
-      "fitEvidence": [
-        "drainage"
-      ],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47347?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47347"
-      ]
-    },
-    {
       "id": "mdot-109083-301000",
       "name": "MDOT Proposed: US 11 \u2014 Clarke County Bridge Replacement",
       "owner": "Mississippi Department of Transportation",
@@ -264,7 +205,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -318,7 +259,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -423,7 +364,7 @@
       "lon": -88.641,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -464,63 +405,6 @@
       ],
       "sourceRecordIds": [
         "mdot-109996-301000"
-      ]
-    },
-    {
-      "id": "msproc-47348",
-      "name": "Jackson / 152-20261116111259 Pascagoula",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "city": "Jackson County",
-      "lat": 30.3674,
-      "lon": -88.5561,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-17",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-17T14:00:00-06:00",
-      "daysToDeadline": 0.1,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 29,
-      "fitScore": 17,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "The City of Pascagoula (Owner) is requesting Bids for the construction of the following Project: 14TH STREET STORAGE BUILDING Bids for the construction of the Project will be received at the City Clerk of Pascagoula, Mississippi located at 535 Delmas A"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47348?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47348"
       ]
     },
     {
@@ -574,6 +458,111 @@
       ],
       "sourceRecordIds": [
         "mdot-109253-301000"
+      ]
+    },
+    {
+      "id": "mdot-105005-392100",
+      "name": "MDOT Proposed: Project \u2014 Clarke County Not Assigned - Define Scope",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Clarke",
+      "city": "Clarke County corridor",
+      "lat": 32.045,
+      "lon": -88.687,
+      "value": null,
+      "status": "Proposed 2026/09 letting",
+      "verified": "2026-09-23",
+      "freshnessStatus": null,
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 87.0,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 27,
+      "fitScore": 27,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official MDOT future-letting signal for not assigned - define scope. Early-stage watch item; not yet represented as an open bid.",
+      "scope": [
+        "Not Assigned - Define Scope",
+        "FY 25 Mississippi Wildlife Fisheries - MDWFP/Clarkco State Park - Clarkco Back Country Trail Loop"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Watch for the letting package and identify likely primes before bid release.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "Monitor MDOT proposed letting / Bid Express",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "mdot-105005-392100"
+      ]
+    },
+    {
+      "id": "mdot-109994-301000",
+      "name": "MDOT Proposed: US 11 \u2014 Clarke County Overlay",
+      "owner": "Mississippi Department of Transportation",
+      "county": "Clarke",
+      "city": "Clarke County corridor",
+      "lat": 32.045,
+      "lon": -88.687,
+      "value": null,
+      "status": "Proposed 2027/10 letting",
+      "verified": "2026-12-18",
+      "freshnessStatus": null,
+      "deadline": null,
+      "daysToDeadline": null,
+      "distanceMiles": 87.0,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 27,
+      "fitScore": 27,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
+      "scope": [
+        "Overlay",
+        "US 11",
+        "US 11 from the intersection of SR 18 (Pachuta) to the Lauderdale County Line"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Watch for the letting package and identify likely primes before bid release.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "Monitor MDOT proposed letting / Bid Express",
+      "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "mdot-109994-301000"
       ]
     }
   ],
@@ -752,65 +741,6 @@
       ]
     },
     {
-      "id": "msproc-47347",
-      "name": "Jackson / 336-20261114045041 Moss Point",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "city": "Jackson County",
-      "lat": 30.3674,
-      "lon": -88.5561,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-17",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-17T14:00:00-06:00",
-      "daysToDeadline": 0.1,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 40,
-      "fitScore": 28,
-      "tradeFit": "weak",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "The City of Moss Point (Owner) is requesting Bids for the construction of the following Project: EMERGENCY DRAINAGE REHABILITATION Bids for the construction of the Project will be received at the City of Moss Point, City Clerks office located at 4320"
-      ],
-      "fitEvidence": [
-        "drainage"
-      ],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47347?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47347"
-      ]
-    },
-    {
       "id": "mdot-109083-301000",
       "name": "MDOT Proposed: US 11 \u2014 Clarke County Bridge Replacement",
       "owner": "Mississippi Department of Transportation",
@@ -820,7 +750,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -874,7 +804,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -979,7 +909,7 @@
       "lon": -88.641,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1020,63 +950,6 @@
       ],
       "sourceRecordIds": [
         "mdot-109996-301000"
-      ]
-    },
-    {
-      "id": "msproc-47348",
-      "name": "Jackson / 152-20261116111259 Pascagoula",
-      "owner": "MPTAP",
-      "county": "Jackson",
-      "city": "Jackson County",
-      "lat": 30.3674,
-      "lon": -88.5561,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-17",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-17T14:00:00-06:00",
-      "daysToDeadline": 0.1,
-      "distanceMiles": 97.5,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 29,
-      "fitScore": 17,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "The City of Pascagoula (Owner) is requesting Bids for the construction of the following Project: 14TH STREET STORAGE BUILDING Bids for the construction of the Project will be received at the City Clerk of Pascagoula, Mississippi located at 535 Delmas A"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47348?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47348"
       ]
     },
     {
@@ -1194,7 +1067,7 @@
       "lon": -88.687,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1250,7 +1123,7 @@
       "verified": "2026-08-13",
       "freshnessStatus": null,
       "deadline": "2026-08-24T16:00:00",
-      "daysToDeadline": -115.1,
+      "daysToDeadline": -116.0,
       "distanceMiles": 34,
       "decision": "specialist_only",
       "recommendedLane": "specialist_only",
@@ -1368,7 +1241,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1879,7 +1752,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1931,7 +1804,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -1982,7 +1855,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2033,7 +1906,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2083,7 +1956,7 @@
       "lon": -89.258,
       "value": null,
       "status": "Proposed 2027/05 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2134,7 +2007,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2236,7 +2109,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/02 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2287,7 +2160,7 @@
       "lon": -89.119,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2338,7 +2211,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2388,7 +2261,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2483,38 +2356,38 @@
       ]
     },
     {
-      "id": "msproc-47350",
-      "name": "Forrest / 65-20261118111342 Hattiesburg",
+      "id": "msproc-47400",
+      "name": "Pike / 371-20261202085456 BSPC",
       "owner": "MPTAP",
-      "county": "Forrest",
-      "city": "Forrest County",
-      "lat": 31.3271,
-      "lon": -89.2903,
+      "county": "Pike",
+      "city": "Pike County",
+      "lat": 31.1432,
+      "lon": -90.4587,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": "live_verified",
-      "deadline": "2026-12-18T10:00:00-06:00",
-      "daysToDeadline": 0.9,
-      "distanceMiles": 32.6,
+      "deadline": "2026-12-30T09:00:00-06:00",
+      "daysToDeadline": 11.9,
+      "distanceMiles": 37.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
       "primeReadiness": "unknown",
-      "actionPriority": 44,
-      "fitScore": 32,
+      "actionPriority": 45,
+      "fitScore": 43,
       "tradeFit": "none",
       "evidenceLevel": "source_record",
       "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
       "scope": [
-        "CONSTRUCTION - SERVICES",
-        "NOTICE is hereby given that the City Clerk of the City of Hattiesburg, MISSISSIPPI, will receive sealed bids until 10:00AM on December 18, 2026, in the City Council Chambers at City Hall, 200 Forrest Street, Hattiesburg, MS 39401, and then at said l"
+        "CONSTRUCTION - FURNITURE AND EQUIPMENT",
+        "Please take notice that the Board of Supervisors of Pike County, Mississippi, will accept sealed bids until 9:00 A.M. Wednesday, December 30, 2026, at the County Administrators office at the Chancery Court Annex, Magnolia, Mississippi, for the purchas"
       ],
       "fitEvidence": [],
       "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
       "secondAction": null,
       "stopIf": null,
       "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47350?AppId=1",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47400?AppId=1",
       "blockersAndChecks": [
         {
           "type": "commercial_license",
@@ -2534,7 +2407,7 @@
       ],
       "riskFlags": [],
       "sourceRecordIds": [
-        "msproc-47350"
+        "msproc-47400"
       ]
     },
     {
@@ -2547,10 +2420,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-06T14:00:00-06:00",
-      "daysToDeadline": 20.1,
+      "daysToDeadline": 19.1,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2602,10 +2475,10 @@
       "lon": -89.5342,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-07T10:00:00-06:00",
-      "daysToDeadline": 20.9,
+      "daysToDeadline": 20.0,
       "distanceMiles": 33.5,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2657,10 +2530,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-14T14:00:00-06:00",
-      "daysToDeadline": 28.1,
+      "daysToDeadline": 27.1,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2712,7 +2585,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2763,7 +2636,7 @@
       "lon": -89.036,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2866,7 +2739,7 @@
       "lon": -89.826,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -2917,7 +2790,7 @@
       "lon": -89.807,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3019,7 +2892,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3070,7 +2943,7 @@
       "lon": -90.107,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3121,7 +2994,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3164,7 +3037,7 @@
     },
     {
       "id": "mdot-110244-301000",
-      "name": "MDOT Proposed: MS 184 \u2014 Covington County Scrub Seal & Overlay",
+      "name": "MDOT Proposed: MS 184 \u2014 Covington County Overlay",
       "owner": "Mississippi Department of Transportation",
       "county": "Covington",
       "city": "Covington County corridor",
@@ -3172,7 +3045,7 @@
       "lon": -89.558,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3184,9 +3057,9 @@
       "fitScore": 42,
       "tradeFit": "none",
       "evidenceLevel": "source_record",
-      "whyThisMatters": "Official MDOT future-letting signal for scrub seal & overlay. Early-stage watch item; not yet represented as an open bid.",
+      "whyThisMatters": "Official MDOT future-letting signal for overlay. Early-stage watch item; not yet represented as an open bid.",
       "scope": [
-        "Scrub Seal & Overlay",
+        "Overlay",
         "MS 184",
         "MS 184 From US 84 to US 49 and the frontage roads along US 49 in Collins between Walter's Road and Sylvia Street"
       ],
@@ -3223,7 +3096,7 @@
       "lon": -89.502,
       "value": null,
       "status": "Proposed 2027/01 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3325,10 +3198,10 @@
       "lon": -89.1306,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-07T14:00:00-06:00",
-      "daysToDeadline": 21.1,
+      "daysToDeadline": 20.1,
       "distanceMiles": 51.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -3380,10 +3253,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-21T10:00:00-06:00",
-      "daysToDeadline": 34.9,
+      "daysToDeadline": 34.0,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -3844,7 +3717,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/02 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3896,7 +3769,7 @@
       "lon": -89.919,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3947,7 +3820,7 @@
       "lon": -90.454,
       "value": null,
       "status": "Proposed 2027/03 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -3998,7 +3871,7 @@
       "lon": -89.919,
       "value": null,
       "status": "Proposed 2027/04 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4049,7 +3922,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/07 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4100,7 +3973,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4151,7 +4024,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4202,7 +4075,7 @@
       "lon": -89.588,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4253,7 +4126,7 @@
       "lon": -89.12,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4510,7 +4383,7 @@
       "lon": -89.119,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4561,7 +4434,7 @@
       "lon": -88.647,
       "value": null,
       "status": "Proposed 2027/06 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4612,7 +4485,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/10 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -4662,7 +4535,7 @@
       "lon": -89.083,
       "value": null,
       "status": "Proposed 2027/11 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,
@@ -5215,7 +5088,7 @@
       "lon": null,
       "value": null,
       "status": "Proposed 2027/09 letting",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "freshnessStatus": null,
       "deadline": null,
       "daysToDeadline": null,

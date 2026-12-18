@@ -1,14 +1,14 @@
 {
   "version": "0.10.0",
-  "projectsScanned": 118,
+  "projectsScanned": 116,
   "trades": {
     "excavation_sitework": {
       "trade": "Excavation / Sitework",
-      "total": 39,
+      "total": 38,
       "strong": 0,
       "moderate": 17,
-      "possible": 22,
-      "verifyFirst": 39
+      "possible": 21,
+      "verifyFirst": 38
     },
     "roofing": {
       "trade": "Roofing",
@@ -84,11 +84,11 @@
     },
     "paving_asphalt": {
       "trade": "Paving / Asphalt",
-      "total": 38,
+      "total": 39,
       "strong": 2,
       "moderate": 1,
-      "possible": 35,
-      "verifyFirst": 36
+      "possible": 36,
+      "verifyFirst": 37
     },
     "demolition": {
       "trade": "Demolition",

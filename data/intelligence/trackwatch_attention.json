@@ -1,41 +1,43 @@
 {
-  "generatedAt": "2026-12-17T17:20:38.043436+00:00",
+  "generatedAt": "2026-12-18T16:56:39.115556+00:00",
   "adapter": "TrackWatch Contractor Adapter V0.1.1",
   "inputSource": "Mississippi procurement monitor",
-  "inputGeneratedAt": "2026-12-17T17:20:20.654924+00:00",
+  "inputGeneratedAt": "2026-12-18T16:56:18.326036+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "summary": {
-    "eventsSeen": 3,
-    "needsAttention": 1,
-    "filtered": 2,
+    "eventsSeen": 4,
+    "needsAttention": 3,
+    "filtered": 1,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 18,
+    "rawFetchErrors": 23,
     "byType": {
-      "opportunity_closed": 1
+      "opportunity_closed": 3
     }
   },
   "attention": [
     {
-      "id": "7e40c92feddc059bd3eb",
-      "projectId": "msproc-47354",
+      "id": "02a208da38868e7c1e7d",
+      "projectId": "msproc-47347",
       "type": "opportunity_closed",
       "priority": "high",
       "title": "Opportunity no longer open",
       "project": {
-        "name": "Greene / 45-20261119164128 Greene",
-        "county": "Greene",
-        "city": "Greene County",
+        "name": "Jackson / 336-20261114045041 Moss Point",
+        "county": "Jackson",
+        "city": "Jackson County",
         "decision": null,
         "tradeFit": null,
         "actionPriority": null,
         "fitScore": null,
-        "deadline": "2026-12-17T10:00:00-06:00",
+        "deadline": "2026-12-17T14:00:00-06:00",
         "status": "Accepting bids",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47354?AppId=1"
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47347?AppId=1"
       },
       "relevance": "source record is in act bucket",
-      "capabilityHits": [],
+      "capabilityHits": [
+        "drainage"
+      ],
       "changedFields": [
         "deadline",
         "status",
@@ -47,7 +49,7 @@
       "changes": [
         {
           "field": "deadline",
-          "before": "2026-12-17T10:00:00-06:00",
+          "before": "2026-12-17T14:00:00-06:00",
           "after": null
         },
         {
@@ -68,8 +70,138 @@
         {
           "field": "scope",
           "before": [
-            "HIGHWAY CONSTRUCTION",
-            "Notice is hereby given that GREENE COUNTY, MISSISSIPPI by and through its Board of Supervisors will receive written, sealed bids until 10:00 a.m. on Thursday, December 17, 2026 for the purchase of the following construction related services for period e"
+            "CONSTRUCTION - SERVICES",
+            "The City of Moss Point (Owner) is requesting Bids for the construction of the following Project: EMERGENCY DRAINAGE REHABILITATION Bids for the construction of the Project will be received at the City of Moss Point, City Clerks office located at 4320"
+          ],
+          "after": null
+        },
+        {
+          "field": "nextMove",
+          "before": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+          "after": null
+        }
+      ],
+      "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
+    },
+    {
+      "id": "56d3574950c0e1ae97c2",
+      "projectId": "msproc-47350",
+      "type": "opportunity_closed",
+      "priority": "high",
+      "title": "Opportunity no longer open",
+      "project": {
+        "name": "Forrest / 65-20261118111342 Hattiesburg",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "decision": null,
+        "tradeFit": null,
+        "actionPriority": null,
+        "fitScore": null,
+        "deadline": "2026-12-18T10:00:00-06:00",
+        "status": "Accepting bids",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47350?AppId=1"
+      },
+      "relevance": "source record is in act bucket",
+      "capabilityHits": [],
+      "changedFields": [
+        "deadline",
+        "status",
+        "sourceRFxStatus",
+        "lifecycleStage",
+        "scope",
+        "nextMove"
+      ],
+      "changes": [
+        {
+          "field": "deadline",
+          "before": "2026-12-18T10:00:00-06:00",
+          "after": null
+        },
+        {
+          "field": "status",
+          "before": "Accepting bids",
+          "after": null
+        },
+        {
+          "field": "sourceRFxStatus",
+          "before": "Open",
+          "after": null
+        },
+        {
+          "field": "lifecycleStage",
+          "before": "open_procurement",
+          "after": null
+        },
+        {
+          "field": "scope",
+          "before": [
+            "CONSTRUCTION - SERVICES",
+            "NOTICE is hereby given that the City Clerk of the City of Hattiesburg, MISSISSIPPI, will receive sealed bids until 10:00AM on December 18, 2026, in the City Council Chambers at City Hall, 200 Forrest Street, Hattiesburg, MS 39401, and then at said l"
+          ],
+          "after": null
+        },
+        {
+          "field": "nextMove",
+          "before": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+          "after": null
+        }
+      ],
+      "action": "Stop treating this as an open bid. Confirm the official disposition if it was being pursued."
+    },
+    {
+      "id": "ffc82e799be87ece9081",
+      "projectId": "msproc-47348",
+      "type": "opportunity_closed",
+      "priority": "high",
+      "title": "Opportunity no longer open",
+      "project": {
+        "name": "Jackson / 152-20261116111259 Pascagoula",
+        "county": "Jackson",
+        "city": "Jackson County",
+        "decision": null,
+        "tradeFit": null,
+        "actionPriority": null,
+        "fitScore": null,
+        "deadline": "2026-12-17T14:00:00-06:00",
+        "status": "Accepting bids",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47348?AppId=1"
+      },
+      "relevance": "source record is in act bucket",
+      "capabilityHits": [],
+      "changedFields": [
+        "deadline",
+        "status",
+        "sourceRFxStatus",
+        "lifecycleStage",
+        "scope",
+        "nextMove"
+      ],
+      "changes": [
+        {
+          "field": "deadline",
+          "before": "2026-12-17T14:00:00-06:00",
+          "after": null
+        },
+        {
+          "field": "status",
+          "before": "Accepting bids",
+          "after": null
+        },
+        {
+          "field": "sourceRFxStatus",
+          "before": "Open",
+          "after": null
+        },
+        {
+          "field": "lifecycleStage",
+          "before": "open_procurement",
+          "after": null
+        },
+        {
+          "field": "scope",
+          "before": [
+            "CONSTRUCTION - SERVICES",
+            "The City of Pascagoula (Owner) is requesting Bids for the construction of the following Project: 14TH STREET STORAGE BUILDING Bids for the construction of the Project will be received at the City Clerk of Pascagoula, Mississippi located at 535 Delmas A"
           ],
           "after": null
         },
@@ -84,23 +216,18 @@
   ],
   "filtered": [
     {
-      "projectId": "msproc-47384",
-      "kind": "new_project",
-      "reason": "current Project Radar decision is low_priority"
-    },
-    {
-      "projectId": "msproc-47385",
+      "projectId": "msproc-47400",
       "kind": "new_project",
       "reason": "current Project Radar decision is low_priority"
     }
   ],
   "sourceTelemetry": {
     "monitorOk": true,
-    "checkedAt": "2026-12-17T11:20:16.872368-06:00",
-    "knownActiveChecked": 7,
-    "currentRecords": 8,
+    "checkedAt": "2026-12-18T10:56:14.733348-06:00",
+    "knownActiveChecked": 8,
+    "currentRecords": 6,
     "staleUnverified": 0,
-    "rawNetworkOrHttpFailures": 18,
+    "rawNetworkOrHttpFailures": 23,
     "note": "Raw discovery fetch failures are telemetry, not a human alert, unless known records became stale or the monitor reports unhealthy."
   }
 }
