@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "checked_at": "2026-12-18T10:56:14.733348-06:00",
-  "known_active_checked": 8,
+  "checked_at": "2026-12-19T10:02:56.563322-06:00",
+  "known_active_checked": 6,
   "lightweight_discovery_count": 35,
-  "network_or_http_failures": 23,
-  "current_records": 6,
+  "network_or_http_failures": 5,
+  "current_records": 7,
   "stale_unverified": 0,
-  "explicitly_removed": 3
+  "explicitly_removed": 0
 }

@@ -3910,7 +3910,7 @@
     "owner": "MS DEPT FINANCE AND ADMINISTRATION",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47292?AppId=1",
-    "verified": "2026-12-18",
+    "verified": "2026-12-19",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -3920,7 +3920,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-18T10:56:14.733348-06:00",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -3957,7 +3957,7 @@
     "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47344?AppId=1",
-    "verified": "2026-12-18",
+    "verified": "2026-12-19",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -3967,7 +3967,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-18T10:56:14.733348-06:00",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4004,7 +4004,7 @@
     "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47345?AppId=1",
-    "verified": "2026-12-18",
+    "verified": "2026-12-19",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4014,7 +4014,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-18T10:56:14.733348-06:00",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4051,7 +4051,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47384?AppId=1",
-    "verified": "2026-12-18",
+    "verified": "2026-12-19",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4061,7 +4061,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-18T10:56:14.733348-06:00",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4098,7 +4098,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47385?AppId=1",
-    "verified": "2026-12-18",
+    "verified": "2026-12-19",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4108,7 +4108,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-18T10:56:14.733348-06:00",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4145,7 +4145,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47400?AppId=1",
-    "verified": "2026-12-18",
+    "verified": "2026-12-19",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -4155,7 +4155,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-18T10:56:14.733348-06:00",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -4166,5 +4166,52 @@
     "majorProcurementCategory": "CONSTRUCTION",
     "subProcurementCategory": "CONSTRUCTION - FURNITURE AND EQUIPMENT",
     "submissionDateRaw": "12/30/2026 9:00 AM"
+  },
+  {
+    "id": "msproc-47426",
+    "name": "Harrison / 150-20261203092232 GBRAA",
+    "county": "Harrison",
+    "city": "Harrison County",
+    "lat": 30.3674,
+    "lon": -89.0928,
+    "locationPrecision": "county_seat_approx",
+    "status": "Accepting bids",
+    "bucket": "act",
+    "deadline": "2026-12-29T14:00:00-06:00",
+    "prebid": null,
+    "value": null,
+    "match": 55,
+    "timing": 96,
+    "confidence": 96,
+    "distance": null,
+    "scope": [
+      "CONSTRUCTION - SERVICES",
+      "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
+    ],
+    "why": "Official Mississippi procurement detail page with a future published deadline.",
+    "owner": "MPTAP",
+    "contact": "See official record and attachments",
+    "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
+    "verified": "2026-12-19",
+    "sourceType": "Official Mississippi procurement",
+    "capabilityTags": [],
+    "lifecycleStage": "open_procurement",
+    "signalType": "public_bid",
+    "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+    "changeStatus": "new",
+    "freshnessStatus": "live_verified",
+    "automation": {
+      "sourceKey": "ms_procurement",
+      "lastSeen": "2026-12-19T10:02:56.563322-06:00",
+      "lastCheckStatus": "live_verified",
+      "needsHumanReview": true
+    },
+    "sourceDetailId": "47426",
+    "sourceSmartNumber": "150-20261203092232 GBRAA",
+    "sourceRFx": "3170037282",
+    "sourceRFxStatus": "Open",
+    "majorProcurementCategory": "CONSTRUCTION",
+    "subProcurementCategory": "CONSTRUCTION - SERVICES",
+    "submissionDateRaw": "12/29/2026 2:00 PM"
   }
 ]
