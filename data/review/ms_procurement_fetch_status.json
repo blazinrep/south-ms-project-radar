@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "checked_at": "2026-12-19T10:02:56.563322-06:00",
-  "known_active_checked": 6,
+  "checked_at": "2026-12-20T10:19:33.663040-06:00",
+  "known_active_checked": 7,
   "lightweight_discovery_count": 35,
-  "network_or_http_failures": 5,
+  "network_or_http_failures": 30,
   "current_records": 7,
   "stale_unverified": 0,
   "explicitly_removed": 0

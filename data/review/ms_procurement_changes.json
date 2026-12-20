@@ -1,63 +1,11 @@
 {
   "source": "ms_procurement",
-  "generated_at": "2026-12-19T16:02:58.627894+00:00",
+  "generated_at": "2026-12-20T16:19:35.868214+00:00",
   "summary": {
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "no_longer_open": 0,
     "stale_unverified": 0
   },
-  "events": [
-    {
-      "kind": "new_project",
-      "project_id": "msproc-47426",
-      "after": {
-        "id": "msproc-47426",
-        "name": "Harrison / 150-20261203092232 GBRAA",
-        "county": "Harrison",
-        "city": "Harrison County",
-        "lat": 30.3674,
-        "lon": -89.0928,
-        "locationPrecision": "county_seat_approx",
-        "status": "Accepting bids",
-        "bucket": "act",
-        "deadline": "2026-12-29T14:00:00-06:00",
-        "prebid": null,
-        "value": null,
-        "match": 55,
-        "timing": 96,
-        "confidence": 96,
-        "distance": null,
-        "scope": [
-          "CONSTRUCTION - SERVICES",
-          "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
-        ],
-        "why": "Official Mississippi procurement detail page with a future published deadline.",
-        "owner": "MPTAP",
-        "contact": "See official record and attachments",
-        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
-        "verified": "2026-12-19",
-        "sourceType": "Official Mississippi procurement",
-        "capabilityTags": [],
-        "lifecycleStage": "open_procurement",
-        "signalType": "public_bid",
-        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-        "changeStatus": "new",
-        "freshnessStatus": "live_verified",
-        "automation": {
-          "sourceKey": "ms_procurement",
-          "lastSeen": "2026-12-19T10:02:56.563322-06:00",
-          "lastCheckStatus": "live_verified",
-          "needsHumanReview": true
-        },
-        "sourceDetailId": "47426",
-        "sourceSmartNumber": "150-20261203092232 GBRAA",
-        "sourceRFx": "3170037282",
-        "sourceRFxStatus": "Open",
-        "majorProcurementCategory": "CONSTRUCTION",
-        "subProcurementCategory": "CONSTRUCTION - SERVICES",
-        "submissionDateRaw": "12/29/2026 2:00 PM"
-      }
-    }
-  ]
+  "events": []
 }
