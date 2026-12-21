@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 117,
+  "projectCount": 121,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4550,6 +4550,162 @@
         {
           "source": "opportunity.scope",
           "text": "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47433",
+      "projectName": "Forrest / 256-20261211141521 BSFC",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Forrest / 256-20261211141521 BSFC"
+        },
+        {
+          "source": "project.scope",
+          "text": "SUPPLIES - NON-TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "SUPPLIES - NON-TECHNOLOGY"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47434",
+      "projectName": "Jones / 4629-20261212141844 SCRMC",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jones / 4629-20261212141844 SCRMC"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "South Central Regional Medical Center is presently accepting sealed bids for the renovation for a new Telehealth Hub Center for Population Health@: 115 N 12th Ave Laurel, MS 39440. Bids will be received up to 2:00 PM on Thursday, December 29th, 2026, and"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "South Central Regional Medical Center is presently accepting sealed bids for the renovation for a new Telehealth Hub Center for Population Health@: 115 N 12th Ave Laurel, MS 39440. Bids will be received up to 2:00 PM on Thursday, December 29th, 2026, and"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47437",
+      "projectName": "Jefferson Davis / 145-20261124140510 JDCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jefferson Davis / 145-20261124140510 JDCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47438",
+      "projectName": "Jefferson Davis / 145-20261130090521 JDCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jefferson Davis / 145-20261130090521 JDCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
         }
       ]
     },

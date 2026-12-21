@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:19:49.284102+00:00",
+  "generatedAt": "2026-12-21T20:27:29.272805+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "profileReadiness": {
     "commercialLicense": {
@@ -20,7 +20,7 @@
       "status": "unknown"
     }
   },
-  "count": 100,
+  "count": 104,
   "topPursuitCards": [
     {
       "id": "gulfport_planroom-20714",
@@ -205,10 +205,10 @@
       "lon": -89.0928,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 9.2,
+      "daysToDeadline": 8.0,
       "distanceMiles": 75.3,
       "decision": "optional_outside_radius",
       "recommendedLane": "optional_outside_radius",
@@ -754,10 +754,10 @@
       "lon": -89.0928,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 9.2,
+      "daysToDeadline": 8.0,
       "distanceMiles": 75.3,
       "decision": "optional_outside_radius",
       "recommendedLane": "optional_outside_radius",
@@ -1184,7 +1184,7 @@
       "verified": "2026-08-13",
       "freshnessStatus": null,
       "deadline": "2026-08-24T16:00:00",
-      "daysToDeadline": -118.0,
+      "daysToDeadline": -119.2,
       "distanceMiles": 34,
       "decision": "specialist_only",
       "recommendedLane": "specialist_only",
@@ -2263,6 +2263,171 @@
       ]
     },
     {
+      "id": "msproc-47433",
+      "name": "Forrest / 256-20261211141521 BSFC",
+      "owner": "MPTAP",
+      "county": "Forrest",
+      "city": "Forrest County",
+      "lat": 31.3271,
+      "lon": -89.2903,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-21",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-29T10:00:00-06:00",
+      "daysToDeadline": 7.8,
+      "distanceMiles": 32.6,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 45,
+      "fitScore": 45,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "SUPPLIES - NON-TECHNOLOGY",
+        "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47433?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-47433"
+      ]
+    },
+    {
+      "id": "msproc-47437",
+      "name": "Jefferson Davis / 145-20261124140510 JDCBS",
+      "owner": "MPTAP",
+      "county": "Jefferson Davis",
+      "city": "Jefferson Davis County",
+      "lat": 31.5985,
+      "lon": -89.867,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-21",
+      "freshnessStatus": "live_verified",
+      "deadline": "2027-01-04T13:00:00-06:00",
+      "daysToDeadline": 13.9,
+      "distanceMiles": 24.0,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 45,
+      "fitScore": 45,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "HIGHWAY CONSTRUCTION",
+        "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47437?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-47437"
+      ]
+    },
+    {
+      "id": "msproc-47438",
+      "name": "Jefferson Davis / 145-20261130090521 JDCBS",
+      "owner": "MPTAP",
+      "county": "Jefferson Davis",
+      "city": "Jefferson Davis County",
+      "lat": 31.5985,
+      "lon": -89.867,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-21",
+      "freshnessStatus": "live_verified",
+      "deadline": "2027-01-04T13:00:00-06:00",
+      "daysToDeadline": 13.9,
+      "distanceMiles": 24.0,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 45,
+      "fitScore": 45,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "CONSTRUCTION - SERVICES",
+        "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47438?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-47438"
+      ]
+    },
+    {
       "id": "mdot-108781-307000",
       "name": "MDOT Proposed: Project \u2014 Covington County Bridge Preventive Maintenance",
       "owner": "Mississippi Department of Transportation",
@@ -2417,6 +2582,61 @@
       ]
     },
     {
+      "id": "msproc-47434",
+      "name": "Jones / 4629-20261212141844 SCRMC",
+      "owner": "MPTAP",
+      "county": "Jones",
+      "city": "Jones County",
+      "lat": 31.6941,
+      "lon": -89.1306,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-21",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-29T14:00:00-06:00",
+      "daysToDeadline": 8.0,
+      "distanceMiles": 51.6,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 45,
+      "fitScore": 43,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "CONSTRUCTION - SERVICES",
+        "South Central Regional Medical Center is presently accepting sealed bids for the renovation for a new Telehealth Hub Center for Population Health@: 115 N 12th Ave Laurel, MS 39440. Bids will be received up to 2:00 PM on Thursday, December 29th, 2026, and"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47434?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-47434"
+      ]
+    },
+    {
       "id": "msproc-47400",
       "name": "Pike / 371-20261202085456 BSPC",
       "owner": "MPTAP",
@@ -2426,10 +2646,10 @@
       "lon": -90.4587,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-30T09:00:00-06:00",
-      "daysToDeadline": 9.9,
+      "daysToDeadline": 8.8,
       "distanceMiles": 37.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2481,10 +2701,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-06T14:00:00-06:00",
-      "daysToDeadline": 17.2,
+      "daysToDeadline": 16.0,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2536,10 +2756,10 @@
       "lon": -89.5342,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-07T10:00:00-06:00",
-      "daysToDeadline": 18.0,
+      "daysToDeadline": 16.8,
       "distanceMiles": 33.5,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2591,10 +2811,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-14T14:00:00-06:00",
-      "daysToDeadline": 25.2,
+      "daysToDeadline": 24.0,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -3259,10 +3479,10 @@
       "lon": -89.1306,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-07T14:00:00-06:00",
-      "daysToDeadline": 18.2,
+      "daysToDeadline": 17.0,
       "distanceMiles": 51.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -3314,10 +3534,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-20",
+      "verified": "2026-12-21",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-21T10:00:00-06:00",
-      "daysToDeadline": 32.0,
+      "daysToDeadline": 30.8,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",

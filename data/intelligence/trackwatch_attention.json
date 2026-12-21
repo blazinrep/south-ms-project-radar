@@ -1,27 +1,48 @@
 {
-  "generatedAt": "2026-12-20T16:19:49.335219+00:00",
+  "generatedAt": "2026-12-21T20:27:29.317287+00:00",
   "adapter": "TrackWatch Contractor Adapter V0.1.1",
   "inputSource": "Mississippi procurement monitor",
-  "inputGeneratedAt": "2026-12-20T16:19:35.868214+00:00",
+  "inputGeneratedAt": "2026-12-21T20:27:09.845330+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "summary": {
-    "eventsSeen": 0,
+    "eventsSeen": 4,
     "needsAttention": 0,
-    "filtered": 0,
+    "filtered": 4,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 30,
+    "rawFetchErrors": 18,
     "byType": {}
   },
   "attention": [],
-  "filtered": [],
+  "filtered": [
+    {
+      "projectId": "msproc-47433",
+      "kind": "new_project",
+      "reason": "current Project Radar decision is low_priority"
+    },
+    {
+      "projectId": "msproc-47434",
+      "kind": "new_project",
+      "reason": "current Project Radar decision is low_priority"
+    },
+    {
+      "projectId": "msproc-47437",
+      "kind": "new_project",
+      "reason": "current Project Radar decision is low_priority"
+    },
+    {
+      "projectId": "msproc-47438",
+      "kind": "new_project",
+      "reason": "current Project Radar decision is low_priority"
+    }
+  ],
   "sourceTelemetry": {
     "monitorOk": true,
-    "checkedAt": "2026-12-20T10:19:33.663040-06:00",
+    "checkedAt": "2026-12-21T14:27:05.679051-06:00",
     "knownActiveChecked": 7,
-    "currentRecords": 7,
+    "currentRecords": 11,
     "staleUnverified": 0,
-    "rawNetworkOrHttpFailures": 30,
+    "rawNetworkOrHttpFailures": 18,
     "note": "Raw discovery fetch failures are telemetry, not a human alert, unless known records became stale or the monitor reports unhealthy."
   }
 }
