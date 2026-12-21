@@ -64,5 +64,85 @@
     "reason": [
       "outside_or_unresolved_territory"
     ]
+  },
+  {
+    "detail_id": 47428,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47429,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47430,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47431,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47432,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant"
+    ]
+  },
+  {
+    "detail_id": 47433,
+    "decision": "publish",
+    "county": "Forrest"
+  },
+  {
+    "detail_id": 47434,
+    "decision": "publish",
+    "county": "Jones"
+  },
+  {
+    "detail_id": 47435,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47436,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47437,
+    "decision": "publish",
+    "county": "Jefferson Davis"
+  },
+  {
+    "detail_id": 47438,
+    "decision": "publish",
+    "county": "Jefferson Davis"
+  },
+  {
+    "detail_id": 47439,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
   }
 ]
