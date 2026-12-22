@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 121,
+  "projectCount": 129,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4706,6 +4706,238 @@
         {
           "source": "opportunity.scope",
           "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47440",
+      "projectName": "Jefferson Davis / 145-20261130090655 JDCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jefferson Davis / 145-20261130090655 JDCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47441",
+      "projectName": "Jefferson Davis / 145-20261130090915 JDCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jefferson Davis / 145-20261130090915 JDCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "HIGHWAY CONSTRUCTION"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for commodities for the separate road districts at P. O. Box 1317 or delivered to the Jefferson Davis County Administration Building, 2426 Pearl Avenue,"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47442",
+      "projectName": "Jefferson Davis / 145-20261130091246 JDCBS",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Jefferson Davis / 145-20261130091246 JDCBS"
+        },
+        {
+          "source": "project.scope",
+          "text": "SUPPLIES - NON-TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for meals, including delivery, for prisoners in the Jefferson Davis County Jail at P. O. Box 1317 or delivered to Jefferson Davis County Administration"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "SUPPLIES - NON-TECHNOLOGY"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Notice is hereby given that the Jefferson Davis County Board of Supervisors will receive sealed bids for meals, including delivery, for prisoners in the Jefferson Davis County Jail at P. O. Box 1317 or delivered to Jefferson Davis County Administration"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47446",
+      "projectName": "Lincoln / 1470-20261202133849 BSLC",
+      "evidenceCount": 3,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Lincoln / 1470-20261202133849 BSLC"
+        },
+        {
+          "source": "project.scope",
+          "text": "EQUIPMENT - NON-TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Board of Supervisors of Lincoln County will receive sealed quotes until 10:00 A.M. on Monday, January 4th, 2027 in Room 104 at the Lincoln County/Brookhaven Government Complex (County Board Room) for the purpose of purch"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47447",
+      "projectName": "Lincoln / 1470-20261202134139 BSLC",
+      "evidenceCount": 3,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Lincoln / 1470-20261202134139 BSLC"
+        },
+        {
+          "source": "project.scope",
+          "text": "EQUIPMENT - NON-TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Board of Supervisors of Lincoln County will receive sealed quotes until 10:00 A.M. on Monday, January 4th, 2027 in Room 104 at the Lincoln County/Brookhaven Government Complex (County Board Room) for the purpose of purch"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47448",
+      "projectName": "Lincoln / 1470-20261202134249 BSLC",
+      "evidenceCount": 3,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Lincoln / 1470-20261202134249 BSLC"
+        },
+        {
+          "source": "project.scope",
+          "text": "EQUIPMENT - NON-TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Board of Supervisors of Lincoln County will receive sealed quotes until 10:00 A.M. on Monday, January 4th, 2027 in Room 104 at the Lincoln County/Brookhaven Government Complex (County Board Room) for the purpose of purch"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47452",
+      "projectName": "Lincoln / 1470-20261202135306 BSLC",
+      "evidenceCount": 3,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Lincoln / 1470-20261202135306 BSLC"
+        },
+        {
+          "source": "project.scope",
+          "text": "EQUIPMENT - NON-TECHNOLOGY"
+        },
+        {
+          "source": "project.scope",
+          "text": "Notice is hereby given that the Board of Supervisors of Lincoln County will receive sealed quotes until 10:00 A.M. on Monday, January 4th, 2027 in Room 104 at the Lincoln County/Brookhaven Government Complex (County Board Room) for the purpose of purch"
+        }
+      ]
+    },
+    {
+      "projectId": "msproc-47456",
+      "projectName": "Covington / 156-20261207092946 BSCC",
+      "evidenceCount": 8,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "Covington / 156-20261207092946 BSCC"
+        },
+        {
+          "source": "project.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "project.scope",
+          "text": "Sealed bids wilt be received by the Board ot Supervisors of Covington County Mississippi atthe Chancery Building in Collins, Mississippi. until 10:00 AM on the 4th day of January, 2027 and shortly thereafter publicly opened for the construction of 0.193 m"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official Mississippi procurement detail page with a future published deadline."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "See official record and attachments"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "CONSTRUCTION - SERVICES"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Sealed bids wilt be received by the Board ot Supervisors of Covington County Mississippi atthe Chancery Building in Collins, Mississippi. until 10:00 AM on the 4th day of January, 2027 and shortly thereafter publicly opened for the construction of 0.193 m"
         }
       ]
     },

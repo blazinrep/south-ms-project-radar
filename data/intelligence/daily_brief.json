@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T20:27:28.823063+00:00",
+  "generatedAt": "2026-12-22T18:17:50.314476+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
-  "sourceRecordCount": 121,
-  "canonicalProjectCount": 112,
+  "sourceRecordCount": 129,
+  "canonicalProjectCount": 120,
   "duplicateGroups": 8,
-  "rejectedCount": 0,
+  "rejectedCount": 4,
   "decisionCounts": {
     "specialist_only": 1,
-    "low_priority": 92,
+    "low_priority": 96,
     "verify_then_pursue": 2,
     "optional_outside_radius": 8,
     "verify_scope": 1
@@ -110,7 +110,7 @@
       "name": "Harrison / 150-20261203092232 GBRAA",
       "county": "Harrison",
       "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 8.0,
+      "daysToDeadline": 7.1,
       "distanceMiles": 75.3,
       "decision": "optional_outside_radius",
       "pursuitPath": "investigate",
