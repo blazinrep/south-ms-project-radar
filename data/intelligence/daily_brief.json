@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:17:50.314476+00:00",
+  "generatedAt": "2026-12-23T18:13:27.144540+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "sourceRecordCount": 129,
   "canonicalProjectCount": 120,
@@ -110,7 +110,7 @@
       "name": "Harrison / 150-20261203092232 GBRAA",
       "county": "Harrison",
       "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 7.1,
+      "daysToDeadline": 6.1,
       "distanceMiles": 75.3,
       "decision": "optional_outside_radius",
       "pursuitPath": "investigate",
@@ -123,7 +123,7 @@
         "geography": 3,
         "evidenceQuality": 8,
         "fitTotal": 33,
-        "actionPriority": 37
+        "actionPriority": 40
       },
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
       "nextAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
