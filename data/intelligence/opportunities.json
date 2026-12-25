@@ -85,7 +85,7 @@
         "fitTotal": 47,
         "actionPriority": 30
       },
-      "daysToDeadline": -122.1,
+      "daysToDeadline": -123.1,
       "distanceMiles": 34,
       "riskFlags": [
         "specialized_oil_and_gas_scope",
@@ -5765,7 +5765,7 @@
     "owner": "MS DEPT FINANCE AND ADMINISTRATION",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47292?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -5775,7 +5775,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -5816,13 +5816,13 @@
       "scores": {
         "scopeFit": 0,
         "pursuitAccessibility": 7,
-        "runway": 13,
+        "runway": 15,
         "geography": 13,
         "evidenceQuality": 8,
-        "fitTotal": 41,
-        "actionPriority": 41
+        "fitTotal": 43,
+        "actionPriority": 45
       },
-      "daysToDeadline": 14.1,
+      "daysToDeadline": 13.1,
       "distanceMiles": 51.6,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -5860,7 +5860,7 @@
     "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47344?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -5870,7 +5870,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -5917,7 +5917,7 @@
         "fitTotal": 43,
         "actionPriority": 43
       },
-      "daysToDeadline": 21.1,
+      "daysToDeadline": 20.1,
       "distanceMiles": 32.6,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -5955,7 +5955,7 @@
     "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47345?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -5965,7 +5965,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6012,7 +6012,7 @@
         "fitTotal": 43,
         "actionPriority": 43
       },
-      "daysToDeadline": 27.9,
+      "daysToDeadline": 26.9,
       "distanceMiles": 32.6,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6050,7 +6050,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47384?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6060,7 +6060,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6107,7 +6107,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 13.9,
+      "daysToDeadline": 12.9,
       "distanceMiles": 33.5,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6145,7 +6145,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47385?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6155,7 +6155,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6202,7 +6202,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 13.1,
+      "daysToDeadline": 12.1,
       "distanceMiles": 24.0,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6240,7 +6240,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47400?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6250,7 +6250,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6291,13 +6291,13 @@
       "scores": {
         "scopeFit": 0,
         "pursuitAccessibility": 7,
-        "runway": 15,
+        "runway": 6,
         "geography": 13,
         "evidenceQuality": 8,
-        "fitTotal": 43,
-        "actionPriority": 45
+        "fitTotal": 34,
+        "actionPriority": 44
       },
-      "daysToDeadline": 5.9,
+      "daysToDeadline": 4.9,
       "distanceMiles": 37.6,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6335,7 +6335,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6345,7 +6345,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6386,13 +6386,13 @@
       "scores": {
         "scopeFit": 0,
         "pursuitAccessibility": 7,
-        "runway": 15,
+        "runway": 6,
         "geography": 3,
         "evidenceQuality": 8,
-        "fitTotal": 33,
-        "actionPriority": 40
+        "fitTotal": 24,
+        "actionPriority": 34
       },
-      "daysToDeadline": 5.1,
+      "daysToDeadline": 4.1,
       "distanceMiles": 75.3,
       "riskFlags": [
         "outside_preferred_radius"
@@ -6432,7 +6432,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47433?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6442,7 +6442,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6489,7 +6489,7 @@
         "fitTotal": 36,
         "actionPriority": 45
       },
-      "daysToDeadline": 4.9,
+      "daysToDeadline": 3.9,
       "distanceMiles": 32.6,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6527,7 +6527,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47434?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6537,7 +6537,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6578,13 +6578,13 @@
       "scores": {
         "scopeFit": 0,
         "pursuitAccessibility": 7,
-        "runway": 15,
+        "runway": 6,
         "geography": 13,
         "evidenceQuality": 8,
-        "fitTotal": 43,
-        "actionPriority": 45
+        "fitTotal": 34,
+        "actionPriority": 44
       },
-      "daysToDeadline": 5.1,
+      "daysToDeadline": 4.1,
       "distanceMiles": 51.6,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6622,7 +6622,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47437?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6632,7 +6632,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6679,7 +6679,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6717,7 +6717,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47438?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6727,7 +6727,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6774,7 +6774,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6812,7 +6812,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47440?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6822,7 +6822,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6869,7 +6869,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -6907,7 +6907,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47441?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -6917,7 +6917,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -6964,7 +6964,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -7002,7 +7002,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47442?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -7012,7 +7012,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -7059,7 +7059,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -7097,7 +7097,7 @@
     "owner": "MPTAP",
     "contact": "See official record and attachments",
     "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47456?AppId=1",
-    "verified": "2026-12-24",
+    "verified": "2026-12-25",
     "sourceType": "Official Mississippi procurement",
     "capabilityTags": [],
     "lifecycleStage": "open_procurement",
@@ -7107,7 +7107,7 @@
     "freshnessStatus": "live_verified",
     "automation": {
       "sourceKey": "ms_procurement",
-      "lastSeen": "2026-12-24T11:55:54.652925-06:00",
+      "lastSeen": "2026-12-25T11:56:32.210521-06:00",
       "lastCheckStatus": "live_verified",
       "needsHumanReview": true
     },
@@ -7154,7 +7154,7 @@
         "fitTotal": 45,
         "actionPriority": 45
       },
-      "daysToDeadline": 10.9,
+      "daysToDeadline": 9.9,
       "distanceMiles": 31.8,
       "riskFlags": [],
       "whyItMatters": "Official Mississippi procurement detail page with a future published deadline.",

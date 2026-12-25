@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:56:12.268145+00:00",
+  "generatedAt": "2026-12-25T17:57:05.023187+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "profileReadiness": {
     "commercialLicense": {
@@ -196,63 +196,6 @@
       ]
     },
     {
-      "id": "msproc-47426",
-      "name": "Harrison / 150-20261203092232 GBRAA",
-      "owner": "MPTAP",
-      "county": "Harrison",
-      "city": "Harrison County",
-      "lat": 30.3674,
-      "lon": -89.0928,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-24",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 5.1,
-      "distanceMiles": 75.3,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 40,
-      "fitScore": 33,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47426"
-      ]
-    },
-    {
       "id": "mdot-109083-301000",
       "name": "MDOT Proposed: US 11 \u2014 Clarke County Bridge Replacement",
       "owner": "Mississippi Department of Transportation",
@@ -356,6 +299,63 @@
       ],
       "sourceRecordIds": [
         "mdot-110369-301000"
+      ]
+    },
+    {
+      "id": "msproc-47426",
+      "name": "Harrison / 150-20261203092232 GBRAA",
+      "owner": "MPTAP",
+      "county": "Harrison",
+      "city": "Harrison County",
+      "lat": 30.3674,
+      "lon": -89.0928,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-25",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-29T14:00:00-06:00",
+      "daysToDeadline": 4.1,
+      "distanceMiles": 75.3,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 34,
+      "fitScore": 24,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "CONSTRUCTION - SERVICES",
+        "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "msproc-47426"
       ]
     },
     {
@@ -745,63 +745,6 @@
       ]
     },
     {
-      "id": "msproc-47426",
-      "name": "Harrison / 150-20261203092232 GBRAA",
-      "owner": "MPTAP",
-      "county": "Harrison",
-      "city": "Harrison County",
-      "lat": 30.3674,
-      "lon": -89.0928,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-24",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 5.1,
-      "distanceMiles": 75.3,
-      "decision": "optional_outside_radius",
-      "recommendedLane": "optional_outside_radius",
-      "primeReadiness": "unknown",
-      "actionPriority": 40,
-      "fitScore": 33,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [
-        "outside_preferred_radius"
-      ],
-      "sourceRecordIds": [
-        "msproc-47426"
-      ]
-    },
-    {
       "id": "mdot-109083-301000",
       "name": "MDOT Proposed: US 11 \u2014 Clarke County Bridge Replacement",
       "owner": "Mississippi Department of Transportation",
@@ -905,6 +848,63 @@
       ],
       "sourceRecordIds": [
         "mdot-110369-301000"
+      ]
+    },
+    {
+      "id": "msproc-47426",
+      "name": "Harrison / 150-20261203092232 GBRAA",
+      "owner": "MPTAP",
+      "county": "Harrison",
+      "city": "Harrison County",
+      "lat": 30.3674,
+      "lon": -89.0928,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-25",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-29T14:00:00-06:00",
+      "daysToDeadline": 4.1,
+      "distanceMiles": 75.3,
+      "decision": "optional_outside_radius",
+      "recommendedLane": "optional_outside_radius",
+      "primeReadiness": "unknown",
+      "actionPriority": 34,
+      "fitScore": 24,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "CONSTRUCTION - SERVICES",
+        "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47426?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [
+        "outside_preferred_radius"
+      ],
+      "sourceRecordIds": [
+        "msproc-47426"
       ]
     },
     {
@@ -1184,7 +1184,7 @@
       "verified": "2026-08-13",
       "freshnessStatus": null,
       "deadline": "2026-08-24T16:00:00",
-      "daysToDeadline": -122.1,
+      "daysToDeadline": -123.1,
       "distanceMiles": 34,
       "decision": "specialist_only",
       "recommendedLane": "specialist_only",
@@ -2272,10 +2272,10 @@
       "lon": -89.5553,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-04T10:00:00-06:00",
-      "daysToDeadline": 10.9,
+      "daysToDeadline": 9.9,
       "distanceMiles": 31.8,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2327,10 +2327,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-04T13:00:00-06:00",
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2382,10 +2382,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-04T13:00:00-06:00",
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2437,10 +2437,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-04T13:00:00-06:00",
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2492,10 +2492,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-04T13:00:00-06:00",
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2547,10 +2547,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-04T13:00:00-06:00",
-      "daysToDeadline": 11.0,
+      "daysToDeadline": 10.0,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2602,10 +2602,10 @@
       "lon": -89.867,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-06T14:00:00-06:00",
-      "daysToDeadline": 13.1,
+      "daysToDeadline": 12.1,
       "distanceMiles": 24.0,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2657,10 +2657,10 @@
       "lon": -89.5342,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-07T10:00:00-06:00",
-      "daysToDeadline": 13.9,
+      "daysToDeadline": 12.9,
       "distanceMiles": 33.5,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -2857,6 +2857,116 @@
       ]
     },
     {
+      "id": "msproc-47292",
+      "name": "Jones / 1130-27-R-IFBD-00026-V01",
+      "owner": "MS DEPT FINANCE AND ADMINISTRATION",
+      "county": "Jones",
+      "city": "Jones County",
+      "lat": 31.6941,
+      "lon": -89.1306,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-25",
+      "freshnessStatus": "live_verified",
+      "deadline": "2027-01-07T14:00:00-06:00",
+      "daysToDeadline": 13.1,
+      "distanceMiles": 51.6,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 45,
+      "fitScore": 43,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "CONSTRUCTION - SERVICES",
+        "422-180 Parking Lot Improvements Ellisville State School"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47292?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-47292"
+      ]
+    },
+    {
+      "id": "msproc-47433",
+      "name": "Forrest / 256-20261211141521 BSFC",
+      "owner": "MPTAP",
+      "county": "Forrest",
+      "city": "Forrest County",
+      "lat": 31.3271,
+      "lon": -89.2903,
+      "value": null,
+      "status": "Accepting bids",
+      "verified": "2026-12-25",
+      "freshnessStatus": "live_verified",
+      "deadline": "2026-12-29T10:00:00-06:00",
+      "daysToDeadline": 3.9,
+      "distanceMiles": 32.6,
+      "decision": "low_priority",
+      "recommendedLane": "investigate",
+      "primeReadiness": "unknown",
+      "actionPriority": 45,
+      "fitScore": 36,
+      "tradeFit": "none",
+      "evidenceLevel": "source_record",
+      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
+      "scope": [
+        "SUPPLIES - NON-TECHNOLOGY",
+        "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
+      ],
+      "fitEvidence": [],
+      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+      "secondAction": null,
+      "stopIf": null,
+      "contact": "See official record and attachments",
+      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47433?AppId=1",
+      "blockersAndChecks": [
+        {
+          "type": "commercial_license",
+          "status": "unknown",
+          "detail": "Commercial license/classification is not verified in the demo company profile."
+        },
+        {
+          "type": "bonding",
+          "status": "unknown",
+          "detail": "Bonding capacity is not verified in the demo company profile."
+        },
+        {
+          "type": "state_vendor_registration",
+          "status": "verify_for_state_business",
+          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
+        }
+      ],
+      "riskFlags": [],
+      "sourceRecordIds": [
+        "msproc-47433"
+      ]
+    },
+    {
       "id": "msproc-47434",
       "name": "Jones / 4629-20261212141844 SCRMC",
       "owner": "MPTAP",
@@ -2866,16 +2976,16 @@
       "lon": -89.1306,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-29T14:00:00-06:00",
-      "daysToDeadline": 5.1,
+      "daysToDeadline": 4.1,
       "distanceMiles": 51.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
       "primeReadiness": "unknown",
-      "actionPriority": 45,
-      "fitScore": 43,
+      "actionPriority": 44,
+      "fitScore": 34,
       "tradeFit": "none",
       "evidenceLevel": "source_record",
       "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -2921,16 +3031,16 @@
       "lon": -90.4587,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2026-12-30T09:00:00-06:00",
-      "daysToDeadline": 5.9,
+      "daysToDeadline": 4.9,
       "distanceMiles": 37.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
       "primeReadiness": "unknown",
-      "actionPriority": 45,
-      "fitScore": 43,
+      "actionPriority": 44,
+      "fitScore": 34,
       "tradeFit": "none",
       "evidenceLevel": "source_record",
       "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
@@ -2967,61 +3077,6 @@
       ]
     },
     {
-      "id": "msproc-47433",
-      "name": "Forrest / 256-20261211141521 BSFC",
-      "owner": "MPTAP",
-      "county": "Forrest",
-      "city": "Forrest County",
-      "lat": 31.3271,
-      "lon": -89.2903,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-24",
-      "freshnessStatus": "live_verified",
-      "deadline": "2026-12-29T10:00:00-06:00",
-      "daysToDeadline": 4.9,
-      "distanceMiles": 32.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 45,
-      "fitScore": 36,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "SUPPLIES - NON-TECHNOLOGY",
-        "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47433?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47433"
-      ]
-    },
-    {
       "id": "msproc-47344",
       "name": "Forrest / 9280-27-R-IFBD-00028",
       "owner": "UNIVERSITY OF SOUTHERN MISSISSIPPI",
@@ -3031,10 +3086,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-14T14:00:00-06:00",
-      "daysToDeadline": 21.1,
+      "daysToDeadline": 20.1,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -3086,10 +3141,10 @@
       "lon": -89.2903,
       "value": null,
       "status": "Accepting bids",
-      "verified": "2026-12-24",
+      "verified": "2026-12-25",
       "freshnessStatus": "live_verified",
       "deadline": "2027-01-21T10:00:00-06:00",
-      "daysToDeadline": 27.9,
+      "daysToDeadline": 26.9,
       "distanceMiles": 32.6,
       "decision": "low_priority",
       "recommendedLane": "investigate",
@@ -3742,61 +3797,6 @@
       "riskFlags": [],
       "sourceRecordIds": [
         "mdot-110300-302000"
-      ]
-    },
-    {
-      "id": "msproc-47292",
-      "name": "Jones / 1130-27-R-IFBD-00026-V01",
-      "owner": "MS DEPT FINANCE AND ADMINISTRATION",
-      "county": "Jones",
-      "city": "Jones County",
-      "lat": 31.6941,
-      "lon": -89.1306,
-      "value": null,
-      "status": "Accepting bids",
-      "verified": "2026-12-24",
-      "freshnessStatus": "live_verified",
-      "deadline": "2027-01-07T14:00:00-06:00",
-      "daysToDeadline": 14.1,
-      "distanceMiles": 51.6,
-      "decision": "low_priority",
-      "recommendedLane": "investigate",
-      "primeReadiness": "unknown",
-      "actionPriority": 41,
-      "fitScore": 41,
-      "tradeFit": "none",
-      "evidenceLevel": "source_record",
-      "whyThisMatters": "Official Mississippi procurement detail page with a future published deadline.",
-      "scope": [
-        "CONSTRUCTION - SERVICES",
-        "422-180 Parking Lot Improvements Ellisville State School"
-      ],
-      "fitEvidence": [],
-      "firstAction": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
-      "secondAction": null,
-      "stopIf": null,
-      "contact": "See official record and attachments",
-      "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47292?AppId=1",
-      "blockersAndChecks": [
-        {
-          "type": "commercial_license",
-          "status": "unknown",
-          "detail": "Commercial license/classification is not verified in the demo company profile."
-        },
-        {
-          "type": "bonding",
-          "status": "unknown",
-          "detail": "Bonding capacity is not verified in the demo company profile."
-        },
-        {
-          "type": "state_vendor_registration",
-          "status": "verify_for_state_business",
-          "detail": "Confirm Mississippi supplier/MAGIC registration requirements for this procurement and bid method."
-        }
-      ],
-      "riskFlags": [],
-      "sourceRecordIds": [
-        "msproc-47292"
       ]
     },
     {

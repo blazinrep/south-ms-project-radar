@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:56:12.300971+00:00",
+  "generatedAt": "2026-12-25T17:57:05.213861+00:00",
   "purpose": "TrackWatch proof-case metrics for contractor monitoring",
   "profile": "Demo Excavation / Sitework Contractor",
   "latest": {
@@ -8,17 +8,17 @@
     "filtered": 0,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 29,
+    "rawFetchErrors": 30,
     "byType": {}
   },
   "cumulative": {
-    "inputsProcessed": 101,
+    "inputsProcessed": 102,
     "eventsSeen": 250,
     "needsAttention": 145,
     "filtered": 105,
     "sourceHealthProblems": 0,
     "staleUnverified": 0,
-    "rawFetchErrors": 2016
+    "rawFetchErrors": 2046
   },
   "note": "Cumulative counts advance once per unique Mississippi procurement change-file generated_at value. Raw discovery fetch errors are tracked separately from human-facing source-health problems."
 }
