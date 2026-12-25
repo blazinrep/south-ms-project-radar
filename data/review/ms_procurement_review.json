@@ -95,13 +95,6 @@
     "county": "Covington"
   },
   {
-    "detail_id": 47468,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant"
-    ]
-  },
-  {
     "detail_id": 47469,
     "decision": "skip_discovery_candidate",
     "reason": [
