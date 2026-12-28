@@ -132,5 +132,13 @@
       "not_construction_relevant",
       "outside_or_unresolved_territory"
     ]
+  },
+  {
+    "detail_id": 47474,
+    "decision": "skip_discovery_candidate",
+    "reason": [
+      "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
   }
 ]
