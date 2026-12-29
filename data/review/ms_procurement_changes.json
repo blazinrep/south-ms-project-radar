@@ -1,11 +1,63 @@
 {
   "source": "ms_procurement",
-  "generated_at": "2026-12-28T21:41:51.826073+00:00",
+  "generated_at": "2026-12-29T19:09:36.909485+00:00",
   "summary": {
     "new": 0,
     "changed": 0,
-    "no_longer_open": 0,
+    "no_longer_open": 1,
     "stale_unverified": 0
   },
-  "events": []
+  "events": [
+    {
+      "kind": "source_project_no_longer_open",
+      "project_id": "msproc-47433",
+      "before": {
+        "id": "msproc-47433",
+        "name": "Forrest / 256-20261211141521 BSFC",
+        "county": "Forrest",
+        "city": "Forrest County",
+        "lat": 31.3271,
+        "lon": -89.2903,
+        "locationPrecision": "county_seat_approx",
+        "status": "Accepting bids",
+        "bucket": "act",
+        "deadline": "2026-12-29T10:00:00-06:00",
+        "prebid": null,
+        "value": null,
+        "match": 55,
+        "timing": 96,
+        "confidence": 96,
+        "distance": null,
+        "scope": [
+          "SUPPLIES - NON-TECHNOLOGY",
+          "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
+        ],
+        "why": "Official Mississippi procurement detail page with a future published deadline.",
+        "owner": "MPTAP",
+        "contact": "See official record and attachments",
+        "source": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47433?AppId=1",
+        "verified": "2026-12-28",
+        "sourceType": "Official Mississippi procurement",
+        "capabilityTags": [],
+        "lifecycleStage": "open_procurement",
+        "signalType": "public_bid",
+        "nextMove": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit.",
+        "changeStatus": "new",
+        "freshnessStatus": "live_verified",
+        "automation": {
+          "sourceKey": "ms_procurement",
+          "lastSeen": "2026-12-28T15:41:47.946102-06:00",
+          "lastCheckStatus": "live_verified",
+          "needsHumanReview": true
+        },
+        "sourceDetailId": "47433",
+        "sourceSmartNumber": "256-20261211141521 BSFC",
+        "sourceRFx": "3170037288",
+        "sourceRFxStatus": "Open",
+        "majorProcurementCategory": "COMMODITIES",
+        "subProcurementCategory": "SUPPLIES - NON-TECHNOLOGY",
+        "submissionDateRaw": "12/29/2026 10:00 AM"
+      }
+    }
+  ]
 }

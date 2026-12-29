@@ -36,8 +36,21 @@
   },
   {
     "detail_id": 47433,
-    "decision": "publish",
-    "county": "Forrest"
+    "decision": "explicitly_remove",
+    "reason": "source_status_closed",
+    "fields": {
+      "Smart Number": "256-20261211141521 BSFC",
+      "Advertised Date": "12/21/2026 5:00 PM",
+      "RFx #": "3170037288",
+      "Submission Date": "12/29/2026 10:00 AM",
+      "RFx Status": "Closed",
+      "Major Procurement Category": "COMMODITIES",
+      "RFx Opening Date": "N/A",
+      "Sub Procurement Category": "SUPPLIES - NON-TECHNOLOGY",
+      "RFx Type": "MDA - RFx",
+      "Agency": "MPTAP",
+      "RFx Description": "NOTICE is hereby given that the Board of Supervisors of Forrest County, Mississippi, will receive sealed bids until 10:00 a.m. on December 29, 2026, for annual bids for the following commodities and services; traffic signs, street name signs and posts,"
+    }
   },
   {
     "detail_id": 47434,
@@ -95,14 +108,6 @@
     "county": "Covington"
   },
   {
-    "detail_id": 47469,
-    "decision": "skip_discovery_candidate",
-    "reason": [
-      "not_construction_relevant",
-      "outside_or_unresolved_territory"
-    ]
-  },
-  {
     "detail_id": 47470,
     "decision": "skip_discovery_candidate",
     "reason": [
@@ -138,6 +143,13 @@
     "decision": "skip_discovery_candidate",
     "reason": [
       "not_construction_relevant",
+      "outside_or_unresolved_territory"
+    ]
+  },
+  {
+    "detail_id": 47475,
+    "decision": "skip_discovery_candidate",
+    "reason": [
       "outside_or_unresolved_territory"
     ]
   }
