@@ -1,6 +1,6 @@
 {
   "version": "0.11.0",
-  "projectCount": 128,
+  "projectCount": 127,
   "projects": [
     {
       "projectId": "pine-belt-landfill-cell7",
@@ -4281,6 +4281,104 @@
       ]
     },
     {
+      "projectId": "mdot-110294-301000",
+      "projectName": "MDOT Proposed: US 49 \u2014 Stone County Storm Damage",
+      "evidenceCount": 10,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "MDOT Proposed: US 49 \u2014 Stone County Storm Damage"
+        },
+        {
+          "source": "project.scope",
+          "text": "Storm Damage"
+        },
+        {
+          "source": "project.scope",
+          "text": "US 49"
+        },
+        {
+          "source": "project.scope",
+          "text": "US 49 at Terrell Creek (Bridge #s 29.0A & 29.0B)"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official MDOT future-letting signal for storm damage. Early-stage watch item; not yet represented as an open bid."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Watch for the letting package and identify likely primes before bid release."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "Monitor MDOT proposed letting / Bid Express"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Storm Damage"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "US 49"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "US 49 at Terrell Creek (Bridge #s 29.0A & 29.0B)"
+        }
+      ]
+    },
+    {
+      "projectId": "mdot-110297-301000",
+      "projectName": "MDOT Proposed: MS 26 \u2014 Stone County Storm Damage",
+      "evidenceCount": 11,
+      "evidence": [
+        {
+          "source": "project.name",
+          "text": "MDOT Proposed: MS 26 \u2014 Stone County Storm Damage"
+        },
+        {
+          "source": "project.scope",
+          "text": "Storm Damage"
+        },
+        {
+          "source": "project.scope",
+          "text": "MS 26"
+        },
+        {
+          "source": "project.scope",
+          "text": "MS 26 1,900 feet east of MS 149 - Box Culvert Embankment Repair"
+        },
+        {
+          "source": "intelligence.fitEvidence",
+          "text": "culvert"
+        },
+        {
+          "source": "intelligence.whyItMatters",
+          "text": "Official MDOT future-letting signal for storm damage. Early-stage watch item; not yet represented as an open bid."
+        },
+        {
+          "source": "intelligence.nextAction",
+          "text": "Watch for the letting package and identify likely primes before bid release."
+        },
+        {
+          "source": "intelligence.recommendedContact",
+          "text": "Monitor MDOT proposed letting / Bid Express"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "Storm Damage"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "MS 26"
+        },
+        {
+          "source": "opportunity.scope",
+          "text": "MS 26 1,900 feet east of MS 149 - Box Culvert Embankment Repair"
+        }
+      ]
+    },
+    {
       "projectId": "msproc-47292",
       "projectName": "Jones / 1130-27-R-IFBD-00026-V01",
       "evidenceCount": 8,
@@ -4472,123 +4570,6 @@
         {
           "source": "opportunity.scope",
           "text": "Sealed bids will be received by the Board of Supervisors of JEFFERSON DAVIS COUNTY, 2426 PEARL AVENUE in Prentiss, Mississippi until 2:00 oclock P.M. on January 06, 2027 and shortly thereafter publicly opened and read aloud. Bidders who wish to submit"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47400",
-      "projectName": "Pike / 371-20261202085456 BSPC",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Pike / 371-20261202085456 BSPC"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - FURNITURE AND EQUIPMENT"
-        },
-        {
-          "source": "project.scope",
-          "text": "Please take notice that the Board of Supervisors of Pike County, Mississippi, will accept sealed bids until 9:00 A.M. Wednesday, December 30, 2026, at the County Administrators office at the Chancery Court Annex, Magnolia, Mississippi, for the purchas"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - FURNITURE AND EQUIPMENT"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "Please take notice that the Board of Supervisors of Pike County, Mississippi, will accept sealed bids until 9:00 A.M. Wednesday, December 30, 2026, at the County Administrators office at the Chancery Court Annex, Magnolia, Mississippi, for the purchas"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47426",
-      "projectName": "Harrison / 150-20261203092232 GBRAA",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Harrison / 150-20261203092232 GBRAA"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "The Gulfport-Biloxi Regional Airport Authority (hereinafter referred to as GBRAA) will receive Electronic Reverse Auction Bids for the following: ONE DIESEL POWERED 4.0 CUBIC YARD VOLUMETRIC CAPACITY MID-SIZE CABOVER SWEEPER Un-Priced Bid Proposals"
-        }
-      ]
-    },
-    {
-      "projectId": "msproc-47434",
-      "projectName": "Jones / 4629-20261212141844 SCRMC",
-      "evidenceCount": 8,
-      "evidence": [
-        {
-          "source": "project.name",
-          "text": "Jones / 4629-20261212141844 SCRMC"
-        },
-        {
-          "source": "project.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "project.scope",
-          "text": "South Central Regional Medical Center is presently accepting sealed bids for the renovation for a new Telehealth Hub Center for Population Health@: 115 N 12th Ave Laurel, MS 39440. Bids will be received up to 2:00 PM on Thursday, December 29th, 2026, and"
-        },
-        {
-          "source": "intelligence.whyItMatters",
-          "text": "Official Mississippi procurement detail page with a future published deadline."
-        },
-        {
-          "source": "intelligence.nextAction",
-          "text": "Review the official attachments, confirm exact work location and scope, then decide prime or subcontract pursuit."
-        },
-        {
-          "source": "intelligence.recommendedContact",
-          "text": "See official record and attachments"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "CONSTRUCTION - SERVICES"
-        },
-        {
-          "source": "opportunity.scope",
-          "text": "South Central Regional Medical Center is presently accepting sealed bids for the renovation for a new Telehealth Hub Center for Population Health@: 115 N 12th Ave Laurel, MS 39440. Bids will be received up to 2:00 PM on Thursday, December 29th, 2026, and"
         }
       ]
     },
