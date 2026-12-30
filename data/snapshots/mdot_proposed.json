@@ -1,6 +1,6 @@
 {
   "source": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
-  "retrieved_at": "2026-12-18T16:44:50.283785+00:00",
+  "retrieved_at": "2026-12-30T18:24:33.461212+00:00",
   "records": [
     {
       "month": "2027/01",
@@ -23,6 +23,28 @@
       "route": "",
       "scope": "Bridge Preventive Maintenance",
       "termini": "MS 26 - 3 Bridges (#38.5, #47.7, & # 46.7) & US 49 (#35.4A, #35.4B, #29.3A, #29.3B, #30.2A, & #30.2B)"
+    },
+    {
+      "month": "2027/01",
+      "district": "District 6",
+      "project_no": "110294/301000",
+      "fed_project_no": "ER-0008-01(163)",
+      "parallel_to_project_no": "",
+      "county": "Stone",
+      "route": "US 49",
+      "scope": "Storm Damage",
+      "termini": "US 49 at Terrell Creek (Bridge #s 29.0A & 29.0B)"
+    },
+    {
+      "month": "2027/01",
+      "district": "District 6",
+      "project_no": "110297/301000",
+      "fed_project_no": "ER-0028-01(059)",
+      "parallel_to_project_no": "110294/301000",
+      "county": "Stone",
+      "route": "MS 26",
+      "scope": "Storm Damage",
+      "termini": "MS 26 1,900 feet east of MS 149 - Box Culvert Embankment Repair"
     },
     {
       "month": "2027/01",
