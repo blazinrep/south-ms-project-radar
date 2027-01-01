@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T19:01:24.657782+00:00",
+  "generatedAt": "2027-01-01T19:02:44.037061+00:00",
   "adapter": "TrackWatch Contractor Adapter V0.1.1",
   "inputSource": "Mississippi procurement monitor",
-  "inputGeneratedAt": "2026-12-31T19:01:10.550905+00:00",
+  "inputGeneratedAt": "2027-01-01T19:02:25.887496+00:00",
   "profile": "Demo Excavation / Sitework Contractor",
   "summary": {
     "eventsSeen": 0,
@@ -17,7 +17,7 @@
   "filtered": [],
   "sourceTelemetry": {
     "monitorOk": true,
-    "checkedAt": "2026-12-31T13:01:06.421747-06:00",
+    "checkedAt": "2027-01-01T13:02:22.925969-06:00",
     "knownActiveChecked": 15,
     "currentRecords": 15,
     "staleUnverified": 0,
